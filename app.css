@@ -105,7 +105,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(251,247,239,.94);backdro
 .opt.bad{border-color:var(--bad);background:var(--bad-soft)}
 .opt.bad .k{background:var(--bad);color:#fff}
 .opt:disabled{cursor:default}
-.exp{margin-top:10px;font-size:14px;line-height:1.6;background:#FAF7F0;border-radius:10px;padding:10px 12px;color:#3d4660}
+.exp{white-space:pre-line;margin-top:10px;font-size:14px;line-height:1.6;background:#FAF7F0;border-radius:10px;padding:10px 12px;color:#3d4660}
 .exp b.okc{color:var(--ok)} .exp b.badc{color:var(--bad)}
 .sum{display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:var(--radius);padding:14px 16px;margin-bottom:12px}
 .sum .big{font-size:26px;font-weight:800}
