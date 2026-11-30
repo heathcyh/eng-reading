@@ -1790,6 +1790,10 @@ loadContent().then(()=>{
   if(!S.cver) S.seen=PASSAGES.map(p=>p.id);
   S.cver=CONTENT.version; save();
   // 一次性補點：國語手寫辨識誤判（2026/11/30），每台裝置只補一次
+  // 一次性補差額：21:22 之後在舊程式上「自己對答案／電腦看錯」只拿到 2 點的題，每題補 3 點（補到 5 點）
+  if(ED==="jh"&&!S.fixSelf3){ S.fixSelf3=1; const t0=Date.parse("2026-11-30T13:22:00Z");
+    const k=S.log.filter(x=>x.t>=t0&&x.n===2&&x.k==="earn"&&/國語/.test(x.r||"")&&/自己對答案/.test(x.r||"")).length;
+    if(k){ S.pts+=3*k; logPush(3*k,`國語・自己對答案補差額（${k} 題 × 3）`,"earn"); save(); updatePills(); setTimeout(()=>toast(`+${3*k} 柚子點數　自己對答案補到每題 5 點`,2600),3400); } }
   if(ED==="jh"&&!S.fix36){ S.fix36=1; S.pts+=36; logPush(36,"國語・手寫辨識誤判補點","earn"); save(); updatePills(); setTimeout(()=>toast("+36 柚子點數　國語辨識誤判補點",2600),700); }
   const startId=location.hash.slice(1);
   if(S.mver&&MATHV>S.mver) setTimeout(()=>addPoints(0,"數學題庫已更新！"),900);
@@ -1854,7 +1858,7 @@ function cgroups(t){const g=[];for(let i=0;i<t.items.length;i+=CGRP) g.push(t.it
 function chiHome(){
   const c=chst(), wk=cwrongKeys(), f=ctf();
   let h=`${subjBar()}<section class="hero"><h1>📝 ${esc(CHI.title||"國語")}</h1><p>${esc(CHI.desc||"")}</p>
-  <div class="rules" style="margin-top:10px">✍️ 在手寫板上寫字，按「送出」由電腦辨識批改｜每題第一次答對 <b>+${CPTS.auto}</b>｜電腦看錯、手動改正答對也 <b>+${CPTS.self}</b>｜錯題本答對 <b>+${CPTS.wauto}</b>｜模擬段考 90 分以上 <b>+20</b>、滿分 <b>+50</b><br>注音請<b>由左到右橫著寫</b>，聲調用按鈕選。</div></section>
+  <div class="rules" style="margin-top:10px">✍️ 在手寫板上寫字，按「送出」由電腦辨識批改｜每題第一次答對 <b>+${CPTS.auto}</b>｜電腦看錯、手動改正答對也 <b>+${CPTS.self}</b>｜錯題本答對 <b>+${CPTS.wauto}</b>｜模擬段考 90 分以上 <b>+20</b>、滿分 <b>+50</b><br>注音請<b>由左到右橫著寫</b>，聲調用按鈕選。<br><small style="color:var(--muted)">程式版本 11/30-3（自己對答案 +5）</small></div></section>
   <div class="wf"><span style="align-self:center;color:var(--muted);font-weight:700;font-size:14px">題型</span>${[["all","全部"],["zi","寫國字"],["zy","寫注音"]].map(([k,t])=>`<button class="${f===k?"on":""}" data-tf="${k}">${t}</button>`).join("")}</div>
   <div class="sacts">
     <button class="sact mock" id="cMock"><b>📝 模擬段考</b><small>隨機抽題、算分數${c.mock.best!=null?`・最高 ${c.mock.best} 分`:""}</small></button>
@@ -1923,9 +1927,9 @@ function chiRender(){
   }else{
     const ans=esc(it.a)+(it.alt?`（也可寫 ${esc(it.alt.join("、"))}）`:"");
     h+=`<div class="hwres">${st.img?`<img src="${st.img}" alt="你寫的">`:""}<div>`;
-    if(st.res==="ok") h+=`<b class="okc">✅ 答對了！${st.pts?`+${st.pts} 點`:""}</b><div>答案：<b class="cans">${ans}</b></div>`;
+    if(st.res==="ok") h+=`<b class="okc">✅ 答對了！${st.pts?`+${st.pts} 點`:"（這題之前已得過分）"}</b><div>答案：<b class="cans">${ans}</b></div>`;
     else if(st.res==="ok2") h+=`<b class="okc">✅ 這次寫對了！</b><div>答案：<b class="cans">${ans}</b></div><small>第一次寫錯，這題已放進錯題本。</small>`;
-    else if(st.res==="self") h+=`<b class="okc">🙋 自己對答案：寫對 ${st.pts?`+${st.pts} 點`:""}</b><div>答案：<b class="cans">${ans}</b></div>`;
+    else if(st.res==="self") h+=`<b class="okc">🙋 自己對答案：寫對 ${st.pts?`+${st.pts} 點`:"（這題之前已得過分）"}</b><div>答案：<b class="cans">${ans}</b></div>`;
     else if(st.res==="selfbad") h+=`<b class="badc">✗ 寫錯了</b><div>答案：<b class="cans">${ans}</b></div>`;
     else if(st.res==="off") h+=`<b class="badc">📵 無法連線辨識</b><div>請和答案比一比：<b class="cans">${ans}</b></div>`;
     else h+=`<b class="badc">✗ 不對喔</b><div>電腦看到：<b>${esc(st.saw||"（看不出來）")}</b></div><div>正確答案：<b class="cans">${ans}</b></div>`;
