@@ -334,3 +334,22 @@ body.padon .wrap{padding-top:calc(var(--padh) + 8px)}
 .star.s2{background:#D9493B}
 .exam2{background:#FBE7E4;border:1.5px solid #F2B8B0;border-radius:14px;padding:10px 12px;margin:10px 0;font-size:13.5px;line-height:1.7}
 .exam2 b{color:#B5372B}
+/* ── 📝 國語手寫測驗 ── */
+.subj .sj{min-width:0;white-space:nowrap}
+.cqt{font-size:26px;font-weight:800;letter-spacing:2px;margin:10px 0 4px;line-height:1.6}
+.ctg{display:inline-block;border-bottom:3px solid var(--gold);background:var(--gold-soft);border-radius:8px 8px 0 0;padding:0 6px;margin:0 3px;color:#B4570B}
+.ctg.zi{font-size:22px;letter-spacing:1px}
+.cins{color:var(--muted);font-size:14.5px;margin-bottom:10px}
+.cins b{color:var(--ink)}
+.hw{display:flex;justify-content:center}
+.hw canvas{touch-action:none;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.08);background:#fff}
+.hwbar{display:flex;gap:8px;justify-content:center;margin-top:8px}
+.hwbar button{padding:8px 14px;border-radius:10px;background:#F1EDE4;font-weight:700;font-size:14px}
+.tones{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.tn{flex:1;min-width:58px;padding:10px 4px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-weight:800;font-size:14px}
+.tn.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.hwres{display:flex;gap:12px;align-items:center;background:#FAF7F0;border-radius:12px;padding:10px;margin-top:6px;line-height:1.8;font-size:15px}
+.hwres img{width:96px;height:auto;max-height:96px;object-fit:contain;border-radius:8px;background:#fff;border:1px solid var(--line);flex:none}
+.hwres small{color:var(--muted)}
+.cans{font-size:22px;color:var(--ink)}
+.cq .cbtn{margin-top:10px}

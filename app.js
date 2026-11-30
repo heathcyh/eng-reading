@@ -76,7 +76,7 @@ function validate(c){
   });
   return c;
 }
-let MATH=[], MATHV=0, MIMP=0, SOC={version:0,units:[]}, SCI={version:0,units:[]};
+let MATH=[], MATHV=0, MIMP=0, SOC={version:0,units:[]}, SCI={version:0,units:[]}, CHI={version:0,tests:[]};
 const MIMP_KEY="eng-points-imported-math-v1";
 function applyMath(m){
   let imp=null; try{imp=JSON.parse(localStorage.getItem(MIMP_KEY)||"null")}catch(e){}
@@ -125,6 +125,10 @@ async function loadContent(){
     try{ const r=await fetch(BASE+"science.json?t="+Date.now(),{cache:"no-store"}); if(r.ok) sc=await r.json(); }catch(e){}
     if(!sc){ try{ const r=await fetch(BASE+"science.json"); if(r.ok) sc=await r.json(); }catch(e){} }
     SCI=sc||{version:0,units:[]};
+    let ch=null;
+    try{ const r=await fetch(BASE+"chinese.json?t="+Date.now(),{cache:"no-store"}); if(r.ok) ch=await r.json(); }catch(e){}
+    if(!ch){ try{ const r=await fetch(BASE+"chinese.json"); if(r.ok) ch=await r.json(); }catch(e){} }
+    CHI=ch||{version:0,tests:[]};
   }
   return base;
 }
@@ -165,6 +169,7 @@ function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;
 function updatePills(){ const v=$("#pv"); if(v) v.textContent=S.pts; }
 // 目前在做哪一份練習（寫進點數紀錄）
 function ctxLabel(){
+  if(cq) return "國語｜"+cq.label;
   if(scur) return RNAME()+"｜"+scur.title;
   if(qz) return RNAME()+"｜"+(qz.mode==="mock"?"模擬考":"錯題本");
   if(dcur) return "特訓｜"+TOPICS[dcur.tp].t;
@@ -312,7 +317,7 @@ $("#sSent").onclick=()=>sheetCtx&&sayOnce(sheetCtx.sent,rate);
 $("#sTr").onclick=()=>{$("#str").classList.add("on");$("#sTr").style.display="none";};
 
 // settings
-function cinfo(){$("#cinfo").textContent=`英文 v${CONTENT.version}・${PASSAGES.length} 篇｜數學 v${MATHV}・${MATH.length} 單元`+(ED==="jh"?`｜社會 v${SOC.version}・${SOC.units.length} 單元｜自然 v${SCI.version}・${SCI.units.length} 單元`:"")+((CONTENT.impN||MIMP)?"（含匯入）":"");}
+function cinfo(){$("#cinfo").textContent=`英文 v${CONTENT.version}・${PASSAGES.length} 篇｜數學 v${MATHV}・${MATH.length} 單元`+(ED==="jh"?`｜社會 v${SOC.version}・${SOC.units.length} 單元｜自然 v${SCI.version}・${SCI.units.length} 單元｜國語 v${CHI.version}・${CHI.tests.reduce((n,t)=>n+t.items.length,0)} 題`:"")+((CONTENT.impN||MIMP)?"（含匯入）":"");}
 $("#gear").onclick=()=>{cinfo();$("#mmsg").textContent="";$("#modal").classList.add("on")};
 $("#mUpd").onclick=async()=>{const before=PASSAGES.length,v=CONTENT.version;$("#mmsg").textContent="檢查中…";
   await loadContent(); cinfo();
@@ -375,14 +380,15 @@ function stats(p){
   const words=p.text.replace(/[{}]/g,"").match(/[A-Za-z]+/g).length;
   return {r,qd,qok,cd,cok,words};
 }
-function subjBar(){const s=S.subj||"en";const L=[["en","📖 英文"],["math","🔢 數學"]].concat(ED==="jh"?[["drill","⚡ 特訓"],["soc","🌏 社會"],["sci","🔬 自然"]]:[]);
+function subjBar(){const s=S.subj||"en";const L=[["en","📖 英文"],["math","🔢 數學"]].concat(ED==="jh"?[["drill","⚡ 特訓"],["chi","📝 國語"],["soc","🌏 社會"],["sci","🔬 自然"]]:[]);
   return `<div class="subj">${L.map(([k,t])=>`<button class="sj ${s===k?"on":""}" data-s="${k}">${t}</button>`).join("")}</div>`}
 function bindSubj(){document.querySelectorAll(".sj").forEach(b=>b.onclick=()=>{S.subj=b.dataset.s;save();home()})}
 function home(){
   stopReading(); closeSheet(); kpClose(); cur=null; mcur=null; location.hash="";
-  dcur=null; scur=null; qz=null; wv=null;
+  dcur=null; scur=null; qz=null; wv=null; cq=null;
   if(S.subj==="math") return mathHome();
   if(S.subj==="drill"&&ED==="jh") return drillHome();
+  if(S.subj==="chi"&&ED==="jh") return chiHome();
   if((S.subj==="soc"||S.subj==="sci")&&ED==="jh"){ RK=S.subj; return socHome(); }
   const pool=PASSAGES.filter(p=>p.level===S.level), set=eset(S.level), es=estats(S.level);
   const list=S.eall?pool:set.map(id=>pool.find(p=>p.id===id)).filter(Boolean);
@@ -1774,7 +1780,8 @@ function route(){const id=location.hash.slice(1);
   else if(id.startsWith("drill-")&&ED==="jh"){ if(!dcur) startDrill(id.slice(6),S.dmode); }
   else if(id==="wallet"){ if(!wv) openWallet(); }
   else if((id.startsWith("soc-")||id.startsWith("sci-"))&&ED==="jh"){ RK=id.slice(0,3); const u=RD().units.find(x=>RK+"-"+x.id===id); if(u&&(!scur||scur.id!==u.id)) openSoc(u.id); else if(!u&&!qz) home(); }
-  else if(cur||mcur||dcur||scur||qz||wv) home();}
+  else if(id==="chi"&&ED==="jh"){ if(!cq){S.subj="chi";home();} }
+  else if(cur||mcur||dcur||scur||qz||wv||cq) home();}
 window.addEventListener("hashchange",route);
 $("#app").innerHTML='<div class="loading">載入題庫中…</div>';
 loadContent().then(()=>{
@@ -1797,6 +1804,212 @@ if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigat
 try{localStorage.setItem("eng-edition",ED)}catch(e){}
 
 // 換頁時更新「目前累積到誰」的點數標示
+
+// ═════════ 📝 國語：國字注音手寫測驗（國中版）═════════
+// 題庫在 chinese.json（由 tools/build_chinese.py 產生）。
+// 在手寫板寫字 → 送到 Google 手寫辨識 → 自動批改；沒網路或電腦看錯時，可自己對答案（自評分數較少）。
+let cq=null;
+const CGRP=10;                       // 每組 10 題
+const CPTS={auto:5,self:2,wauto:2,wself:1};
+function chst(){S.chi=S.chi||{it:{},wrong:{},mock:{}};S.chi.mock=S.chi.mock||{};return S.chi;}
+function crec(k){const c=chst();return c.it[k]||(c.it[k]={});}
+function ctest(id){return CHI.tests.find(t=>t.id===id);}
+function citem(tid,n){const t=ctest(tid);return t&&t.items.find(x=>x.n===n);}
+function ctf(){return chst().tf||"all";}
+function cpass(it){const f=ctf();return f==="all"||f===it.t;}
+function cwrongKeys(){return Object.keys(chst().wrong).filter(k=>{const [tid,n]=k.split(":");return citem(tid,+n);});}
+const TONES=[["","ˉ 一聲"],["ˊ","ˊ 二聲"],["ˇ","ˇ 三聲"],["ˋ","ˋ 四聲"],["˙","˙ 輕聲"]];
+function zySplit(a){const tone=(a.match(/[ˊˇˋ˙]/)||[""])[0];return {sym:a.replace(/[ˊˇˋ˙ˉ]/g,""),tone};}
+// 手寫辨識結果裡長得像注音的字 → 注音符號
+const ZLOOK={"勹":"ㄅ","夂":"ㄆ","攵":"ㄆ","冂":"ㄇ","门":"ㄇ","匚":"ㄈ","こ":"ㄈ","刀":"ㄉ","力":"ㄌ","为":"ㄌ","了":"ㄋ","乃":"ㄋ","巜":"ㄍ","≪":"ㄍ","«":"ㄍ","《":"ㄍ","万":"ㄎ","厂":"ㄏ","丩":"ㄐ","く":"ㄑ","<":"ㄑ","〈":"ㄑ","丁":"ㄒ","T":"ㄒ","业":"ㄓ","彳":"ㄔ","イ":"ㄔ","尸":"ㄕ","日":"ㄖ","曰":"ㄖ","卩":"ㄗ","P":"ㄗ","ち":"ㄘ","厶":"ㄙ","ム":"ㄙ","一":"ㄧ","-":"ㄧ","—":"ㄧ","ー":"ㄧ","－":"ㄧ","_":"ㄧ","|":"ㄧ","丨":"ㄧ","l":"ㄧ","I":"ㄧ","乂":"ㄨ","x":"ㄨ","X":"ㄨ","×":"ㄨ","メ":"ㄨ","凵":"ㄩ","U":"ㄩ","u":"ㄩ","Y":"ㄚ","y":"ㄚ","丫":"ㄚ","乙":"ㄛ","さ":"ㄜ","世":"ㄝ","せ":"ㄝ","历":"ㄞ","幺":"ㄠ","又":"ㄡ","ヌ":"ㄡ","马":"ㄢ","与":"ㄣ","ら":"ㄣ","尢":"ㄤ","儿":"ㄦ","ル":"ㄦ","∠":"ㄥ","L":"ㄥ","乚":"ㄥ"};
+const ZDROP=/[ˊˇˋ˙ˉ'`´\/\\、丶ヽ·•.,，。ˆ^vV✓√\s]/g;
+function zyNorm(c){c=String(c).replace(ZDROP,"");if(!c) return null;let o="";
+  for(const ch of c){ if(/[ㄅ-ㄩ]/.test(ch)) o+=ch; else if(ZLOOK[ch]) o+=ZLOOK[ch]; else return null; }
+  return o||null;}
+// 形近、音近容易寫錯的字：辨識結果排在答案前面就算錯
+const CONF=["倫淪輪論掄綸","潰匱饋簣憒聵櫃","攙饞讒纔","姍珊跚刪柵","御禦馭","囑矚屬燭","狹俠轄挾峽陜","燎繚僚瞭療遼撩","覆復複腹","賦富","陷諂焰餡","廢發撥","沮詛阻咀狙","拷烤考銬","鋪舖捕浦哺補","儒孺濡糯蠕","窪洼蛙","昧味妹寐","甸句旬","拭試式軾","省醒","剝剁錄","羅蘿邏","檢撿儉險驗臉","拓托柘","帖貼站沾","攀扳","宰幸","聖怪","罕竿","淵","虧號","牢窂","鬱郁","頹穨","纏廛"];
+function confWith(c,ans){return CONF.some(g=>ans.some(a=>g.includes(a))&&g.includes(c));}
+function zcheck(cands,it){const ans=[it.a,...(it.alt||[])], top=cands.slice(0,3).map(c=>String(c).trim());
+  for(const c of top){ if(ans.includes(c)) return true; if(confWith(c,ans)) return false; } return false;}
+function ycheck(cands,it,tone){const {sym,tone:tt}=zySplit(it.a), v=cands.slice(0,8).map(zyNorm).filter(Boolean);
+  const symOk=!!v.length&&(v[0]===sym||(v.slice(0,3).includes(sym)&&v[0].length!==sym.length));
+  return {ok:symOk&&tone===tt, symOk, toneOk:tone===tt, saw:(v[0]||"")};}
+async function hwRecognize(strokes,w,h){
+  const ctl=window.AbortController?new AbortController():null, tm=setTimeout(()=>ctl&&ctl.abort(),9000);
+  try{
+    const body={options:"enable_pre_space",requests:[{writing_guide:{writing_area_width:Math.round(w),writing_area_height:Math.round(h)},
+      ink:strokes.map(s=>[s.x.map(Math.round),s.y.map(Math.round),s.t]),language:"zh_TW"}]};
+    const r=await fetch("https://inputtools.google.com/request?ime=handwriting&app=mobilesearch&cs=1&oe=UTF-8",
+      {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),signal:ctl?ctl.signal:undefined});
+    const j=await r.json(); if(j[0]!=="SUCCESS") return null;
+    return (j[1]&&j[1][0]&&j[1][0][1])||[];
+  }catch(e){ return null; } finally{ clearTimeout(tm); }
+}
+function chiQtext(it,big){
+  return esc(it.q).replace(/\{(.+?)\}/,(m,x)=>`<span class="ctg ${it.t}">${x}</span>`);
+}
+function cgroups(t){const g=[];for(let i=0;i<t.items.length;i+=CGRP) g.push(t.items.slice(i,i+CGRP));return g;}
+function chiHome(){
+  const c=chst(), wk=cwrongKeys(), f=ctf();
+  let h=`${subjBar()}<section class="hero"><h1>📝 ${esc(CHI.title||"國語")}</h1><p>${esc(CHI.desc||"")}</p>
+  <div class="rules" style="margin-top:10px">✍️ 在手寫板上寫字，按「送出」由電腦辨識批改｜每題第一次答對 <b>+${CPTS.auto}</b>｜電腦看錯、自己對答案答對 <b>+${CPTS.self}</b>｜錯題本答對 <b>+${CPTS.wauto}</b>｜模擬段考 90 分以上 <b>+20</b>、滿分 <b>+50</b><br>注音請<b>由左到右橫著寫</b>，聲調用按鈕選。</div></section>
+  <div class="wf"><span style="align-self:center;color:var(--muted);font-weight:700;font-size:14px">題型</span>${[["all","全部"],["zi","寫國字"],["zy","寫注音"]].map(([k,t])=>`<button class="${f===k?"on":""}" data-tf="${k}">${t}</button>`).join("")}</div>
+  <div class="sacts">
+    <button class="sact mock" id="cMock"><b>📝 模擬段考</b><small>隨機抽題、算分數${c.mock.best!=null?`・最高 ${c.mock.best} 分`:""}</small></button>
+    <button class="sact wrong" id="cWrong" ${wk.length?"":"disabled"}><b>❌ 錯題本</b><small>${wk.length?`還有 ${wk.length} 題要訂正`:"目前沒有錯題 👍"}</small></button>
+  </div>`;
+  if(!CHI.tests.length) h+=`<p class="hint">國語題庫載入失敗，請連上網路後重新開啟。</p>`;
+  CHI.tests.forEach(t=>{
+    h+=`<h3 class="sgrp">📘 ${esc(t.title)}${t.star?`<span class="star s2">★ ${esc(t.starLabel||"段考範圍")}</span>`:""}</h3>
+    <div class="exam2">📌 <b>範圍</b>：${esc(t.range||"")}・共 ${t.items.length} 題（寫國字 ${t.items.filter(i=>i.t==="zi").length}・寫注音 ${t.items.filter(i=>i.t==="zy").length}）</div><div class="plist">`;
+    cgroups(t).forEach((g,gi)=>{const gs=g.filter(cpass), done=gs.filter(i=>crec(t.id+":"+i.n).last!=null).length,
+      ok=gs.filter(i=>crec(t.id+":"+i.n).last===true).length, paid=g.filter(i=>crec(t.id+":"+i.n).paid).length;
+      h+=`<button class="pcard" data-t="${esc(t.id)}" data-g="${gi}" ${gs.length?"":"disabled"}>
+      <div class="pnum">${gi+1}</div>
+      <div class="pinfo"><div class="t">第 ${g[0].n}～${g[g.length-1].n} 題</div><div class="z">${esc(g.slice(0,3).map(i=>i.q.replace(/[{}]/g,"")).join("・"))}…</div>
+        <div class="badges"><span class="bdg ${gs.length&&done===gs.length?"done":""}">✅ 答對 ${ok}/${gs.length}</span><span class="bdg ${paid===g.length?"done":""}">⭐ 已得分 ${paid}/${g.length}</span></div></div>
+      <div class="chev">›</div></button>`;});
+    h+=`</div>`;});
+  h+=`<p class="hint">🔒 自動批改需要網路（使用 Google 手寫辨識）。沒網路時會改成自己對答案。<br>💡 電腦辨識若把形近字排在答案前面（例如寫成「倫」而答案是「淪」），就算錯。</p>`;
+  $("#app").innerHTML=h;
+  document.querySelectorAll(".wf [data-tf]").forEach(b=>b.onclick=()=>{chst().tf=b.dataset.tf;save();keepY(chiHome);});
+  document.querySelectorAll(".pcard[data-g]").forEach(b=>b.onclick=()=>{const t=ctest(b.dataset.t), g=cgroups(t)[+b.dataset.g].filter(cpass);
+    chiStart("grp",g.map(i=>[t.id,i.n]),`第 ${g[0].n}～${g[g.length-1].n} 題`);});
+  $("#cMock").onclick=chiMockPick; const w=$("#cWrong"); if(w) w.onclick=()=>chiStart("wrong",shuffle(cwrongKeys().map(k=>{const [tid,n]=k.split(":");return [tid,+n];})),"錯題本");
+  bindSubj(); window.scrollTo(0,0);
+}
+function chiMockPick(){
+  const c=chst(); cq=null; location.hash="chi";
+  $("#app").innerHTML=`<button class="back" id="back">‹ 國語</button><h2 class="ptitle">📝 模擬段考</h2>
+  <p class="psub">從二段範圍 100 題隨機抽題（題型：${({all:"全部",zi:"只寫國字",zy:"只寫注音"})[ctf()]}）</p>
+  <div class="wf"><span style="align-self:center;color:var(--muted);font-weight:700;font-size:14px">題數</span>${[20,50,100].map(n=>`<button class="${(c.mockN||20)===n?"on":""}" data-n="${n}">${n} 題</button>`).join("")}</div>
+  <button class="nextb" id="goM">開始考試 ▶</button>`;
+  $("#back").onclick=()=>{S.subj="chi";home();};
+  document.querySelectorAll(".wf button").forEach(b=>b.onclick=()=>{c.mockN=+b.dataset.n;save();document.querySelectorAll(".wf button").forEach(x=>x.classList.toggle("on",x===b));});
+  $("#goM").onclick=()=>{const pool=[];CHI.tests.forEach(t=>t.items.filter(cpass).forEach(i=>pool.push([t.id,i.n])));
+    chiStart("mock",shuffle(pool).slice(0,Math.min(c.mockN||20,pool.length)),"模擬段考");};
+  window.scrollTo(0,0);
+}
+function chiStart(mode,list,label){ if(!list.length) return;
+  cq={mode,list,label,i:0,ok:0,earned:0,miss:[],st:null}; location.hash="chi"; chiRender(); window.scrollTo(0,0); }
+function cst(){return cq.st||(cq.st={ink:[],tone:null,tries:0,res:null,busy:false,img:null,saw:""});}
+function chiRender(){
+  const z=cq, n=z.list.length, done=z.i>=n;
+  let h=`<button class="back" id="back">‹ 國語</button><h2 class="ptitle">${z.mode==="mock"?"📝 模擬段考":z.mode==="wrong"?"❌ 錯題本":"✍️ "+esc(z.label)}</h2>
+    <p class="psub">${z.mode==="mock"?`每題 ${Math.round(100/n*10)/10} 分`:z.mode==="wrong"?"寫對就從錯題本移除":"國一上二段・國字注音"}・本回得 ${z.earned} 點</p>
+    <div class="dbar"><div class="dprog"><i style="width:${Math.min(z.i,n)/n*100}%"></i></div><span class="mult">${Math.min(z.i+1,n)} / ${n}</span></div>`;
+  if(done){
+    const sc=Math.round(z.ok/n*100);
+    h+=`<div class="sum"><div><div class="big">${z.mode==="mock"?sc+" 分":z.ok+" / "+n}</div><div class="s">答對 ${z.ok} 題・本回得 ${z.earned} 點</div></div></div>`;
+    if(z.miss.length){ h+=`<div class="keyc"><h3>要訂正的 ${z.miss.length} 題（已放進錯題本）</h3><div class="tw"><table><tr><th>題號</th><th>題目</th><th>答案</th></tr>${z.miss.map(([tid,nn])=>{const it=citem(tid,nn);return `<tr><td>${nn}</td><td>${it.q.replace(/\{(.+?)\}/,"「$1」")}</td><td><b>${esc(it.a)}</b>${it.alt?"（"+esc(it.alt.join("、"))+"）":""}</td></tr>`;}).join("")}</table></div></div>`; }
+    else h+=`<p class="hint">全部寫對，太厲害了！🎉</p>`;
+    h+=`<button class="nextb" id="again">${z.mode==="mock"?"再考一次 ▶":"回國語 ▶"}</button>`;
+    $("#app").innerHTML=h; $("#back").onclick=()=>{S.subj="chi";home();};
+    $("#again").onclick=()=>{ if(z.mode==="mock") chiMockPick(); else {S.subj="chi";home();} };
+    return;
+  }
+  const [tid,nn]=z.list[z.i], it=citem(tid,nn), st=cst(), zy=it.t==="zy", target=(it.q.match(/\{(.+?)\}/)||[])[1];
+  h+=`<div class="q cq"><div class="qtag">第 ${nn} 題・${zy?"看國字寫注音":"看注音寫國字"}</div>
+    <div class="cqt">${chiQtext(it)}</div>
+    <div class="cins">${zy?`寫出「<b>${esc(target)}</b>」的注音（橫著寫），再選聲調`:`寫出「<b>${esc(target)}</b>」的國字`}</div>`;
+  if(!st.res||st.res==="retry"){
+    h+=`<div class="hw ${zy?"zy":"zi"}"><canvas id="hwCv"></canvas></div>
+      <div class="hwbar"><button id="hwUndo">↶ 復原</button><button id="hwClr">🗑 清除</button></div>`;
+    if(zy) h+=`<div class="tones">${TONES.map(([k,t])=>`<button class="tn ${st.tone===k?"on":""}" data-k="${k}">${t}</button>`).join("")}</div>`;
+    h+=`<button class="nextb" id="hwGo" ${st.busy?"disabled":""}>${st.busy?"⏳ 辨識中…":"✅ 送出"}</button>`;
+    if(st.res==="retry") h+=`<p class="hint">再寫一次（練習用，不再計分）。</p>`;
+  }else{
+    const ans=esc(it.a)+(it.alt?`（也可寫 ${esc(it.alt.join("、"))}）`:"");
+    h+=`<div class="hwres">${st.img?`<img src="${st.img}" alt="你寫的">`:""}<div>`;
+    if(st.res==="ok") h+=`<b class="okc">✅ 答對了！${st.pts?`+${st.pts} 點`:""}</b><div>答案：<b class="cans">${ans}</b></div>`;
+    else if(st.res==="ok2") h+=`<b class="okc">✅ 這次寫對了！</b><div>答案：<b class="cans">${ans}</b></div><small>第一次寫錯，這題已放進錯題本。</small>`;
+    else if(st.res==="self") h+=`<b class="okc">🙋 自己對答案：寫對 ${st.pts?`+${st.pts} 點`:""}</b><div>答案：<b class="cans">${ans}</b></div>`;
+    else if(st.res==="selfbad") h+=`<b class="badc">✗ 寫錯了</b><div>答案：<b class="cans">${ans}</b></div>`;
+    else if(st.res==="off") h+=`<b class="badc">📵 無法連線辨識</b><div>請和答案比一比：<b class="cans">${ans}</b></div>`;
+    else h+=`<b class="badc">✗ 不對喔</b><div>電腦看到：<b>${esc(st.saw||"（看不出來）")}</b></div><div>正確答案：<b class="cans">${ans}</b></div>`;
+    h+=`</div></div>`;
+    if(st.res==="off") h+=`<div class="cbtn"><button class="cw" id="cSelfN">✗ 我寫錯了</button><button class="ck" id="cSelfY">✓ 我寫對了</button></div>`;
+    else{
+      if(st.res==="bad"){ h+=`<div class="cbtn"><button class="cw" id="cRetry">✏️ 再寫一次</button>${st.tries===1?`<button class="ck" id="cOver">🙋 電腦看錯了，我寫對了</button>`:""}</div>`; }
+      h+=`<button class="nextb" id="cNext">${z.i+1>=n?"看結果":"下一題 ▶"}</button>`;
+    }
+  }
+  h+=`</div>`;
+  $("#app").innerHTML=h;
+  $("#back").onclick=()=>{S.subj="chi";home();};
+  if(!st.res||st.res==="retry") hwBind(it);
+  const nx=$("#cNext"); if(nx) nx.onclick=()=>{z.i++; z.st=null;
+    if(z.i>=n&&z.mode==="mock"){const sc=Math.round(z.ok/n*100), m=chst().mock; m.best=Math.max(m.best||0,sc); m.n=(m.n||0)+1;
+      if(n>=20&&sc===100){z.earned+=50;addPoints(50,"國語模擬段考滿分！");} else if(n>=20&&sc>=90){z.earned+=20;addPoints(20,"國語模擬段考 90 分以上");} save();}
+    chiRender(); window.scrollTo(0,0);};
+  const rt=$("#cRetry"); if(rt) rt.onclick=()=>{st.res="retry"; st.ink=[]; st.tone=null; keepY(chiRender);};
+  const ov=$("#cOver"); if(ov) ov.onclick=()=>{chiFix(it,tid); keepY(chiRender);};
+  const sy=$("#cSelfY"); if(sy) sy.onclick=()=>{chiFinal(it,tid,true,"self"); st.res="self"; keepY(chiRender);};
+  const sn=$("#cSelfN"); if(sn) sn.onclick=()=>{chiFinal(it,tid,false,"self"); st.res="selfbad"; keepY(chiRender);};
+}
+// 第一次作答定案：給分、錯題本
+function chiFinal(it,tid,ok,how){
+  const z=cq, st=cst(), k=tid+":"+it.n, r=crec(k), w=chst().wrong; let p=0;
+  r.last=ok; r.n=(r.n||0)+1;
+  if(ok){ z.ok++; delete w[k];
+    if(z.mode==="wrong") p=how==="auto"?CPTS.wauto:CPTS.wself;
+    else if(!r.paid){ p=how==="auto"?CPTS.auto:CPTS.self; r.paid=how; } }
+  else { w[k]=1; z.miss.push([tid,it.n]); }
+  st.pts=p; z.earned+=p; save(); if(p) addPoints(p,(how==="self"?"自己對答案・":"")+"第 "+it.n+" 題"); else updatePills();
+}
+// 電腦看錯：改成自評答對
+function chiFix(it,tid){
+  const z=cq, st=cst(), k=tid+":"+it.n, r=crec(k); z.miss=z.miss.filter(([a,b])=>!(a===tid&&b===it.n));
+  delete chstWrong()[k]; r.last=true; z.ok++; let p=0;
+  if(z.mode==="wrong") p=CPTS.wself; else if(!r.paid){ p=CPTS.self; r.paid="self"; }
+  st.pts=p; st.res="self"; z.earned+=p; save(); if(p) addPoints(p,"自己對答案・第 "+it.n+" 題");
+}
+function chstWrong(){return chst().wrong;}
+// ── 手寫板 ──
+function hwBind(it){
+  const cv=$("#hwCv"), st=cst(), zy=it.t==="zy", box=cv.parentElement;
+  const W=Math.min(box.clientWidth, zy?460:300), H=zy?150:W, d=window.devicePixelRatio||1;
+  cv.style.width=W+"px"; cv.style.height=H+"px"; cv.width=Math.round(W*d); cv.height=Math.round(H*d);
+  const g=cv.getContext("2d"); g.setTransform(d,0,0,d,0,0);
+  const t0=st.t0||(st.t0=Date.now());
+  function guide(){ g.clearRect(0,0,W,H); g.fillStyle="#fff"; g.fillRect(0,0,W,H);
+    g.strokeStyle="#F1C9A5"; g.lineWidth=1.5; g.setLineDash([]); g.strokeRect(1,1,W-2,H-2);
+    g.setLineDash([6,6]); g.strokeStyle="#F3D9C2"; g.beginPath();
+    if(zy){ for(let i=1;i<4;i++){g.moveTo(W*i/4,6);g.lineTo(W*i/4,H-6);} }
+    else { g.moveTo(W/2,4);g.lineTo(W/2,H-4);g.moveTo(4,H/2);g.lineTo(W-4,H/2); }
+    g.stroke(); g.setLineDash([]); }
+  function line(s){ if(!s.x.length) return; g.strokeStyle="#1F2A44"; g.fillStyle="#1F2A44"; g.lineWidth=zy?4:6; g.lineCap="round"; g.lineJoin="round";
+    if(s.x.length===1){g.beginPath();g.arc(s.x[0],s.y[0],g.lineWidth/2,0,7);g.fill();return;}
+    g.beginPath(); g.moveTo(s.x[0],s.y[0]); for(let i=1;i<s.x.length;i++) g.lineTo(s.x[i],s.y[i]); g.stroke(); }
+  function draw(){ guide(); st.ink.forEach(line); if(st.cur) line(st.cur); }
+  draw();
+  const pt=e=>{const r=cv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top];};
+  cv.onpointerdown=e=>{ if(st.busy) return; e.preventDefault(); cv.setPointerCapture(e.pointerId); const [x,y]=pt(e); st.cur={x:[x],y:[y],t:[Date.now()-t0]}; draw(); };
+  cv.onpointermove=e=>{ if(!st.cur) return; e.preventDefault(); (e.getCoalescedEvents?e.getCoalescedEvents():[e]).forEach(v=>{const [x,y]=pt(v); st.cur.x.push(x); st.cur.y.push(y); st.cur.t.push(Date.now()-t0);}); draw(); };
+  const up=()=>{ if(!st.cur) return; st.ink.push(st.cur); st.cur=null; draw(); };
+  cv.onpointerup=up; cv.onpointercancel=up;
+  $("#hwUndo").onclick=()=>{st.ink.pop(); draw();};
+  $("#hwClr").onclick=()=>{st.ink=[]; draw();};
+  document.querySelectorAll(".tn").forEach(b=>b.onclick=()=>{st.tone=b.dataset.k; document.querySelectorAll(".tn").forEach(x=>x.classList.toggle("on",x===b));});
+  $("#hwGo").onclick=async()=>{
+    if(st.busy) return;
+    if(!st.ink.length){ toast("先在格子裡寫字"); return; }
+    if(zy&&st.tone===null){ toast("請點選聲調"); return; }
+    st.busy=true; const b=$("#hwGo"); b.disabled=true; b.textContent="⏳ 辨識中…";
+    st.img=cv.toDataURL("image/png");
+    const cands=await hwRecognize(st.ink,W,H); st.busy=false;
+    if(!cq||cq.st!==st) return;               // 已經離開這題
+    const [tid]=cq.list[cq.i], first=st.tries===0; st.tries++;
+    if(cands===null){ if(first){ st.res="off"; } else { st.res="bad"; st.saw="（沒有網路，無法辨識）"; } keepY(chiRender); return; }
+    let ok, saw;
+    if(zy){ const r=ycheck(cands,it,st.tone); ok=r.ok; saw=(r.saw||String(cands[0]||""))+(st.tone||"")+(r.symOk&&!r.toneOk?"（聲調不對）":""); }
+    else { ok=zcheck(cands,it); saw=String(cands[0]||"").trim(); }
+    st.saw=saw;
+    if(first){ chiFinal(it,tid,ok,"auto"); st.res=ok?"ok":"bad"; }
+    else st.res=ok?"ok2":"bad";
+    keepY(chiRender);
+  };
+}
 
 // ───────── ✏️ 計算紙（數學、特訓用的手寫板）─────────
 document.body.insertAdjacentHTML("beforeend",`<button class="padfab" id="padFab">✏️ 計算紙</button>
@@ -1851,5 +2064,5 @@ function padSync(){ // 每一科都有計算紙：數學／特訓／英文文章
   $("#padFab").classList.toggle("on",!!k);
   if(!k){ if(PAD.on) padClose(); PAD.key=null; return; }
   if(k!==PAD.key){ PAD.strokes=[]; PAD.key=k; if(PAD.on) padDraw(); } }
-["home","openPassage","openUnit","renderDrill","openWallet","openSoc","renderQz","mockPick"].forEach(fn=>{const f=window[fn]; window[fn]=function(){const r=f.apply(this,arguments); updatePills(); padSync(); return r;};});
+["home","openPassage","openUnit","renderDrill","openWallet","openSoc","renderQz","mockPick","chiHome","chiRender","chiMockPick"].forEach(fn=>{const f=window[fn]; window[fn]=function(){const r=f.apply(this,arguments); updatePills(); padSync(); return r;};});
 updatePills();
