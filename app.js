@@ -1792,7 +1792,7 @@ loadContent().then(()=>{
   // 一次性補點：國語手寫辨識誤判（2026/11/30），每台裝置只補一次
   // 一次性補差額：21:22 之後在舊程式上「自己對答案／電腦看錯」只拿到 2 點的題，每題補 3 點（補到 5 點）
   if(ED==="jh"&&!S.fixSelf3){ S.fixSelf3=1; const t0=Date.parse("2026-11-30T13:22:00Z");
-    const k=S.log.filter(x=>x.t>=t0&&x.n===2&&x.k==="earn"&&/國語/.test(x.r||"")&&/自己對答案/.test(x.r||"")).length;
+    const k=S.log.filter(x=>x.t>=t0&&x.n===2&&x.k==="earn"&&/國語/.test(x.r||"")&&/自己對答案/.test(x.r||"")&&!/錯題本/.test(x.r||"")).length;
     if(k){ S.pts+=3*k; logPush(3*k,`國語・自己對答案補差額（${k} 題 × 3）`,"earn"); save(); updatePills(); setTimeout(()=>toast(`+${3*k} 柚子點數　自己對答案補到每題 5 點`,2600),3400); } }
   if(ED==="jh"&&!S.fix36){ S.fix36=1; S.pts+=36; logPush(36,"國語・手寫辨識誤判補點","earn"); save(); updatePills(); setTimeout(()=>toast("+36 柚子點數　國語辨識誤判補點",2600),700); }
   const startId=location.hash.slice(1);
