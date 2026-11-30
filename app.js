@@ -1789,6 +1789,8 @@ loadContent().then(()=>{
   if(S.cver&&CONTENT.version>S.cver) setTimeout(()=>addPoints(0,"題庫已更新！"),600);
   if(!S.cver) S.seen=PASSAGES.map(p=>p.id);
   S.cver=CONTENT.version; save();
+  // 一次性補點：國語手寫辨識誤判（2026/11/30），每台裝置只補一次
+  if(ED==="jh"&&!S.fix36){ S.fix36=1; S.pts+=36; logPush(36,"國語・手寫辨識誤判補點","earn"); save(); updatePills(); setTimeout(()=>toast("+36 柚子點數　國語辨識誤判補點",2600),700); }
   const startId=location.hash.slice(1);
   if(S.mver&&MATHV>S.mver) setTimeout(()=>addPoints(0,"數學題庫已更新！"),900);
   if(!S.mver) S.mseen=MATH.map(u=>u.id);
@@ -1810,7 +1812,7 @@ try{localStorage.setItem("eng-edition",ED)}catch(e){}
 // 在手寫板寫字 → 送到 Google 手寫辨識 → 自動批改；沒網路或電腦看錯時，可自己對答案（自評分數較少）。
 let cq=null;
 const CGRP=10;                       // 每組 10 題
-const CPTS={auto:5,self:2,wauto:2,wself:1};
+const CPTS={auto:5,self:5,wauto:2,wself:2};   // 電腦看錯、手動改正也算 5 點
 function chst(){S.chi=S.chi||{it:{},wrong:{},mock:{}};S.chi.mock=S.chi.mock||{};return S.chi;}
 function crec(k){const c=chst();return c.it[k]||(c.it[k]={});}
 function ctest(id){return CHI.tests.find(t=>t.id===id);}
@@ -1852,7 +1854,7 @@ function cgroups(t){const g=[];for(let i=0;i<t.items.length;i+=CGRP) g.push(t.it
 function chiHome(){
   const c=chst(), wk=cwrongKeys(), f=ctf();
   let h=`${subjBar()}<section class="hero"><h1>📝 ${esc(CHI.title||"國語")}</h1><p>${esc(CHI.desc||"")}</p>
-  <div class="rules" style="margin-top:10px">✍️ 在手寫板上寫字，按「送出」由電腦辨識批改｜每題第一次答對 <b>+${CPTS.auto}</b>｜電腦看錯、自己對答案答對 <b>+${CPTS.self}</b>｜錯題本答對 <b>+${CPTS.wauto}</b>｜模擬段考 90 分以上 <b>+20</b>、滿分 <b>+50</b><br>注音請<b>由左到右橫著寫</b>，聲調用按鈕選。</div></section>
+  <div class="rules" style="margin-top:10px">✍️ 在手寫板上寫字，按「送出」由電腦辨識批改｜每題第一次答對 <b>+${CPTS.auto}</b>｜電腦看錯、手動改正答對也 <b>+${CPTS.self}</b>｜錯題本答對 <b>+${CPTS.wauto}</b>｜模擬段考 90 分以上 <b>+20</b>、滿分 <b>+50</b><br>注音請<b>由左到右橫著寫</b>，聲調用按鈕選。</div></section>
   <div class="wf"><span style="align-self:center;color:var(--muted);font-weight:700;font-size:14px">題型</span>${[["all","全部"],["zi","寫國字"],["zy","寫注音"]].map(([k,t])=>`<button class="${f===k?"on":""}" data-tf="${k}">${t}</button>`).join("")}</div>
   <div class="sacts">
     <button class="sact mock" id="cMock"><b>📝 模擬段考</b><small>隨機抽題、算分數${c.mock.best!=null?`・最高 ${c.mock.best} 分`:""}</small></button>
