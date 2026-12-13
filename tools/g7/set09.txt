@@ -1,0 +1,470 @@
+// 國一短文 set09：書信、日記、公告
+
+@ g7-181 | An Email to a Pen Pal | 給筆友的電子郵件
+> Dear Emma,
+> Thank you for your last email. I loved the photos of your dog. He is so cute!
+> You asked me about my school life. I get up at six thirty every day. School starts at seven forty and {ends} at four. We have seven classes a day. My favorite subject is English because my teacher is very interesting. I don't like P.E. very much {because} I'm not good at sports.
+> After school, I go to a cram school two days a week. Many students in Taiwan {do} that. On weekends, I like to read novels and play games {with} my brother.
+> What do you usually do after school? Please write back {soon}.
+> Your friend,
+> Ming
+= 親愛的艾瑪：
+= 謝謝你上一封電子郵件。
+= 我很喜歡你的狗狗照片。
+= 牠好可愛！
+= 你問我學校生活的事。
+= 我每天六點半起床。
+= 學校七點四十分開始，四點結束。
+= 我們一天有七節課。
+= 我最喜歡的科目是英文，因為我的老師很有趣。
+= 我不太喜歡體育課，因為我不擅長運動。
+= 放學後，我一星期去補習班兩天。
+= 台灣很多學生都這樣。
+= 週末時，我喜歡看小說，和我弟弟玩遊戲。
+= 你放學後通常做什麼？
+= 請盡快回信。
+= 你的朋友
+= 明
+c ends / end / ending / ended # 主詞 School，現在式 ends，和 starts 並列。
+c because / so / but / or # 說明不喜歡體育課的原因：because。
+c do / does / did / doing # 主詞 Many students 複數，代替前面的動作：do。
+c with / to / for / at # 和弟弟一起玩：with。
+c soon / late / ago / slowly # write back soon：盡快回信。
+q What is Ming's favorite subject? ｜ 明最喜歡的科目是什麼？
++ English. ｜ 英文。
+- P.E. ｜ 體育。
+- Math. ｜ 數學。
+- Music. ｜ 音樂。
+x My favorite subject is English.
+q How many days a week does Ming go to cram school? ｜ 明一星期去補習班幾天？
++ Two. ｜ 兩天。
+- Seven. ｜ 七天。
+- Four. ｜ 四天。
+- Five. ｜ 五天。
+x I go to a cram school two days a week.
+q Why did Ming write this email? ｜ 明為什麼寫這封電子郵件？
++ To answer Emma's question about school life. ｜ 回答艾瑪關於學校生活的問題。
+- To send photos of a dog. ｜ 寄狗狗的照片。
+- To invite Emma to Taiwan. ｜ 邀請艾瑪來台灣。
+- To say sorry. ｜ 道歉。
+x You asked me about my school life.
+d pen=n. 筆；pen pal 筆友; pal=n. 朋友; email=n. 電子郵件; subject=n. 科目; p.e.=n. 體育課; cram=v. 填塞；cram school 補習班; novels=n. 小說（複數）
+
+@ g7-182 | My Diary: Sports Day | 我的日記：運動會
+> Friday, November 15, Sunny
+> Today was our school's Sports Day. I was in the 100-meter race. Before the race, my legs were shaking because I was so {nervous}.
+> When the race started, I ran as fast as I could. I was in third place, but near the end, I passed one runner. I {finished} second! My classmates cheered loudly for me.
+> In the afternoon, our class was in the tug-of-war. The other class was much {stronger} than us. We pulled with all our might, but we lost. Some of my classmates cried. Our teacher said, "It's OK. You all did {your} best."
+> I am tired now, but it was a great day. I will {never} forget it.
+= 十一月十五日，星期五，晴
+= 今天是我們學校的運動會。
+= 我參加一百公尺賽跑。
+= 比賽前，我的腿一直在發抖，因為我太緊張了。
+= 比賽開始時，我盡全力跑得最快。
+= 我原本是第三名，但快到終點時，我超越了一位跑者。
+= 我得到第二名！
+= 我的同學大聲為我歡呼。
+= 下午，我們班參加拔河。
+= 另一班比我們強壯得多。
+= 我們用盡全力拉，但還是輸了。
+= 我有些同學哭了。
+= 我們老師說：「沒關係。
+= 你們都盡力了。」
+= 我現在很累，但今天很棒。
+= 我永遠不會忘記這一天。
+c nervous / relaxed / bored / sleepy # 腿在發抖，因為很「緊張」。
+c finished / finish / finishes / finishing # 過去的事：finished。
+c stronger / strong / strongest / more strong # much + 比較級 stronger。
+c your / you / yours / yourself # do one's best：盡力；主詞 You → your best。
+c never / ever / always / often # will never forget：永遠不會忘記。
+q Why were the writer's legs shaking before the race? ｜ 賽跑前作者的腿為什麼發抖？
++ The writer was nervous. ｜ 作者很緊張。
+- It was cold. ｜ 天氣很冷。
+- The writer was hurt. ｜ 作者受傷了。
+- The writer was hungry. ｜ 作者很餓。
+x my legs were shaking because I was so nervous.
+q What place did the writer get in the race? ｜ 作者在賽跑中得第幾名？
++ Second. ｜ 第二名。
+- First. ｜ 第一名。
+- Third. ｜ 第三名。
+- Last. ｜ 最後一名。
+x I finished second!
+q What happened in the tug-of-war? ｜ 拔河比賽發生了什麼事？
++ The writer's class lost. ｜ 作者的班級輸了。
+- The writer's class won. ｜ 作者的班級贏了。
+- The teacher cried. ｜ 老師哭了。
+- The rope broke. ｜ 繩子斷了。
+x We pulled with all our might, but we lost.
+d diary=n. 日記; shaking=v. 發抖（shake）; runner=n. 跑者; passed=v. 超越（pass 的過去式）; cheered=v. 歡呼（cheer 的過去式）; tug-of-war=n. 拔河; might=n. 力量；with all our might 用盡全力
+
+@ g7-183 | School Trip Notice | 校外教學通知
+> Notice to All Seventh Graders
+> Our school trip will be on Thursday, April 17. We will visit the National Palace Museum in the morning {and} the Taipei Children's Amusement Park in the afternoon.
+> Please arrive at school by 7:40. The buses will leave at 8:00 {sharp}. We will come back to school at about 4:30.
+> Things to bring: lunch, a water bottle, a raincoat, and some pocket money. Don't bring {more} than 500 dollars.
+> Please wear your school uniform and comfortable shoes. Remember to stay with your group {at} all times.
+> If you can't go, please tell your homeroom teacher {before} April 10.
+= 給所有七年級學生的通知
+= 我們的校外教學將在四月十七日星期四。
+= 我們早上會參觀故宮博物院，下午去台北市兒童新樂園。
+= 請在七點四十分前到校。
+= 公車會在八點整準時出發。
+= 我們大約四點半回到學校。
+= 要帶的東西：午餐、水壺、雨衣和一些零用錢。
+= 不要帶超過五百元。
+= 請穿學校制服和舒服的鞋子。
+= 記得隨時和你的小組待在一起。
+= 如果你不能去，請在四月十日前告訴你的導師。
+c and / but / or / so # 早上去博物館「和」下午去樂園：and。
+c sharp / late / early / slow # 8:00 sharp：八點整。
+c more / less / much / many # more than…：超過…。
+c at / in / on / for # at all times：隨時。
+c before / after / since / until # 在四月十日「之前」告知：before。
+q Where will the students go in the afternoon? ｜ 學生下午會去哪裡？
++ The Taipei Children's Amusement Park. ｜ 台北市兒童新樂園。
+- The National Palace Museum. ｜ 故宮博物院。
+- The Taipei Zoo. ｜ 台北動物園。
+- Back to school. ｜ 回學校。
+x the Taipei Children's Amusement Park in the afternoon.
+q When should students arrive at school? ｜ 學生應該幾點前到校？
++ By 7:40. ｜ 七點四十分前。
+- By 8:00. ｜ 八點前。
+- By 4:30. ｜ 四點半前。
+- By 7:00. ｜ 七點前。
+x Please arrive at school by 7:40.
+q What is NOT on the list of things to bring? ｜ 哪一樣「不在」要帶的東西清單上？
++ A camera. ｜ 相機。
+- Lunch. ｜ 午餐。
+- A raincoat. ｜ 雨衣。
+- A water bottle. ｜ 水壺。
+x 要帶的是 lunch, water bottle, raincoat, pocket money。
+d notice=n. 通知; seventh=adj. 第七的; graders=n. …年級生（複數）; national=adj. 國家的; palace=n. 宮殿；National Palace Museum 故宮博物院; museum=n. 博物館; amusement=n. 娛樂；amusement park 遊樂園; sharp=adv. （時間）整; raincoat=n. 雨衣; pocket=n. 口袋；pocket money 零用錢; camera=n. 相機; children's=n. 兒童的
+
+@ g7-184 | A Postcard from Kenting | 墾丁寄來的明信片
+> Dear Grandma,
+> I'm writing to you from Kenting! We arrived here two days ago. The weather is hot and sunny every day, and the sea is {so} blue.
+> Yesterday, we went snorkeling. I saw many colorful fish and {even} a small sea turtle! It was amazing. Today, we rode bikes along the coast and watched the sunset at a lighthouse. Dad took lots of pictures. I will show you when I get {back}.
+> The food here is great, too. Last night, we ate fresh seafood {at} the night market on Kenting Street.
+> I miss you. I bought you a pretty shell necklace. I hope you will {like} it.
+> Love,
+> Annie
+= 親愛的奶奶：
+= 我在墾丁寫信給您！
+= 我們兩天前到這裡。
+= 這裡每天天氣都很熱又晴朗，海好藍。
+= 昨天，我們去浮潛。
+= 我看到很多色彩繽紛的魚，甚至還有一隻小海龜！
+= 太神奇了。
+= 今天，我們沿著海岸騎腳踏車，並在燈塔看夕陽。
+= 爸爸拍了好多照片。
+= 我回去時會給您看。
+= 這裡的食物也很棒。
+= 昨天晚上，我們在墾丁大街的夜市吃新鮮海鮮。
+= 我想念您。
+= 我幫您買了一條漂亮的貝殼項鍊。
+= 希望您會喜歡。
+= 愛您的
+= 安妮
+c so / such / too / very much # 修飾形容詞 blue：so blue 好藍。
+c even / ever / only / just # 「甚至」看到海龜：even。
+c back / up / out / off # get back：回來。
+c at / on / in / by # 在夜市：at the night market。
+c like / likes / liked / liking # will + 原形動詞 like。
+q When did Annie's family arrive in Kenting? ｜ 安妮一家什麼時候到墾丁？
++ Two days ago. ｜ 兩天前。
+- Yesterday. ｜ 昨天。
+- Today. ｜ 今天。
+- A week ago. ｜ 一星期前。
+x We arrived here two days ago.
+q What did Annie see when she went snorkeling? ｜ 安妮浮潛時看到什麼？
++ Colorful fish and a sea turtle. ｜ 色彩繽紛的魚和一隻海龜。
+- A big shark. ｜ 一隻大鯊魚。
+- A lighthouse. ｜ 一座燈塔。
+- Dolphins. ｜ 海豚。
+x I saw many colorful fish and even a small sea turtle!
+q What did Annie buy for Grandma? ｜ 安妮幫奶奶買了什麼？
++ A shell necklace. ｜ 一條貝殼項鍊。
+- Some seafood. ｜ 一些海鮮。
+- A postcard. ｜ 一張明信片。
+- A picture. ｜ 一張照片。
+x I bought you a pretty shell necklace.
+d postcard=n. 明信片; kenting=n. 墾丁; snorkeling=n. 浮潛; colorful=adj. 色彩繽紛的; coast=n. 海岸; lighthouse=n. 燈塔; necklace=n. 項鍊; shell=n. 貝殼; shark=n. 鯊魚; dolphins=n. 海豚（複數）
+
+@ g7-185 | Lost and Found | 失物招領
+> LOST: A Blue Backpack
+> I lost my blue backpack last Friday afternoon. I think I left it {in} the school gym after basketball practice.
+> The backpack has a small yellow duck on it. Inside, there are my math book, a pencil case, and a black jacket. My name, Kevin Lee, is written {on} the math book.
+> The backpack is very important to me {because} my grandfather gave it to me before he moved to Kaohsiung.
+> If you find it, please take it to the school office {or} call me at 0912-345-678. I will give you a box of chocolates as a thank-you gift. Thank you {very} much!
+= 遺失：藍色背包
+= 我上星期五下午弄丟了我的藍色背包。
+= 我想我是在籃球練習後把它留在學校體育館裡了。
+= 背包上有一隻黃色小鴨子。
+= 裡面有我的數學課本、一個鉛筆盒和一件黑色夾克。
+= 我的名字李凱文寫在數學課本上。
+= 這個背包對我很重要，因為那是我爺爺搬到高雄前送給我的。
+= 如果你找到它，請送到學校辦公室或打電話給我，號碼是 0912-345-678。
+= 我會送你一盒巧克力當作謝禮。
+= 非常謝謝你！
+c in / on / at / under # 在體育館「裡」：in the gym。
+c on / in / at / by # 寫在書上：on the math book。
+c because / so / but / or # 說明背包很重要的原因：because。
+c or / and / but / so # 送到辦公室「或」打電話：or。
+c very / so / too / a # Thank you very much!
+q Where did Kevin probably leave his backpack? ｜ 凱文可能把背包留在哪裡？
++ In the school gym. ｜ 學校體育館。
+- In the classroom. ｜ 教室。
+- On the bus. ｜ 公車上。
+- At home. ｜ 家裡。
+x I think I left it in the school gym after basketball practice.
+q What is NOT in the backpack? ｜ 背包裡「沒有」什麼？
++ A basketball. ｜ 一顆籃球。
+- A math book. ｜ 一本數學課本。
+- A pencil case. ｜ 一個鉛筆盒。
+- A black jacket. ｜ 一件黑色夾克。
+x 裡面有 math book, pencil case, black jacket。
+q Why is the backpack important to Kevin? ｜ 為什麼背包對凱文很重要？
++ His grandfather gave it to him. ｜ 那是爺爺送他的。
+- It is very expensive. ｜ 它很貴。
+- It has his money in it. ｜ 裡面有他的錢。
+- It is brand new. ｜ 它是全新的。
+x because my grandfather gave it to me.
+d backpack=n. 背包; gym=n. 體育館; jacket=n. 夾克; duck=n. 鴨子; chocolates=n. 巧克力（複數）; thank-you=adj. 感謝的; brand=n. 品牌；brand new 全新的
+
+@ g7-186 | Summer Camp | 夏令營
+> SUMMER ENGLISH CAMP
+> Do you want to have fun and learn English {at} the same time? Join our Summer English Camp!
+> Date: July 7 to July 11 (Monday to Friday)
+> Time: 9:00 to 4:00
+> Age: 12 to 15 years old
+> At the camp, you will play games, sing songs, and act in short plays. All our teachers are from English-speaking countries. On the last day, we will have a big party, and every student will get a {certificate}.
+> Price: 6,000 dollars (lunch included)
+> Sign up before June 20 and get 500 dollars {off}! If you come with a friend, you {both} get 300 dollars off.
+> Only 40 students can join, so sign up {soon}!
+= 夏季英語營
+= 你想同時玩得開心又學英文嗎？
+= 參加我們的夏季英語營吧！
+= 日期：七月七日到七月十一日（星期一到星期五）
+= 時間：九點到四點
+= 年齡：十二到十五歲
+= 在營隊裡，你會玩遊戲、唱歌，還會演出短劇。
+= 我們所有的老師都來自說英語的國家。
+= 最後一天，我們會舉辦一場大派對，每位學生都會拿到一張證書。
+= 價格：六千元（含午餐）
+= 六月二十日前報名，折價五百元！
+= 如果你和朋友一起來，你們兩人都可以折價三百元。
+= 只有四十位學生可以參加，所以快報名吧！
+c at / in / on / for # at the same time：同時。
+c certificate / ticket / lunch / gift # 營隊結束頒發「證書」certificate。
+c off / on / out / up # 500 dollars off：折價五百元。
+c both / all / each / either # 兩個人「都」：both。
+c soon / late / never / slowly # 名額有限，要「快」報名。
+q How long is the camp? ｜ 營隊有幾天？
++ Five days. ｜ 五天。
+- Seven days. ｜ 七天。
+- Two weeks. ｜ 兩星期。
+- One day. ｜ 一天。
+x July 7 to July 11 (Monday to Friday)
+q How much should a student pay if he signs up on June 10 alone? ｜ 一位學生六月十日自己報名，要付多少錢？
++ 5,500 dollars. ｜ 五千五百元。
+- 6,000 dollars. ｜ 六千元。
+- 5,700 dollars. ｜ 五千七百元。
+- 5,200 dollars. ｜ 五千二百元。
+x 六月二十日前報名折 500 元：6,000 − 500 = 5,500。
+q Who can join the camp? ｜ 誰可以參加這個營隊？
++ A 13-year-old student. ｜ 一位十三歲的學生。
+- A 10-year-old student. ｜ 一位十歲的學生。
+- A 17-year-old student. ｜ 一位十七歲的學生。
+- An English teacher. ｜ 一位英文老師。
+x Age: 12 to 15 years old
+d camp=n. 營隊; age=n. 年齡; act=v. 演出; plays=n. 戲劇（複數）; english-speaking=adj. 說英語的; certificate=n. 證書; included=adj. 包含在內的; price=n. 價格
+
+@ g7-187 | A Thank-You Card | 一張感謝卡
+> Dear Mr. Wang,
+> I want to say thank you {for} everything you did for me this year.
+> When I first came to this school, I didn't have any friends. I was shy and quiet. You noticed {that} I liked drawing, so you asked me to help make posters for our class. Because of that, I started talking to my classmates. Now I have many good friends.
+> You also helped me with my science. I used to get low grades, but you explained things patiently. Last week, I got 92 on my science test. I was {so} proud!
+> You are {not only} a great teacher but also a kind friend. I {will} never forget you.
+> Best wishes,
+> Sophie
+= 親愛的王老師：
+= 我想謝謝您今年為我做的一切。
+= 我剛來這所學校時，一個朋友也沒有。
+= 我很害羞又安靜。
+= 您注意到我喜歡畫畫，所以請我幫班上做海報。
+= 因為這樣，我開始和同學說話。
+= 現在我有很多好朋友。
+= 您也幫助我學自然科。
+= 我以前成績很差，但您很有耐心地解釋。
+= 上星期，我自然考了九十二分。
+= 我好驕傲！
+= 您不只是一位很棒的老師，也是一位親切的朋友。
+= 我永遠不會忘記您。
+= 祝福您
+= 蘇菲
+c for / to / of / with # thank you for…：為…感謝。
+c that / what / who / which # notice that + 子句：注意到…。
+c so / such / too / very much # 修飾形容詞 proud：so proud。
+c not only / either / both / neither # not only A but also B：不只 A 也 B。
+c will / am / do / was # will never：將永遠不會。
+q How was Sophie when she first came to the school? ｜ 蘇菲剛到學校時是怎樣的？
++ Shy and quiet. ｜ 害羞又安靜。
+- Noisy and funny. ｜ 吵鬧又好笑。
+- Popular. ｜ 很受歡迎。
+- Angry. ｜ 生氣。
+x I was shy and quiet.
+q How did Mr. Wang help Sophie make friends? ｜ 王老師怎麼幫蘇菲交朋友？
++ He asked her to help make posters. ｜ 他請她幫忙做海報。
+- He gave her a gift. ｜ 他送她禮物。
+- He let her lead the class. ｜ 他讓她當班長。
+- He moved her seat. ｜ 他換了她的座位。
+x you asked me to help make posters for our class.
+q What score did Sophie get on her science test? ｜ 蘇菲自然考了幾分？
++ 92. ｜ 九十二分。
+- 29. ｜ 二十九分。
+- 82. ｜ 八十二分。
+- 100. ｜ 一百分。
+x Last week, I got 92 on my science test.
+d noticed=v. 注意到（notice 的過去式）; shy=adj. 害羞的; posters=n. 海報（複數）; science=n. 自然科學; explained=v. 解釋（explain 的過去式）; patiently=adv. 有耐心地; seat=n. 座位; score=n. 分數
+
+
+@ g7-188 | Weekend Plans | 週末計畫
+> On Friday, Leo asked his friend Max, "What are you going {to} do this weekend?"
+> Max said, "I'm going to visit my aunt in Taoyuan on Saturday. She has a big farm. We will pick strawberries. How {about} you?"
+> Leo said, "I don't have any plans yet. Maybe I'll just stay home and play video games."
+> Max said, "Why don't you come with me? My aunt said I could bring a friend. There are cows and goats on the farm, {too}."
+> Leo was excited. "Really? I've never seen a real goat! I'll ask my parents tonight."
+> That evening, Leo's parents said yes. On Saturday morning, Leo met Max at the train station {at} eight. It was the {best} weekend of his life.
+= 星期五，李歐問他的朋友麥克斯：「你這個週末要做什麼？」
+= 麥克斯說：「我星期六要去桃園找我阿姨。
+= 她有一座大農場。
+= 我們會去採草莓。
+= 你呢？」
+= 李歐說：「我還沒有任何計畫。
+= 也許我就待在家打電動。」
+= 麥克斯說：「你何不跟我一起去？
+= 我阿姨說我可以帶一個朋友。
+= 農場上還有牛和山羊喔。」
+= 李歐很興奮。
+= 「真的嗎？
+= 我從來沒看過真的山羊！
+= 我今晚問我爸媽。」
+= 那天晚上，李歐的爸媽答應了。
+= 星期六早上，李歐八點在火車站和麥克斯碰面。
+= 那是他這輩子最棒的週末。
+c to / for / and / of # be going to + 原形動詞：打算…。
+c about / for / of / with # How about you?：你呢？
+c too / either / also / so # 肯定句句尾「也」：too。
+c at / in / on / by # 在幾點：at eight。
+c best / better / good / well # the best + 名詞：最棒的。
+q Where does Max's aunt live? ｜ 麥克斯的阿姨住在哪裡？
++ In Taoyuan. ｜ 在桃園。
+- In Taipei. ｜ 在台北。
+- In Taichung. ｜ 在台中。
+- In Kaohsiung. ｜ 在高雄。
+x I'm going to visit my aunt in Taoyuan on Saturday.
+q What did Leo plan to do before Max invited him? ｜ 麥克斯邀請之前，李歐打算做什麼？
++ Stay home and play video games. ｜ 待在家打電動。
+- Visit his grandma. ｜ 去看奶奶。
+- Go to a movie. ｜ 去看電影。
+- Pick strawberries. ｜ 採草莓。
+x Maybe I'll just stay home and play video games.
+q Why was Leo excited? ｜ 李歐為什麼很興奮？
++ He had never seen a real goat. ｜ 他從沒看過真的山羊。
+- He got a new video game. ｜ 他拿到新的電玩。
+- His aunt has a farm. ｜ 他阿姨有農場。
+- He likes trains. ｜ 他喜歡火車。
+x I've never seen a real goat!
+d taoyuan=n. 桃園; plans=n. 計畫（複數）; cows=n. 母牛（複數）; goats=n. 山羊（複數）; goat=n. 山羊
+
+@ g7-189 | The Weather Report | 天氣預報
+> Good morning! Here is the weather report for this week.
+> Today, Monday, it will be sunny and warm in most parts of Taiwan. The temperature in Taipei will be {around} 25 degrees.
+> On Tuesday and Wednesday, a cold front will arrive. It will be cloudy and windy in the north. The temperature will drop to about 15 degrees, so please wear a {jacket}.
+> On Thursday, it will rain heavily in the north and east. Don't forget to take an umbrella {when} you go out.
+> On Friday and Saturday, the rain will stop, but it will still be {cold}. On Sunday, the sun will come out again. It's a great day {for} a picnic!
+= 早安！
+= 以下是本週的天氣預報。
+= 今天星期一，台灣大部分地區晴朗溫暖。
+= 台北的氣溫大約二十五度。
+= 星期二和星期三，冷鋒會抵達。
+= 北部會多雲、風大。
+= 氣溫會降到大約十五度，所以請穿件外套。
+= 星期四，北部和東部會下大雨。
+= 出門時別忘了帶傘。
+= 星期五和星期六，雨會停，但還是很冷。
+= 星期日，太陽會再度出來。
+= 那是很適合野餐的一天！
+c around / over / under / between # 「大約」二十五度：around。
+c jacket / swimsuit / hat / sandals # 降到十五度要穿「外套」。
+c when / because / until / if only # 「當」你出門時：when。
+c cold / hot / sunny / warm # 冷鋒剛過，雨停了但還是「冷」。
+c for / to / at / with # a great day for…：適合…的一天。
+q What will the weather be like on Monday? ｜ 星期一天氣如何？
++ Sunny and warm. ｜ 晴朗溫暖。
+- Cloudy and windy. ｜ 多雲風大。
+- Rainy. ｜ 下雨。
+- Cold. ｜ 寒冷。
+x Today, Monday, it will be sunny and warm.
+q On which day should people take an umbrella? ｜ 哪一天人們應該帶傘？
++ Thursday. ｜ 星期四。
+- Monday. ｜ 星期一。
+- Saturday. ｜ 星期六。
+- Sunday. ｜ 星期日。
+x On Thursday, it will rain heavily… take an umbrella.
+q Which day is the best for a picnic? ｜ 哪一天最適合野餐？
++ Sunday. ｜ 星期日。
+- Tuesday. ｜ 星期二。
+- Thursday. ｜ 星期四。
+- Friday. ｜ 星期五。
+x On Sunday, the sun will come out again. It's a great day for a picnic!
+d weather=n. 天氣; report=n. 報告；weather report 天氣預報; temperature=n. 溫度; degrees=n. 度（複數）; front=n. 鋒面；cold front 冷鋒; cloudy=adj. 多雲的; windy=adj. 有風的; north=n. 北方; east=n. 東方; swimsuit=n. 泳衣; sandals=n. 涼鞋（複數）
+
+@ g7-190 | A Text Message Mix-up | 傳錯訊息
+> Last Sunday, Amy wanted to send a message to her best friend, Jill. She wrote, "Do you want to go to the movies? The new movie is {really} funny!"
+> But Amy was in a hurry, and she sent the message {to} the wrong person. She sent it to Jill's mom!
+> A few minutes later, Amy got an answer. "Sure! What time? Should I bring popcorn?" Amy was {confused}. Jill never says "Should I bring popcorn?"
+> Then Amy looked at the name and saw her mistake. Her face turned red. She called Jill's mom and said sorry. Jill's mom laughed and said, "It's OK. Can I really come {with} you?"
+> In the end, Amy, Jill, and Jill's mom went to the movie together. They {had} a great time.
+= 上星期日，艾咪想傳訊息給她最好的朋友吉兒。
+= 她寫：「你想去看電影嗎？
+= 那部新電影真的很好笑！」
+= 但艾咪很匆忙，把訊息傳給了錯的人。
+= 她傳給了吉兒的媽媽！
+= 幾分鐘後，艾咪收到回覆。
+= 「好啊！
+= 幾點？
+= 我要帶爆米花嗎？」
+= 艾咪很困惑。
+= 吉兒從來不會說「我要帶爆米花嗎？」
+= 然後艾咪看了名字，發現了她的錯誤。
+= 她的臉都紅了。
+= 她打電話給吉兒的媽媽道歉。
+= 吉兒的媽媽笑著說：「沒關係。
+= 我真的可以跟你們一起去嗎？」
+= 最後，艾咪、吉兒和吉兒的媽媽一起去看電影。
+= 她們玩得很開心。
+c really / real / reality / realize # 修飾形容詞 funny 用副詞 really。
+c to / for / at / with # send … to + 人：把…傳給某人。
+c confused / confusing / confuse / confuses # 人「感到」困惑用 -ed 形容詞 confused。
+c with / to / for / at # come with you：和你一起去。
+c had / has / have / having # 過去式：had a great time 玩得很開心。
+q Who did Amy want to send the message to? ｜ 艾咪原本想傳訊息給誰？
++ Jill. ｜ 吉兒。
+- Jill's mom. ｜ 吉兒的媽媽。
+- Amy's mom. ｜ 艾咪的媽媽。
+- Her teacher. ｜ 她的老師。
+x Amy wanted to send a message to her best friend, Jill.
+q Why was Amy confused? ｜ 艾咪為什麼很困惑？
++ The answer didn't sound like Jill. ｜ 回覆聽起來不像吉兒。
+- Jill didn't answer. ｜ 吉兒沒有回覆。
+- The movie was not funny. ｜ 電影不好笑。
+- Her phone was broken. ｜ 她的手機壞了。
+x Jill never says "Should I bring popcorn?"
+q Who went to the movie in the end? ｜ 最後誰去看電影？
++ Amy, Jill, and Jill's mom. ｜ 艾咪、吉兒和吉兒的媽媽。
+- Only Amy and Jill. ｜ 只有艾咪和吉兒。
+- Amy and her mom. ｜ 艾咪和她媽媽。
+- Nobody. ｜ 沒有人。
+x Amy, Jill, and Jill's mom went to the movie together.
+d text=n. 文字；text message 簡訊; mix-up=n. 混淆；搞錯; hurry=n. 匆忙；in a hurry 匆忙地; confused=adj. 困惑的; jill's=n. 吉兒的; movies=n. 電影（複數）；go to the movies 去看電影

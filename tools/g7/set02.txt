@@ -1,0 +1,418 @@
+// 國一短文 set02：家庭與家
+
+@ g7-111 | Cleaning Day | 大掃除日
+> Chinese New Year is coming, so my family is cleaning the house today. Everyone has a job. Dad is washing the windows. Mom is cleaning the kitchen. My brother is {taking} out old newspapers and bottles.
+> My job is to clean my own room. There are clothes on the floor and books {under} my bed. I don't like cleaning, but I know it is important. I put my clothes in the closet and my books on the shelf. I also {found} a toy car that I lost two years ago!
+> After four hours, the house looks {clean} and bright. Mom says, "Good job, everyone!" Then we all sit down and {have} some fruit together.
+= 農曆新年快到了，所以我們家今天在打掃房子。
+= 每個人都有一個工作。
+= 爸爸正在洗窗戶。
+= 媽媽正在清理廚房。
+= 我哥哥正在把舊報紙和瓶子拿出去。
+= 我的工作是打掃我自己的房間。
+= 地板上有衣服，床底下有書。
+= 我不喜歡打掃，但我知道這很重要。
+= 我把衣服放進衣櫥，書放到書架上。
+= 我還找到兩年前弄丟的一台玩具車！
+= 四個小時後，房子看起來又乾淨又明亮。
+= 媽媽說：「大家做得好！」
+= 然後我們都坐下來一起吃些水果。
+c taking / take / takes / took # 現在進行式 is + V-ing：is taking。
+c under / on / between / behind # 書在床「底下」：under my bed。
+c found / find / finds / finding # 過去的事（two years ago 那台車今天被找到）用 found。
+c clean / cleanly / cleaning / cleaner # look + 形容詞：看起來很乾淨。
+c have / has / having / had # 主詞 we all，現在式用原形 have（吃）。
+q Why is the family cleaning the house? ｜ 這家人為什麼在打掃房子？
++ Chinese New Year is coming. ｜ 農曆新年快到了。
+- Grandma is visiting. ｜ 奶奶要來拜訪。
+- They are moving. ｜ 他們要搬家。
+- The house is new. ｜ 房子是新的。
+x Chinese New Year is coming, so my family is cleaning the house today.
+q What is Dad doing? ｜ 爸爸在做什麼？
++ Washing the windows. ｜ 洗窗戶。
+- Cleaning the kitchen. ｜ 清理廚房。
+- Taking out bottles. ｜ 拿瓶子出去。
+- Cleaning his room. ｜ 打掃他的房間。
+x Dad is washing the windows.
+q What did the writer find? ｜ 作者找到什麼？
++ A toy car. ｜ 一台玩具車。
+- Some money. ｜ 一些錢。
+- An old newspaper. ｜ 一份舊報紙。
+- A book. ｜ 一本書。
+x I also found a toy car that I lost two years ago!
+d closet=n. 衣櫥; shelf=n. 架子; bottles=n. 瓶子（複數）; newspapers=n. 報紙（複數）; bright=adj. 明亮的
+
+@ g7-112 | Grandma's Garden | 奶奶的菜園
+> My grandma lives in the country. Behind her house, there is a big garden. She grows {many} kinds of vegetables, like tomatoes, carrots, and cabbages.
+> Grandma gets up very early every day. She waters the plants and pulls out the weeds. She never uses bad chemicals, {so} her vegetables are safe to eat.
+> Last summer, I stayed with her for a week. I helped her {pick} tomatoes. Some of them were big and red, and some were still green. Grandma told me not to pick the green {ones}. In the evening, she cooked a tomato and egg soup. It was the best soup I {have} ever had.
+= 我奶奶住在鄉下。
+= 她家後面有一個大菜園。
+= 她種很多種蔬菜，像是番茄、紅蘿蔔和高麗菜。
+= 奶奶每天都很早起床。
+= 她替植物澆水，並拔掉雜草。
+= 她從不使用不好的化學藥劑，所以她的蔬菜吃起來很安全。
+= 去年夏天，我和她住了一個星期。
+= 我幫她摘番茄。
+= 有些又大又紅，有些還是綠色的。
+= 奶奶告訴我不要摘綠色的。
+= 傍晚，她煮了番茄蛋花湯。
+= 那是我喝過最好喝的湯。
+c many / much / a / any # kinds 是可數複數，用 many。
+c so / but / or / because # 不用化學藥劑，「所以」很安全：so。
+c pick / picks / picked / picking # help + 人 + 原形動詞：help her pick。
+c ones / one / it / them # 代替前面的複數名詞 tomatoes：the green ones。
+c have / has / had / am # the best…I have ever had：我吃（喝）過最好的…。
+q Where is Grandma's garden? ｜ 奶奶的菜園在哪裡？
++ Behind her house. ｜ 在她房子後面。
+- In front of her house. ｜ 在她房子前面。
+- In the city. ｜ 在城市裡。
+- Next to a school. ｜ 在學校旁邊。
+x Behind her house, there is a big garden.
+q Why are Grandma's vegetables safe to eat? ｜ 為什麼奶奶的蔬菜吃起來很安全？
++ She never uses bad chemicals. ｜ 她從不用不好的化學藥劑。
+- She washes them many times. ｜ 她洗很多次。
+- She buys them at the market. ｜ 她在市場買的。
+- She grows them in the city. ｜ 她在城市裡種。
+x She never uses bad chemicals, so her vegetables are safe to eat.
+q Which tomatoes did Grandma tell the writer not to pick? ｜ 奶奶叫作者不要摘哪些番茄？
++ The green ones. ｜ 綠色的。
+- The red ones. ｜ 紅色的。
+- The big ones. ｜ 大的。
+- The small ones. ｜ 小的。
+x Grandma told me not to pick the green ones.
+d country=n. 國家；the country 鄉下; garden=n. 花園；菜園; tomatoes=n. 番茄（複數）; cabbages=n. 高麗菜（複數）; weeds=n. 雜草（複數）; chemicals=n. 化學藥劑（複數）; soup=n. 湯
+
+@ g7-113 | My Little Brother | 我的弟弟
+> My little brother, Andy, is five years old. He is cute, but sometimes he is very {noisy}. He likes to sing and shout in the house.
+> Andy loves dinosaurs. He has more than thirty toy dinosaurs, and he knows all {their} names. Every night, he asks me to read a dinosaur book to him. I have read the same book {at} least fifty times!
+> Last week, Andy drew a picture of me. In the picture, I was {as} tall as a tree and had a big smile. He wrote "My Best Sister" on it. I put the picture on my wall. Andy can be noisy, but I love him {very} much.
+= 我的弟弟安迪五歲。
+= 他很可愛，但有時候他非常吵。
+= 他喜歡在家裡唱歌和大叫。
+= 安迪熱愛恐龍。
+= 他有三十多隻玩具恐龍，而且他知道牠們全部的名字。
+= 每天晚上，他都要我唸一本恐龍書給他聽。
+= 同一本書我至少唸了五十次！
+= 上星期，安迪畫了一張我的畫。
+= 在畫裡，我和一棵樹一樣高，而且笑得很開心。
+= 他在上面寫了「我最好的姊姊」。
+= 我把那張畫貼在我的牆上。
+= 安迪有時很吵，但我非常愛他。
+c noisy / quiet / shy / sleepy # 後面說他喜歡唱歌大叫，所以很「吵」。
+c their / they / them / theirs # 名詞 names 前面用所有格 their。
+c at / in / on / for # at least：至少。
+c as / so / more / very # as + 形容詞 + as：和…一樣…。
+c very / so / too / many # love … very much：非常愛。
+q How old is Andy? ｜ 安迪幾歲？
++ Five. ｜ 五歲。
+- Three. ｜ 三歲。
+- Fifteen. ｜ 十五歲。
+- Thirty. ｜ 三十歲。
+x Andy, is five years old.
+q What does Andy ask the writer to do every night? ｜ 安迪每天晚上要作者做什麼？
++ Read a dinosaur book to him. ｜ 唸恐龍書給他聽。
+- Sing a song. ｜ 唱一首歌。
+- Draw a picture. ｜ 畫一張畫。
+- Buy a toy dinosaur. ｜ 買一隻玩具恐龍。
+x he asks me to read a dinosaur book to him.
+q Who is the writer? ｜ 作者是誰？
++ Andy's sister. ｜ 安迪的姊姊。
+- Andy's brother. ｜ 安迪的哥哥。
+- Andy's mom. ｜ 安迪的媽媽。
+- Andy's teacher. ｜ 安迪的老師。
+x 畫上寫著 "My Best Sister"。
+d dinosaurs=n. 恐龍（複數）; dinosaur=n. 恐龍; shout=v. 大叫; drew=v. 畫（draw 的過去式）; wall=n. 牆
+
+@ g7-114 | Moving to a New Home | 搬新家
+> Last month, my family moved from Taichung to Taipei because my dad got a new job. Our new home is an apartment on the tenth floor. It is smaller than our old house, {but} it is near the MRT station.
+> At first, I didn't like it here. I missed my old friends and my big room. Taipei was {noisy}, and I didn't know anyone.
+> Things are better now. I joined the basketball team at my new school, and I {made} some new friends. On weekends, we take the MRT to different places. There is always something interesting to do in Taipei. I still call my old friends every week. I hope they {can} visit me {during} the summer vacation.
+= 上個月，因為爸爸找到新工作，我們家從台中搬到台北。
+= 我們的新家是十樓的一間公寓。
+= 它比我們的舊房子小，但它靠近捷運站。
+= 一開始，我不喜歡這裡。
+= 我想念我的老朋友和我的大房間。
+= 台北很吵，而且我一個人都不認識。
+= 現在情況好多了。
+= 我加入了新學校的籃球隊，交了一些新朋友。
+= 週末時，我們搭捷運去不同的地方。
+= 在台北總是有有趣的事可以做。
+= 我還是每星期打電話給我的老朋友。
+= 我希望他們暑假時能來找我。
+c but / so / because / and # 比較小「但是」靠近捷運：but。
+c noisy / quiet / cheap / empty # 不喜歡台北的原因：很吵 noisy。
+c made / make / did / had # make friends：交朋友；過去式 made。
+c can / are / do / have # hope + 子句：they can visit me。
+c during / since / until / between # during the summer vacation：在暑假期間。
+q Why did the family move to Taipei? ｜ 這家人為什麼搬到台北？
++ The dad got a new job. ｜ 爸爸找到新工作。
+- The writer wanted to change schools. ｜ 作者想轉學。
+- Their old house was too small. ｜ 他們的舊房子太小。
+- Grandma lives in Taipei. ｜ 奶奶住在台北。
+x because my dad got a new job.
+q How is the new home different from the old one? ｜ 新家和舊家有什麼不同？
++ It is smaller. ｜ 比較小。
+- It is bigger. ｜ 比較大。
+- It is far from the MRT. ｜ 離捷運很遠。
+- It has a garden. ｜ 它有花園。
+x It is smaller than our old house.
+q How does the writer feel now? ｜ 作者現在覺得怎麼樣？
++ Better than before. ｜ 比以前好。
+- Very lonely. ｜ 非常寂寞。
+- Angry at Dad. ｜ 對爸爸生氣。
+- Bored every day. ｜ 每天都很無聊。
+x Things are better now.
+d apartment=n. 公寓; mrt=n. 捷運; station=n. 車站; missed=v. 想念（miss 的過去式）; team=n. 隊伍; vacation=n. 假期
+
+@ g7-115 | Family Movie Night | 家庭電影之夜
+> Every Friday is movie night in my family. After dinner, we turn off the lights and watch a movie {on} the big TV in the living room.
+> We take turns {choosing} the movie. Last week, my sister chose a love story. Dad fell asleep in the middle of it. This week, it was my turn. I chose a funny cartoon about a dog. {Everyone} laughed a lot, even Dad.
+> Mom always makes popcorn for movie night. She puts a little butter and salt on it. My sister and I {usually} fight over the bowl, so now Mom makes two bowls. Movie night is my favorite night of the week {because} we can all relax together.
+= 每個星期五是我們家的電影之夜。
+= 晚餐後，我們關掉燈，在客廳的大電視上看電影。
+= 我們輪流選電影。
+= 上星期，我姊姊選了一部愛情故事。
+= 爸爸看到一半就睡著了。
+= 這星期輪到我。
+= 我選了一部關於一隻狗的搞笑卡通。
+= 每個人都笑得很開心，連爸爸也是。
+= 媽媽總是為電影之夜做爆米花。
+= 她在上面放一點奶油和鹽。
+= 我姊姊和我常常搶那一碗，所以現在媽媽做兩碗。
+= 電影之夜是我一星期中最喜歡的晚上，因為我們可以一起放鬆。
+c on / in / at / by # 在電視上看：on TV。
+c choosing / choose / chose / to chose # take turns + V-ing：輪流做…。
+c Everyone / Nobody / Anyone / No one # 後面 even Dad 也笑，表示「每個人」都笑了。
+c usually / never / once / yet # 「通常」會搶那一碗，所以媽媽做兩碗。
+c because / but / so / if # 後面說明原因：because。
+q When is movie night? ｜ 電影之夜是什麼時候？
++ Every Friday. ｜ 每個星期五。
+- Every Sunday. ｜ 每個星期日。
+- Every night. ｜ 每天晚上。
+- Once a month. ｜ 一個月一次。
+x Every Friday is movie night in my family.
+q What happened when they watched the love story? ｜ 看愛情故事時發生了什麼事？
++ Dad fell asleep. ｜ 爸爸睡著了。
+- Mom cried. ｜ 媽媽哭了。
+- The TV broke. ｜ 電視壞了。
+- Everyone laughed. ｜ 大家都笑了。
+x Dad fell asleep in the middle of it.
+q Why does Mom make two bowls of popcorn now? ｜ 為什麼媽媽現在做兩碗爆米花？
++ The two sisters fought over one bowl. ｜ 兩姊妹會搶同一碗。
+- Dad eats a lot. ｜ 爸爸吃很多。
+- The bowls are small. ｜ 碗很小。
+- Friends come to watch movies. ｜ 朋友會來看電影。
+x My sister and I usually fight over the bowl, so now Mom makes two bowls.
+d turns=n. 輪流；take turns 輪流; cartoon=n. 卡通; popcorn=n. 爆米花; butter=n. 奶油; salt=n. 鹽; relax=v. 放鬆; asleep=adj. 睡著的；fall asleep 睡著
+
+@ g7-116 | Cooking with Dad | 和爸爸一起做菜
+> My dad is a good cook. On Saturday evenings, he often cooks dinner, and I {help} him in the kitchen.
+> Last Saturday, we made fried rice. First, Dad cut some carrots, onions, and ham into small pieces. I {washed} the green beans. Then Dad put some oil in the pan and cooked two eggs. After that, he {added} the rice and the vegetables. My job was to stir everything slowly.
+> Dad let me put in the salt. I wasn't careful, and I put in {too} much. The fried rice was very salty! Dad laughed and said, "Don't worry. Next time you will do {better}." We drank a lot of water that night.
+= 我爸爸很會做菜。
+= 星期六晚上，他常煮晚餐，我在廚房幫他。
+= 上星期六，我們做了炒飯。
+= 首先，爸爸把一些紅蘿蔔、洋蔥和火腿切成小塊。
+= 我洗四季豆。
+= 然後爸爸在鍋子裡放一些油，煎了兩顆蛋。
+= 之後，他加入飯和蔬菜。
+= 我的工作是慢慢攪拌所有東西。
+= 爸爸讓我放鹽。
+= 我不夠小心，放了太多。
+= 炒飯非常鹹！
+= 爸爸笑著說：「別擔心。
+= 下次你會做得更好。」
+= 那天晚上我們喝了好多水。
+c help / helps / helped / helping # 主詞 I，現在式 help。
+c washed / wash / washes / washing # 過去的事：washed。
+c added / adds / add / adding # 過去式 added（加入）。
+c too / very / so / many # too much：太多（鹽）。
+c better / good / best / well # 比較級：下次會做得更好 do better。
+q What did they make last Saturday? ｜ 他們上星期六做了什麼？
++ Fried rice. ｜ 炒飯。
+- Beef noodles. ｜ 牛肉麵。
+- Egg soup. ｜ 蛋花湯。
+- Dumplings. ｜ 水餃。
+x we made fried rice.
+q What was the writer's job? ｜ 作者的工作是什麼？
++ Washing beans and stirring. ｜ 洗四季豆和攪拌。
+- Cutting the ham. ｜ 切火腿。
+- Cooking the eggs. ｜ 煎蛋。
+- Buying the vegetables. ｜ 買蔬菜。
+x I washed the green beans… My job was to stir everything slowly.
+q Why was the fried rice salty? ｜ 為什麼炒飯很鹹？
++ The writer put in too much salt. ｜ 作者放太多鹽。
+- Dad put in too much salt. ｜ 爸爸放太多鹽。
+- The ham was salty. ｜ 火腿很鹹。
+- They used old rice. ｜ 他們用了舊的飯。
+x I wasn't careful, and I put in too much.
+d fried=adj. 炸的；炒的；fried rice 炒飯; onions=n. 洋蔥（複數）; ham=n. 火腿; beans=n. 豆子；green beans 四季豆; pan=n. 平底鍋; stir=v. 攪拌; salty=adj. 鹹的; oil=n. 油
+
+@ g7-117 | Our Neighbor's Dog | 鄰居的狗
+> Our neighbor, Mr. Chen, has a big brown dog named Bobo. When I first {saw} Bobo, I was afraid of him. He was big and barked loudly.
+> One day, Mr. Chen hurt his leg and couldn't walk his dog. He asked me {for} help. I wasn't sure, but I said yes. Mr. Chen told me, "Bobo looks scary, but he is very {gentle}."
+> He was right. On our first walk, Bobo walked slowly next to me and {waited} for me at every corner. Now I walk Bobo every afternoon. When he sees me, he wags his tail happily. I am not afraid of dogs {anymore}.
+= 我們的鄰居陳先生有一隻名叫波波的棕色大狗。
+= 我第一次看到波波時，我很怕牠。
+= 牠很大，叫得很大聲。
+= 有一天，陳先生傷了腿，沒辦法遛狗。
+= 他請我幫忙。
+= 我不太確定，但我答應了。
+= 陳先生告訴我：「波波看起來很可怕，但牠非常溫和。」
+= 他說得對。
+= 第一次散步時，波波在我旁邊慢慢走，每到轉角都會等我。
+= 現在我每天下午遛波波。
+= 牠看到我時，就開心地搖尾巴。
+= 我不再怕狗了。
+c saw / see / sees / seeing # 過去的事：saw。
+c for / to / with / about # ask + 人 + for help：向某人求助。
+c gentle / scary / noisy / angry # 前面用 but，表示和「看起來可怕」相反：溫和 gentle。
+c waited / waits / wait / waiting # 和前面 walked 一致，用過去式 waited。
+c anymore / again / always / still # not … anymore：不再…。
+q Why was the writer afraid of Bobo at first? ｜ 為什麼作者一開始怕波波？
++ He was big and barked loudly. ｜ 牠很大又叫得很大聲。
+- He bit the writer. ｜ 牠咬了作者。
+- He ran very fast. ｜ 牠跑得很快。
+- He was sick. ｜ 牠生病了。
+x He was big and barked loudly.
+q Why did Mr. Chen ask the writer for help? ｜ 陳先生為什麼請作者幫忙？
++ He hurt his leg. ｜ 他傷了腿。
+- He was too busy. ｜ 他太忙了。
+- He went on a trip. ｜ 他去旅行了。
+- He didn't like walking. ｜ 他不喜歡走路。
+x Mr. Chen hurt his leg and couldn't walk his dog.
+q How does the writer feel about dogs now? ｜ 作者現在對狗的感覺如何？
++ Not afraid anymore. ｜ 不再害怕了。
+- Still afraid. ｜ 還是很怕。
+- Angry. ｜ 生氣。
+- Bored. ｜ 無聊。
+x I am not afraid of dogs anymore.
+d barked=v. 吠叫（bark 的過去式）; scary=adj. 可怕的; gentle=adj. 溫和的; corner=n. 轉角; wags=v. 搖動（wag）; tail=n. 尾巴
+
+@ g7-118 | A Birthday Surprise for Mom | 給媽媽的生日驚喜
+> Mom's birthday was last Sunday. Dad, my sister, and I planned a surprise for her. We didn't tell her {anything}.
+> On Sunday morning, Dad took Mom to the market. While they were out, my sister and I {decorated} the living room with balloons. Then we made a card. My sister drew flowers on it, and I {wrote} a short poem.
+> We also wanted to make a cake, but we didn't know how. So we bought a chocolate cake {from} the bakery next door. When Mom came home, we shouted, "Happy birthday!" She was so surprised that she {almost} dropped her bag. Then she hugged us and smiled. It was a wonderful day.
+= 媽媽的生日是上星期日。
+= 爸爸、我妹妹和我為她計畫了一個驚喜。
+= 我們什麼都沒告訴她。
+= 星期日早上，爸爸帶媽媽去市場。
+= 他們出門時，妹妹和我用氣球裝飾客廳。
+= 然後我們做了一張卡片。
+= 妹妹在上面畫花，我寫了一首短詩。
+= 我們也想做蛋糕，但我們不知道怎麼做。
+= 所以我們向隔壁的麵包店買了一個巧克力蛋糕。
+= 媽媽回到家時，我們大喊：「生日快樂！」
+= 她驚訝到差點把包包掉了。
+= 然後她抱抱我們並微笑。
+= 那是美好的一天。
+c anything / something / nothing / everything # 否定句 didn't tell 用 anything。
+c decorated / decorate / decorates / decorating # 過去式 decorated（裝飾）。
+c wrote / write / writes / written # 過去式 wrote。
+c from / at / to / of # buy … from + 地方：向…買。
+c almost / always / never / still # 「差點」把包包掉了：almost。
+q Where did Dad take Mom on Sunday morning? ｜ 星期日早上爸爸帶媽媽去哪裡？
++ To the market. ｜ 去市場。
+- To the bakery. ｜ 去麵包店。
+- To a movie. ｜ 去看電影。
+- To the park. ｜ 去公園。
+x Dad took Mom to the market.
+q Why did they buy a cake? ｜ 他們為什麼買蛋糕？
++ They didn't know how to make one. ｜ 他們不會做。
+- Mom asked for one. ｜ 媽媽要求的。
+- The bakery gave a discount. ｜ 麵包店打折。
+- They had no time. ｜ 他們沒時間。
+x we didn't know how. So we bought a chocolate cake.
+q What did the writer do for the card? ｜ 作者為卡片做了什麼？
++ Wrote a short poem. ｜ 寫了一首短詩。
+- Drew flowers. ｜ 畫花。
+- Put balloons on it. ｜ 貼上氣球。
+- Bought it at a store. ｜ 在店裡買的。
+x I wrote a short poem.
+d planned=v. 計畫（plan 的過去式）; surprise=n. 驚喜；v. 使驚訝; decorated=v. 裝飾（decorate 的過去式）; balloons=n. 氣球（複數）; poem=n. 詩; bakery=n. 麵包店; hugged=v. 擁抱（hug 的過去式）; wonderful=adj. 美好的
+
+@ g7-119 | Too Much Screen Time | 看螢幕太久
+> Tom loves his phone. He plays games on it every day after school. Sometimes he plays {until} midnight. His eyes often feel tired, and he can't get up in the morning.
+> Last month, Tom's grades went down. His parents were worried. They had a talk with him and made a rule: Tom can only use his phone {for} one hour a day.
+> At first, Tom was unhappy. He didn't know {what} to do with his free time. Then his dad took him to play tennis. Tom found that he liked it a lot. Now he plays tennis twice a week. He sleeps better, and his grades {are} going up. He {still} plays games, but only after he finishes his homework.
+= 湯姆熱愛他的手機。
+= 他每天放學後都用手機玩遊戲。
+= 有時候他玩到半夜。
+= 他的眼睛常覺得很累，早上也起不來。
+= 上個月，湯姆的成績退步了。
+= 他的父母很擔心。
+= 他們和他談了談，並訂了一條規定：湯姆一天只能用手機一個小時。
+= 一開始，湯姆很不開心。
+= 他不知道空閒時間要做什麼。
+= 後來他爸爸帶他去打網球。
+= 湯姆發現他很喜歡打網球。
+= 現在他一星期打兩次網球。
+= 他睡得比較好，成績也在進步中。
+= 他還是會玩遊戲，但只在寫完作業之後。
+c until / since / before / from # 玩「到」半夜：until midnight。
+c for / in / on / at # for + 一段時間：用一個小時。
+c what / how / where / who # what to do：要做什麼。
+c are / is / do / be # 現在進行式，主詞 his grades 複數：are going up。
+c still / yet / ever / already # 「仍然」會玩遊戲：still。
+q What was Tom's problem? ｜ 湯姆的問題是什麼？
++ He used his phone too much. ｜ 他用手機太多。
+- He didn't have a phone. ｜ 他沒有手機。
+- He played too much tennis. ｜ 他網球打太多。
+- He got up too early. ｜ 他太早起床。
+x He plays games on it every day… until midnight.
+q What rule did Tom's parents make? ｜ 湯姆的父母訂了什麼規定？
++ One hour of phone use a day. ｜ 一天用手機一小時。
+- No phone at all. ｜ 完全不能用手機。
+- Play tennis every day. ｜ 每天打網球。
+- Go to bed at eight. ｜ 八點上床。
+x Tom can only use his phone for one hour a day.
+q How often does Tom play tennis now? ｜ 湯姆現在多常打網球？
++ Twice a week. ｜ 一星期兩次。
+- Once a month. ｜ 一個月一次。
+- Every day. ｜ 每天。
+- Three times a week. ｜ 一星期三次。
+x Now he plays tennis twice a week.
+d screen=n. 螢幕; midnight=n. 午夜; grades=n. 成績（複數）; worried=adj. 擔心的; rule=n. 規定; tennis=n. 網球; twice=adv. 兩次
+
+@ g7-120 | A Call from Uncle Ben | 班叔叔的電話
+> My uncle Ben lives in Canada. He moved there ten years ago {to} work at a university. We don't see him often, so he calls us every month.
+> Last night, he called while we {were} having dinner. It was eight o'clock in the evening in Taiwan, but it was seven o'clock in the morning in Canada. Uncle Ben was drinking coffee and getting ready {for} work.
+> He told us it was very cold there. There was {snow} everywhere, and the lake near his house was frozen. He sent us some photos. Everything was white. I have never seen snow, so I was very excited. Uncle Ben invited us to visit him next winter. I really {want} to go!
+= 我的班叔叔住在加拿大。
+= 他十年前搬去那裡，在一所大學工作。
+= 我們不常見到他，所以他每個月都打電話給我們。
+= 昨晚我們在吃晚餐時，他打電話來。
+= 台灣是晚上八點，但加拿大是早上七點。
+= 班叔叔正在喝咖啡，準備去上班。
+= 他告訴我們那裡非常冷。
+= 到處都是雪，他家附近的湖也結冰了。
+= 他寄了一些照片給我們。
+= 所有東西都是白色的。
+= 我從來沒看過雪，所以我非常興奮。
+= 班叔叔邀請我們明年冬天去找他。
+= 我真的好想去！
+c to / for / at / with # to + 原形動詞表目的：為了在大學工作。
+c were / was / are / did # 過去進行式，主詞 we：were having。
+c for / to / at / on # get ready for…：為…做準備。
+c snow / rain / sun / wind # 很冷、湖結冰、照片全白：到處都是雪。
+c want / wants / wanted / wanting # 主詞 I，現在式 want。
+q Why did Uncle Ben move to Canada? ｜ 班叔叔為什麼搬到加拿大？
++ To work at a university. ｜ 為了在大學工作。
+- To study English. ｜ 為了學英文。
+- To see the snow. ｜ 為了看雪。
+- To open a coffee shop. ｜ 為了開咖啡店。
+x He moved there ten years ago to work at a university.
+q What time was it in Canada when Uncle Ben called? ｜ 班叔叔打電話時加拿大是幾點？
++ Seven o'clock in the morning. ｜ 早上七點。
+- Eight o'clock in the evening. ｜ 晚上八點。
+- Seven o'clock in the evening. ｜ 晚上七點。
+- Eight o'clock in the morning. ｜ 早上八點。
+x it was seven o'clock in the morning in Canada.
+q Why was the writer excited? ｜ 作者為什麼很興奮？
++ The writer has never seen snow. ｜ 作者從沒看過雪。
+- Uncle Ben is coming to Taiwan. ｜ 班叔叔要來台灣。
+- The writer got a new phone. ｜ 作者拿到新手機。
+- The writer likes coffee. ｜ 作者喜歡咖啡。
+x I have never seen snow, so I was very excited.
+d canada=n. 加拿大; university=n. 大學; lake=n. 湖; frozen=adj. 結冰的; invited=v. 邀請（invite 的過去式）; uncle=n. 叔叔；舅舅

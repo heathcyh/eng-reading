@@ -1,0 +1,438 @@
+// 國一短文 set07：健康與生活
+
+@ g7-161 | Take Care of Your Teeth | 照顧你的牙齒
+> Healthy teeth help you eat and talk well. They also give you a nice smile. Here are some ways to take care {of} your teeth.
+> First, brush your teeth twice a day, in the morning and before bed. Each time, brush {for} two minutes. Don't brush too hard, or you may hurt your gums.
+> Second, use dental floss every day. It can clean the places between your teeth {where} a toothbrush can't reach.
+> Third, eat less candy and drink {fewer} sweet drinks. Sugar is bad for your teeth. Finally, see a dentist every six months, even when your teeth don't hurt. If you {follow} these tips, you will have healthy teeth for a long time.
+= 健康的牙齒幫助你好好吃東西和說話。
+= 它們也給你美麗的笑容。
+= 以下是一些照顧牙齒的方法。
+= 第一，一天刷牙兩次，早上和睡前。
+= 每次刷兩分鐘。
+= 不要刷太用力，否則你可能會傷到牙齦。
+= 第二，每天用牙線。
+= 它可以清潔牙刷碰不到的牙縫。
+= 第三，少吃糖果，少喝含糖飲料。
+= 糖對你的牙齒不好。
+= 最後，每六個月看一次牙醫，就算牙齒不痛也要去。
+= 如果你遵照這些建議，你就能長時間擁有健康的牙齒。
+c of / for / with / to # take care of：照顧。
+c for / in / at / on # for + 一段時間：刷兩分鐘。
+c where / which / who / when # 關係副詞修飾地方 the places：where。
+c fewer / less / little / few # 可數複數 drinks 用 fewer（較少的）。
+c follow / follows / followed / following # if 子句，主詞 you，現在式 follow。
+q How many times a day should you brush your teeth? ｜ 一天應該刷牙幾次？
++ Twice. ｜ 兩次。
+- Once. ｜ 一次。
+- Three times. ｜ 三次。
+- Six times. ｜ 六次。
+x brush your teeth twice a day.
+q What can dental floss do? ｜ 牙線可以做什麼？
++ Clean between your teeth. ｜ 清潔牙縫。
+- Make your teeth white. ｜ 讓牙齒變白。
+- Stop your teeth from hurting. ｜ 讓牙齒不痛。
+- Clean your tongue. ｜ 清潔舌頭。
+x It can clean the places between your teeth.
+q How often should you see a dentist? ｜ 應該多久看一次牙醫？
++ Every six months. ｜ 每六個月。
+- Every month. ｜ 每個月。
+- Only when your teeth hurt. ｜ 只有牙齒痛的時候。
+- Every two years. ｜ 每兩年。
+x see a dentist every six months, even when your teeth don't hurt.
+d teeth=n. 牙齒（tooth 的複數）; gums=n. 牙齦（複數）; dental=adj. 牙齒的；dental floss 牙線; floss=n. 牙線; toothbrush=n. 牙刷; dentist=n. 牙醫; tips=n. 建議；小技巧（複數）; follow=v. 遵照
+
+@ g7-162 | Catching a Cold | 感冒了
+> Last Monday, I woke up with a sore throat and a runny nose. My head hurt, and I felt very hot. Mom touched my forehead and said, "You have a fever. You can't go to school {today}."
+> She took me to see a doctor. The doctor checked my throat and listened {to} my chest. He said I had a bad cold. He gave me some medicine and told me {to} rest at home for two days.
+> I stayed in bed and slept a lot. Mom made me hot chicken soup and told me to drink lots of water. On Wednesday, I felt much {better}, so I went back to school. My classmates were happy to see me. My friend Lily {had} copied the notes for me. What a good friend!
+= 上星期一，我起床時喉嚨痛、流鼻水。
+= 我的頭很痛，而且覺得很熱。
+= 媽媽摸摸我的額頭說：「你發燒了。
+= 你今天不能去上學。」
+= 她帶我去看醫生。
+= 醫生檢查我的喉嚨，並聽我的胸口。
+= 他說我得了重感冒。
+= 他開了一些藥給我，並叫我在家休息兩天。
+= 我待在床上，睡了很多。
+= 媽媽為我煮熱雞湯，並叫我多喝水。
+= 星期三時，我覺得好多了，所以我回學校上課。
+= 我的同學很高興看到我。
+= 我的朋友莉莉已經幫我抄好了筆記。
+= 真是一個好朋友！
+c today / yesterday / tomorrow / ago # 發燒當天不能去上學：today。
+c to / at / for / with # listen to…：聽…。
+c to / for / and / with # tell + 人 + to + 原形動詞。
+c better / good / best / well # much + 比較級：好多了 much better。
+c had / has / have / was # 過去完成式 had copied（在我回學校之前已抄好）。
+q What was wrong with the writer? ｜ 作者怎麼了？
++ The writer had a bad cold. ｜ 作者得了重感冒。
+- The writer hurt a leg. ｜ 作者腳受傷了。
+- The writer had a toothache. ｜ 作者牙痛。
+- The writer was too tired. ｜ 作者太累了。
+x He said I had a bad cold.
+q How long did the doctor tell the writer to rest? ｜ 醫生叫作者休息多久？
++ Two days. ｜ 兩天。
+- One week. ｜ 一星期。
+- One day. ｜ 一天。
+- Three hours. ｜ 三小時。
+x told me to rest at home for two days.
+q What did Lily do for the writer? ｜ 莉莉為作者做了什麼？
++ She copied the notes. ｜ 她抄了筆記。
+- She made chicken soup. ｜ 她煮了雞湯。
+- She brought medicine. ｜ 她帶了藥。
+- She took the writer to the doctor. ｜ 她帶作者去看醫生。
+x My friend Lily had copied the notes for me.
+d sore=adj. 疼痛的；sore throat 喉嚨痛; throat=n. 喉嚨; runny=adj. 流鼻水的; forehead=n. 額頭; fever=n. 發燒; chest=n. 胸部; medicine=n. 藥; rest=v. 休息; copied=v. 抄寫（copy 的過去式）; notes=n. 筆記（複數）; cold=n. 感冒；adj. 冷的
+
+@ g7-163 | Sleep Well | 睡個好覺
+> Do you often feel sleepy in class? Maybe you don't get enough sleep. Doctors say students {need} about nine hours of sleep every night.
+> Sleep is important {for} your body and your brain. When you sleep, your body grows and repairs itself. Your brain also stores the things you learned during the day. If you don't sleep enough, it is hard to {remember} things.
+> Here are some tips for better sleep. Go to bed at the same time every night. Don't drink tea or coffee in the evening. Put your phone away one hour {before} bed, because the light from the screen keeps your brain awake. Keep your room dark and quiet. If you try these tips, you {will} feel better in the morning.
+= 你常常在課堂上覺得很想睡嗎？
+= 也許你睡得不夠。
+= 醫生說學生每晚大約需要九個小時的睡眠。
+= 睡眠對你的身體和大腦都很重要。
+= 你睡覺時，身體會成長並自我修復。
+= 你的大腦也會儲存你白天學到的東西。
+= 如果你睡不夠，就很難記住事情。
+= 以下是一些讓你睡得更好的建議。
+= 每天晚上在同一時間上床。
+= 晚上不要喝茶或咖啡。
+= 睡前一小時把手機收起來，因為螢幕的光會讓大腦保持清醒。
+= 讓你的房間保持黑暗和安靜。
+= 如果你試試這些建議，早上你會覺得比較好。
+c need / needs / needed / needing # 主詞 students 複數，現在式 need。
+c for / to / at / with # be important for…：對…很重要。
+c remember / remembers / remembered / remembering # it is hard to + 原形動詞。
+c before / after / since / until # 睡「前」一小時：before bed。
+c will / are / do / did # if 子句用現在式，主要子句用 will。
+q How many hours of sleep do students need? ｜ 學生需要睡幾個小時？
++ About nine. ｜ 大約九小時。
+- About six. ｜ 大約六小時。
+- About twelve. ｜ 大約十二小時。
+- About five. ｜ 大約五小時。
+x students need about nine hours of sleep every night.
+q Why should you put your phone away before bed? ｜ 睡前為什麼要把手機收起來？
++ The screen light keeps your brain awake. ｜ 螢幕的光讓大腦保持清醒。
+- Phones are too loud. ｜ 手機太吵。
+- Your parents will be angry. ｜ 你父母會生氣。
+- It will break. ｜ 它會壞掉。
+x because the light from the screen keeps your brain awake.
+q Which is NOT a tip from the article? ｜ 何者「不是」文中的建議？
++ Drink coffee before bed. ｜ 睡前喝咖啡。
+- Go to bed at the same time. ｜ 在同一時間上床。
+- Keep your room dark. ｜ 讓房間保持黑暗。
+- Keep your room quiet. ｜ 讓房間保持安靜。
+x 文章說晚上不要喝茶或咖啡。
+d brain=n. 大腦; repairs=v. 修復（repair）; stores=v. 儲存（store）; awake=adj. 清醒的; tips=n. 建議（複數）
+
+@ g7-164 | Drink More Water | 多喝水
+> About sixty percent of your body is water. That's why water is so important. You lose water when you sweat, breathe, and go to the bathroom. So you need {to} drink water every day.
+> How much water should you drink? Most students need about six to eight glasses a day. When the weather is hot or when you exercise, you need {more}.
+> Some students only drink soda or sweet tea. These drinks have {a lot of} sugar. They are not as good as water. A good idea is to carry a water bottle with you. Then you can drink {whenever} you are thirsty. If your pee is dark yellow, it means you need to drink more. Try to make water your {favorite} drink!
+= 你的身體大約百分之六十是水。
+= 這就是為什麼水這麼重要。
+= 你流汗、呼吸和上廁所時都會失去水分。
+= 所以你每天都需要喝水。
+= 你應該喝多少水？
+= 大部分的學生一天需要大約六到八杯。
+= 天氣熱或運動時，你需要更多。
+= 有些學生只喝汽水或甜茶。
+= 這些飲料有很多糖。
+= 它們沒有水那麼好。
+= 一個好主意是隨身帶一個水壺。
+= 這樣你口渴時隨時都可以喝。
+= 如果你的尿液是深黃色，表示你需要多喝水。
+= 試著讓水成為你最喜歡的飲料！
+c to / for / and / of # need to + 原形動詞。
+c more / less / much / most # 天熱或運動時需要「更多」。
+c a lot of / many / a few / few # sugar 不可數：a lot of。
+c whenever / however / whatever / wherever # 「無論何時」口渴就可以喝：whenever。
+c favorite / favor / favorites / favorably # 名詞 drink 前用形容詞 favorite。
+q About how much of your body is water? ｜ 你的身體大約有多少是水？
++ Sixty percent. ｜ 百分之六十。
+- Six percent. ｜ 百分之六。
+- Eighty percent. ｜ 百分之八十。
+- Sixteen percent. ｜ 百分之十六。
+x About sixty percent of your body is water.
+q When do you need more water? ｜ 什麼時候需要更多水？
++ When it is hot or when you exercise. ｜ 天熱或運動時。
+- When you sleep. ｜ 睡覺時。
+- When you drink soda. ｜ 喝汽水時。
+- When it is cold. ｜ 天冷時。
+x When the weather is hot or when you exercise, you need more.
+q What does dark yellow pee mean? ｜ 深黃色的尿液代表什麼？
++ You need to drink more water. ｜ 你需要多喝水。
+- You drink too much water. ｜ 你喝太多水。
+- You are very healthy. ｜ 你非常健康。
+- You ate too much sugar. ｜ 你吃太多糖。
+x If your pee is dark yellow, it means you need to drink more.
+d percent=n. 百分比; sweat=v. 流汗; breathe=v. 呼吸; bathroom=n. 浴室；廁所; soda=n. 汽水; bottle=n. 瓶子；water bottle 水壺; thirsty=adj. 口渴的; pee=n. 尿; idea=n. 主意
+
+@ g7-165 | Walking to School | 走路上學
+> I live about one kilometer from my school. Last year, my dad drove me to school every day. This year, I {decided} to walk.
+> At first, my parents were worried. But I always walk with my neighbor, Grace. She is in the same grade, and we {walk} together every morning. It takes us about fifteen minutes.
+> Walking is good exercise. It also helps me wake up. I feel more awake in my first class. On the way, Grace and I talk about TV shows and our homework. Sometimes we see a cute dog in a shop window, and we {stop} to say hi.
+> Walking is also good for the earth {because} cars make the air dirty. Now my dad says he wants to walk {to} work, too!
+= 我住的地方離學校大約一公里。
+= 去年，我爸爸每天開車送我上學。
+= 今年，我決定走路。
+= 一開始，我爸媽很擔心。
+= 但我總是和我的鄰居葛瑞絲一起走。
+= 她和我同年級，我們每天早上一起走。
+= 我們大約要走十五分鐘。
+= 走路是很好的運動。
+= 它也幫助我清醒。
+= 第一節課時我覺得比較有精神。
+= 路上，葛瑞絲和我聊電視節目和作業。
+= 有時候我們看到店家櫥窗裡有一隻可愛的狗，就會停下來打招呼。
+= 走路對地球也很好，因為車子會讓空氣變髒。
+= 現在我爸爸說他也想走路上班！
+c decided / decide / decides / deciding # This year 做了決定，用過去式 decided。
+c walk / walks / walked / walking # 主詞 we，現在式 walk（每天的習慣）。
+c stop / stops / stopped / stopping # 主詞 we，現在式 stop；stop to + 原形：停下來去做。
+c because / so / but / or # 說明對地球好的原因：because。
+c to / for / at / in # walk to + 地方：走路去…。
+q How far is the writer's home from school? ｜ 作者家離學校多遠？
++ About one kilometer. ｜ 大約一公里。
+- About fifteen kilometers. ｜ 大約十五公里。
+- About five kilometers. ｜ 大約五公里。
+- About ten kilometers. ｜ 大約十公里。
+x I live about one kilometer from my school.
+q Who does the writer walk with? ｜ 作者和誰一起走？
++ A neighbor named Grace. ｜ 一位叫葛瑞絲的鄰居。
+- The writer's dad. ｜ 作者的爸爸。
+- A dog. ｜ 一隻狗。
+- The writer's teacher. ｜ 作者的老師。
+x I always walk with my neighbor, Grace.
+q Why is walking good for the earth? ｜ 為什麼走路對地球好？
++ Cars make the air dirty. ｜ 車子會讓空氣變髒。
+- Walking is fast. ｜ 走路很快。
+- It saves time. ｜ 它節省時間。
+- Dogs like it. ｜ 狗喜歡它。
+x because cars make the air dirty.
+d kilometer=n. 公里; drove=v. 開車（drive 的過去式）; grade=n. 年級; earth=n. 地球; air=n. 空氣
+
+@ g7-166 | Too Much Sugar | 糖太多了
+> Sugar makes food taste good. Cakes, cookies, ice cream, and soda {all} have sugar in them. But eating too much sugar is not good for us.
+> First, sugar is bad for your teeth. It can cause holes {in} them. Second, too much sugar can make you gain weight. Third, after you eat a lot of sugar, you may feel full of energy {for} a short time. But later, you will feel tired.
+> Some foods have hidden sugar. For example, a bottle of sweet tea may have more than ten teaspoons of sugar! Ketchup and bread also have sugar. So it's a good idea {to} read the labels on food. Try to eat fruit when you want something sweet. It is {healthier} than candy.
+= 糖讓食物嚐起來很美味。
+= 蛋糕、餅乾、冰淇淋和汽水裡全都有糖。
+= 但吃太多糖對我們不好。
+= 第一，糖對牙齒不好。
+= 它會造成蛀牙。
+= 第二，太多糖會讓你體重增加。
+= 第三，你吃很多糖之後，可能會在短時間內覺得充滿活力。
+= 但之後你會覺得很累。
+= 有些食物有隱藏的糖。
+= 例如，一瓶甜茶可能有超過十茶匙的糖！
+= 番茄醬和麵包也有糖。
+= 所以閱讀食品上的標示是個好主意。
+= 想吃甜的時候，試著吃水果。
+= 它比糖果健康。
+c all / both / each / every # 四種食物「全都」有糖：all。
+c in / on / at / with # 牙齒「裡」的洞：holes in them。
+c for / in / at / since # for a short time：一小段時間。
+c to / for / and / of # it's a good idea to + 原形動詞。
+c healthier / healthy / healthiest / health # 有 than，比較級 healthier。
+q What happens after you eat a lot of sugar? ｜ 吃很多糖之後會怎樣？
++ You feel energetic, then tired. ｜ 先覺得有活力，然後很累。
+- You feel tired, then energetic. ｜ 先覺得累，然後有活力。
+- You feel hungry. ｜ 你覺得餓。
+- You sleep better. ｜ 你睡得比較好。
+x you may feel full of energy for a short time. But later, you will feel tired.
+q Which food is said to have hidden sugar? ｜ 文中說哪種食物有隱藏的糖？
++ Ketchup. ｜ 番茄醬。
+- Rice. ｜ 米飯。
+- Eggs. ｜ 蛋。
+- Fish. ｜ 魚。
+x Ketchup and bread also have sugar.
+q What does the writer suggest you eat when you want something sweet? ｜ 想吃甜的時候，作者建議吃什麼？
++ Fruit. ｜ 水果。
+- Candy. ｜ 糖果。
+- Cake. ｜ 蛋糕。
+- Ice cream. ｜ 冰淇淋。
+x Try to eat fruit when you want something sweet.
+d cause=v. 造成; gain=v. 增加；gain weight 變胖; weight=n. 體重; energy=n. 能量；活力; hidden=adj. 隱藏的; teaspoons=n. 茶匙（複數）; ketchup=n. 番茄醬; labels=n. 標籤（複數）; energetic=adj. 精力充沛的
+
+@ g7-167 | When an Earthquake Comes | 地震來時
+> Taiwan has many earthquakes. Most of them are small, but some are strong. We should know what to do {when} an earthquake comes.
+> If you are inside a building, remember three steps: Drop, Cover, and Hold On. First, drop down to the floor. Then cover your head and neck. Get {under} a strong desk or table if you can. Finally, hold on to it {until} the shaking stops.
+> Stay away from windows {because} the glass may break. Don't run outside during the shaking. Don't use the elevator. After the shaking stops, walk out of the building carefully. At school, follow your teacher's directions. Every year, our school has an earthquake drill, so we know {what} to do.
+= 台灣有很多地震。
+= 大部分都很小，但有些很強烈。
+= 我們應該知道地震來時要怎麼做。
+= 如果你在建築物裡，記住三個步驟：趴下、掩護、穩住。
+= 首先，趴到地板上。
+= 然後護住你的頭和脖子。
+= 可以的話，躲到堅固的書桌或桌子下面。
+= 最後，抓緊它直到搖晃停止。
+= 遠離窗戶，因為玻璃可能會破。
+= 搖晃時不要跑到外面。
+= 不要搭電梯。
+= 搖晃停止後，小心地走出建築物。
+= 在學校時，要遵守老師的指示。
+= 我們學校每年都有地震演習，所以我們知道該怎麼做。
+c when / because / until / since # 地震「來的時候」：when。
+c under / on / behind / beside # 躲到桌子「下面」：under。
+c until / before / since / after # 抓緊「直到」搖晃停止：until。
+c because / so / but / or # 說明遠離窗戶的原因：because。
+c what / how / where / why # know what to do：知道要做什麼。
+q What are the three steps in an earthquake? ｜ 地震時的三個步驟是什麼？
++ Drop, Cover, and Hold On. ｜ 趴下、掩護、穩住。
+- Run, Jump, and Hide. ｜ 跑、跳、躲。
+- Stand, Look, and Walk. ｜ 站、看、走。
+- Call, Wait, and Cry. ｜ 打電話、等待、哭。
+x remember three steps: Drop, Cover, and Hold On.
+q Why should you stay away from windows? ｜ 為什麼要遠離窗戶？
++ The glass may break. ｜ 玻璃可能會破。
+- It is too bright. ｜ 太亮了。
+- The wind is strong. ｜ 風很大。
+- You may fall out. ｜ 你可能會掉出去。
+x because the glass may break.
+q Which should you NOT do during an earthquake? ｜ 地震時「不」應該做什麼？
++ Use the elevator. ｜ 搭電梯。
+- Cover your head. ｜ 護住頭部。
+- Get under a desk. ｜ 躲到桌子下。
+- Drop to the floor. ｜ 趴到地上。
+x Don't use the elevator.
+d earthquake=n. 地震; earthquakes=n. 地震（複數）; steps=n. 步驟（複數）; drop=v. 落下；趴下; cover=v. 遮蓋；掩護; shaking=n. 搖晃; glass=n. 玻璃; elevator=n. 電梯; carefully=adv. 小心地; directions=n. 指示（複數）; drill=n. 演習
+
+@ g7-168 | Typhoon Day | 颱風天
+> In summer and fall, typhoons often come to Taiwan. A typhoon brings strong winds and heavy rain. When a typhoon is very strong, the government may close schools and offices. We call it a "typhoon day {off}."
+> Last August, a big typhoon hit Taiwan. The night before it came, my family got ready. We bought food and water. Dad put tape on the windows, and Mom {moved} the plants inside. We also charged our phones and found a flashlight {in} case the power went out.
+> The next day, the wind was {so} strong that the trees were bending. The rain hit the windows loudly. We stayed home and played board games. In the evening, the power went out, so we used the flashlight. The typhoon was scary, but we were {safe} because we were well prepared.
+= 在夏天和秋天，颱風常常來台灣。
+= 颱風帶來強風和大雨。
+= 颱風很強時，政府可能會停班停課。
+= 我們把這叫做「颱風假」。
+= 去年八月，一個大颱風侵襲台灣。
+= 颱風來的前一晚，我們家做好準備。
+= 我們買了食物和水。
+= 爸爸在窗戶上貼膠帶，媽媽把植物搬進屋裡。
+= 我們也把手機充好電，並找出手電筒，以防停電。
+= 隔天，風強到樹都被吹彎了。
+= 雨大聲地打在窗戶上。
+= 我們待在家玩桌遊。
+= 傍晚停電了，所以我們用手電筒。
+= 颱風很可怕，但因為我們準備充分，所以很安全。
+c off / out / on / up # a day off：放假的一天。
+c moved / moves / move / moving # 和 put 並列，過去式 moved。
+c in / at / on / for # in case：以防萬一。
+c so / too / very / such # so … that…：強到…。
+c safe / scary / angry / hungry # 因為準備充分，所以「安全」。
+q What does a typhoon bring? ｜ 颱風帶來什麼？
++ Strong winds and heavy rain. ｜ 強風和大雨。
+- Snow and ice. ｜ 雪和冰。
+- Hot sun. ｜ 大太陽。
+- Earthquakes. ｜ 地震。
+x A typhoon brings strong winds and heavy rain.
+q Why did they find a flashlight? ｜ 他們為什麼找出手電筒？
++ In case the power went out. ｜ 以防停電。
+- To read books. ｜ 為了看書。
+- To play games. ｜ 為了玩遊戲。
+- To look for the cat. ｜ 為了找貓。
+x found a flashlight in case the power went out.
+q What did the family do during the typhoon? ｜ 颱風時這家人做什麼？
++ Played board games at home. ｜ 在家玩桌遊。
+- Went to the beach. ｜ 去海邊。
+- Went shopping. ｜ 去購物。
+- Went to school. ｜ 去上學。
+x We stayed home and played board games.
+d typhoon=n. 颱風; typhoons=n. 颱風（複數）; winds=n. 風（複數）; government=n. 政府; offices=n. 辦公室（複數）; tape=n. 膠帶; charged=v. 充電（charge 的過去式）; flashlight=n. 手電筒; case=n. 情況；in case 以防; power=n. 電力；the power went out 停電; bending=v. 彎曲（bend）; board=n. 板；board games 桌遊; prepared=adj. 有準備的
+
+@ g7-169 | Lost in the Department Store | 在百貨公司走失
+> When I was six, I got lost in a department store. I still remember it {clearly}.
+> My mom was trying on a coat, and I was looking at the toys nearby. When I turned around, my mom was gone! I ran around and looked for her, but I couldn't find {her}. I was so scared that I started to cry.
+> A woman who worked in the store saw me. She asked me {what} my name was and took me to the information desk. Then she made an announcement. A few minutes later, my mom came running. She hugged me {tightly}.
+> Now I always tell younger kids: if you get lost, don't run around. Ask a store worker {for} help, and stay in one place.
+= 我六歲時，在百貨公司走失過。
+= 我到現在還記得很清楚。
+= 我媽媽在試穿一件外套，我在看附近的玩具。
+= 我轉過身時，媽媽不見了！
+= 我到處跑著找她，但我找不到她。
+= 我好害怕，開始哭了起來。
+= 一位在店裡工作的女士看到我。
+= 她問我叫什麼名字，帶我到服務台。
+= 然後她廣播。
+= 幾分鐘後，我媽媽跑了過來。
+= 她緊緊地抱住我。
+= 現在我總是告訴年紀比較小的孩子：如果你走失了，不要到處亂跑。
+= 向店員求助，並待在同一個地方。
+c clearly / clear / clearer / clearness # 修飾動詞 remember 用副詞 clearly。
+c her / she / hers / herself # find 的受詞：her。
+c what / who / how / where # 問我的名字「是什麼」：what。
+c tightly / tight / tighter / tightness # 修飾動詞 hugged 用副詞 tightly。
+c for / to / with / at # ask + 人 + for help：向某人求助。
+q What was the writer doing when Mom was trying on a coat? ｜ 媽媽試穿外套時，作者在做什麼？
++ Looking at toys. ｜ 看玩具。
+- Trying on shoes. ｜ 試穿鞋子。
+- Eating ice cream. ｜ 吃冰淇淋。
+- Talking to a worker. ｜ 跟店員說話。
+x I was looking at the toys nearby.
+q Who helped the writer? ｜ 誰幫助了作者？
++ A woman who worked in the store. ｜ 一位在店裡工作的女士。
+- A police officer. ｜ 一位警察。
+- Another kid. ｜ 另一個小孩。
+- The writer's dad. ｜ 作者的爸爸。
+x A woman who worked in the store saw me.
+q What should kids do if they get lost? ｜ 小孩走失時應該怎麼做？
++ Ask a store worker for help. ｜ 向店員求助。
+- Run around to look for parents. ｜ 到處跑去找父母。
+- Go home alone. ｜ 自己回家。
+- Leave the store. ｜ 離開商店。
+x Ask a store worker for help, and stay in one place.
+d coat=n. 外套; nearby=adv. 在附近; scared=adj. 害怕的; information=n. 資訊；information desk 服務台; announcement=n. 廣播；公告; tightly=adv. 緊緊地; kids=n. 小孩（複數）
+
+@ g7-170 | Library Rules | 圖書館規則
+> WELCOME TO THE SCHOOL LIBRARY
+> Opening Hours: Monday to Friday, 7:30 to 5:00
+> Please follow these rules:
+> Rule 1: Be quiet. Other students are reading {and} studying.
+> Rule 2: Don't eat or drink in the library. Food can make the books {dirty}.
+> Rule 3: You can borrow three books at a time. You must return them {within} two weeks.
+> Rule 4: If you return a book late, you can't borrow books {for} one week.
+> Rule 5: Take care of the books. Don't write in them or fold the pages.
+> Rule 6: Put your phone on silent mode.
+> If you need help finding a book, please ask the librarian. Enjoy {reading}!
+= 歡迎來到學校圖書館
+= 開放時間：星期一到星期五，七點半到五點
+= 請遵守以下規則：
+= 一、保持安靜。
+= 其他同學正在閱讀和讀書。
+= 二、不要在圖書館內飲食。
+= 食物會把書弄髒。
+= 三、你一次可以借三本書。
+= 你必須在兩星期內歸還。
+= 四、如果你逾期還書，一星期內不能借書。
+= 五、愛護書本。
+= 不要在書上寫字或摺頁。
+= 六、手機請調成靜音模式。
+= 如果你需要幫忙找書，請詢問圖書館員。
+= 享受閱讀吧！
+c and / but / or / so # reading「和」studying：and。
+c dirty / clean / new / quiet # make + 受詞 + 形容詞：把書弄「髒」。
+c within / since / until / from # 在兩星期「內」：within。
+c for / in / at / on # for + 一段時間：一星期。
+c reading / read / to reading / reads # enjoy + V-ing：享受做…。
+q How many books can you borrow at a time? ｜ 一次可以借幾本書？
++ Three. ｜ 三本。
+- Two. ｜ 兩本。
+- Five. ｜ 五本。
+- One. ｜ 一本。
+x You can borrow three books at a time.
+q What happens if you return a book late? ｜ 逾期還書會怎樣？
++ You can't borrow books for one week. ｜ 一星期內不能借書。
+- You have to pay money. ｜ 你必須付錢。
+- You must buy a new book. ｜ 你必須買一本新書。
+- You can't come to the library again. ｜ 你再也不能來圖書館。
+x If you return a book late, you can't borrow books for one week.
+q Which is allowed in the library? ｜ 在圖書館裡可以做什麼？
++ Asking the librarian for help. ｜ 請圖書館員幫忙。
+- Eating snacks. ｜ 吃零食。
+- Writing in books. ｜ 在書上寫字。
+- Talking loudly. ｜ 大聲說話。
+x If you need help finding a book, please ask the librarian.
+d rules=n. 規則（複數）; borrow=v. 借入; return=v. 歸還; within=prep. 在…之內; fold=v. 摺; pages=n. 頁（複數）; silent=adj. 安靜的；silent mode 靜音模式; mode=n. 模式; librarian=n. 圖書館員; allowed=adj. 被允許的

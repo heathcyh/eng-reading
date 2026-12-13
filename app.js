@@ -33,6 +33,7 @@ document.body.insertAdjacentHTML("afterbegin",`
     <button class="sbtn" id="sSlow">🐢 慢速</button>
     <button class="sbtn" id="sSent">📢 唸這句</button>
   </div>
+  <button class="vadd" id="sVoc">⭐ 加入單字表</button>
 </div>
 <div class="modal" id="modal"><div class="mbox">
   <h3>設定</h3>
@@ -227,6 +228,11 @@ function parse(p){
     });
   });
 }
+// 變化形還原（與 tools/lemma.py 相同）：studied→study、bigger→big、making→make…
+function lemmaCands(k){ const out=[]; const R=[["ies",["y"]],["ied",["y"]],["ier",["y"]],["iest",["y"]],["ily",["y"]],["es",[""]],["s",[""]],["ed",["","e"]],["d",[""]],["ing",["","e"]],["er",["","e"]],["est",["","e"]],["ly",[""]],["ves",["f","fe"]]];
+  for(const [suf,reps] of R){ if(k.endsWith(suf)&&k.length-suf.length>=2){ const st=k.slice(0,-suf.length); reps.forEach(r=>out.push(st+r));
+    if(["ed","ing","er","est"].includes(suf)&&st.length>=3&&st[st.length-1]===st[st.length-2]) out.push(st.slice(0,-1)); } }
+  return out; }
 function trOf(si){return cur&&Array.isArray(cur.tr)&&cur.tr[si]||null}
 function wordify(s){ // 把文字中的英文單字包成可點的 span
   return String(s).split(/([A-Za-z]+(?:['’-][A-Za-z]+)*)/).map((x,i)=>i%2?`<span class="w" data-w="${esc(x)}">${esc(x)}</span>`:esc(x)).join("");
@@ -237,6 +243,7 @@ function lookup(w){
   if(D[k]) return {k,v:D[k]};
   const k2=k.replace(/'s$/,"");
   if(D[k2]) return {k:k2,v:D[k2]+(k2!==k?"（此處為所有格 's：…的）":"")};
+  for(const c of lemmaCands(k)) if(D[c]) return {k,v:D[c]+`（原形 ${c}）`,base:c};
   if(false) return {k:k2,v:DICT[k2]+(k2!==k?"（此處為所有格 's：…的）":"")};
   return {k,v:"（查無翻譯）"};
 }
@@ -308,7 +315,14 @@ function openSheet(word,sentText,el,trText){
   $("#scrim").classList.add("on"); $("#sheet").classList.add("on");
   sayOnce(k,0.8);
   if(cur){const r=rec(cur.id); if(!r.words.includes(k)){r.words.push(k); save(); renderVocab();}}
+  sheetCtx.zh=m?m[2]:v; sheetCtx.pos=m?m[1]:""; vocBtn();
 }
+function vocBtn(){const b=$("#sVoc"); if(!b||!sheetCtx) return; const has=vHas(sheetCtx.word);
+  b.textContent=has?"✅ 已在單字表（再按一次移除）":"⭐ 加入單字表"; b.classList.toggle("on",has);}
+$("#sVoc").onclick=()=>{ if(!sheetCtx) return; const w=sheetCtx.word;
+  if(vHas(w)){ vDel(w); toast("已從單字表移除",1200); }
+  else { vAdd(w, (sheetCtx.pos?sheetCtx.pos+" ":"")+sheetCtx.zh, sheetCtx.sent); toast("⭐ 已加入單字表",1200); }
+  vocBtn(); if(vv) renderVocabPage(); };
 function closeSheet(){$("#scrim").classList.remove("on");$("#sheet").classList.remove("on");document.querySelectorAll(".w.sel").forEach(x=>x.classList.remove("sel"))}
 $("#scrim").onclick=closeSheet;
 $("#sSay").onclick=()=>sheetCtx&&sayOnce(sheetCtx.word,0.8);
@@ -384,20 +398,23 @@ function subjBar(){const s=S.subj||"en";const L=[["en","📖 英文"],["math","�
   return `<div class="subj">${L.map(([k,t])=>`<button class="sj ${s===k?"on":""}" data-s="${k}">${t}</button>`).join("")}</div>`}
 function bindSubj(){document.querySelectorAll(".sj").forEach(b=>b.onclick=()=>{S.subj=b.dataset.s;save();home()})}
 function home(){
-  stopReading(); closeSheet(); kpClose(); cur=null; mcur=null; location.hash="";
-  dcur=null; scur=null; qz=null; wv=null; cq=null;
+  stopReading(); closeSheet(); kpClose(); tmStop(); cur=null; mcur=null; location.hash="";
+  dcur=null; scur=null; qz=null; wv=null; cq=null; vv=null; tv=null;
   if(S.subj==="math") return mathHome();
   if(S.subj==="drill"&&ED==="jh") return drillHome();
   if(S.subj==="chi"&&ED==="jh") return chiHome();
   if((S.subj==="soc"||S.subj==="sci")&&ED==="jh"){ RK=S.subj; return socHome(); }
-  const pool=PASSAGES.filter(p=>p.level===S.level), set=eset(S.level), es=estats(S.level);
+  const pool=ePool(S.level), set=eset(S.level), es=estats(S.level), allDone=eAllDone(S.level), rnd=((S.eround||{})[S.level]||0)+1;
+  const td=(S.eday||{})[dayKey(Date.now())]||{read:0,qs:0,cl:0}, tdt=td.read+td.qs+td.cl;
   const list=S.eall?pool:set.map(id=>pool.find(p=>p.id===id)).filter(Boolean);
   $("#app").innerHTML=`
   ${subjBar()}
   <section class="hero"><h1>英文短文閱讀</h1>
   <p>${ED==="es"?"小四到小六共三級，從生活短文開始。":"國一到國三共三級，依會考程度設計。"}每篇可整篇聽讀、點單字看翻譯與發音，並完成文意理解與克漏字賺積點。</p></section>
   <div class="levels">${EDN.lv.map(l=>`<button class="lv ${l===S.level?"on":""}" data-l="${l}"><b>${LV[l].n}</b><small>${LV[l].d}</small></button>`).join("")}</div>
-  ${setBar(es.done,set.length,es.fresh>0,es.fresh?`這一級還有 ${es.fresh} 篇新文章可以換`:"這一級的文章都讀過了，家長更新題庫後會有新文章").replace("本組進度","本組完成")}
+  <div class="etools"><button class="etb" id="eVoc">📒 單字表 <b>${vlist().length}</b></button><button class="etb" id="eTm">⏱ 今天 <b>${mmss(tdt)}</b></button></div>
+  ${setBar(es.done,set.length,es.fresh>0,es.fresh?`這一級還有 ${es.fresh} 篇新文章可以換${rnd>1?`（第 ${rnd} 輪）`:""}`:(allDone?"這一級的文章全部做完了！按下方「🔁 重置」出新的題組":"這一級的文章都輪過了，把本組做完就能重置")).replace("本組進度","本組完成")}
+  ${es.fresh===0?`<div class="rstbar"><div><b>🔁 重置，開始第 ${rnd+1} 輪</b><small>${allDone?`${LV[S.level].n} ${pool.length} 篇全部做完。重置後清除作答紀錄、重新洗牌出題組，選項順序也會改變；新一輪答對照常得點。`:`還有 ${pool.length-pool.filter(eDone).length} 篇沒做完（理解＋克漏字），全部做完才能重置。`}</small></div><button class="updu ${allDone?"hot":""}" id="eRst" ${allDone?"":"disabled"}>🔁 重置</button></div>`:""}
   <div class="lookbar"><button class="tg ${S.eall?"on":""}" id="eAll">📚 顯示全部 ${pool.length} 篇：${S.eall?"開":"關"}</button><span class="hint">關閉時只顯示本組 ${set.length} 篇；做完（理解＋克漏字）就能換新文章。</span></div>
   <div class="plist">${list.map((p,i)=>{const s=stats(p);return `
     <button class="pcard" data-id="${p.id}">
@@ -406,34 +423,37 @@ function home(){
         <div class="badges">
           <span class="bdg ${s.r.listened?"done":""}">🎧 ${s.r.listened?"已聽完":"聽讀"}</span>
           <span class="bdg ${s.qd===p.qs.length?"done":""}">✅ 理解 ${s.qok}/${p.qs.length}</span>
-          <span class="bdg ${s.cd===p.cloze.length?"done":""}">✏️ 克漏字 ${s.cok}/${p.cloze.length}</span>
+          <span class="bdg ${s.cd===p.cloze.length?"done":""}">✏️ 克漏字 ${s.cok}/${p.cloze.length}</span>${tmLine(p)}
         </div></div>
       <div class="chev">›</div>
     </button>`}).join("")}</div>
-  <p class="hint">🎯 積點規則：聽完全文 +5｜文意理解首答正確 +10｜克漏字首答正確 +5<br>🔄 本組文章的理解題和克漏字都做完後，按「更新題組」把做完的文章換成新文章。</p>`;
+  <p class="hint">🎯 積點規則：聽完全文 +5｜文意理解首答正確 +10｜克漏字首答正確 +5<br>🔄 本組文章的理解題和克漏字都做完後，按「更新題組」把做完的文章換成新文章；整級都做完後可按「🔁 重置」開始新一輪。<br>🈶 題目可看全句翻譯、🔊 可朗讀；⏱ 短文、單選、克漏字分開自動計時。</p>`;
   document.querySelectorAll(".lv").forEach(b=>b.onclick=()=>{S.level=+b.dataset.l;save();home()});
   const ea=$("#eAll"); if(ea) ea.onclick=()=>{S.eall=!S.eall;save();keepY(home)};
   const eu=$("#updU"); if(eu) eu.onclick=()=>{if(eUpdate(S.level)) keepY(home)};
+  const er=$("#eRst"); if(er) er.onclick=()=>confirm2(er,"🔁 重置",()=>eReset(S.level));
+  $("#eVoc").onclick=()=>{S.vback=null; openVocab();}; $("#eTm").onclick=openTimes;
   document.querySelectorAll(".pcard").forEach(b=>b.onclick=()=>openPassage(b.dataset.id,"read"));
   bindSubj(); window.scrollTo(0,0);
 }
 // 英文題組：每一級一次顯示 ESET 篇
 function eDone(p){const r=S.done[p.id]; return !!r&&Object.keys(r.qs).length>=p.qs.length&&Object.keys(r.cl).length>=p.cloze.length;}
-function eset(l){S.eset=S.eset||{}; const pool=PASSAGES.filter(p=>p.level===l).map(p=>p.id);
+function eset(l){S.eset=S.eset||{}; const pool=ePool(l).map(p=>p.id);
   let set=(S.eset[l]||[]).filter(id=>pool.includes(id));
-  if(!set.length){ const touched=pool.filter(id=>S.done[id]); set=touched.concat(pool.filter(id=>!S.done[id]).slice(0,Math.max(0,ESET-touched.length))); }
+  if(!set.length){ const touched=pool.filter(id=>S.done[id]).slice(0,ESET); set=touched.concat(pool.filter(id=>!S.done[id]).slice(0,Math.max(0,ESET-touched.length))); }
   const fresh=pool.filter(id=>!S.done[id]&&!set.includes(id)); while(set.length<ESET&&fresh.length) set.push(fresh.shift());
   set.sort((a,b)=>pool.indexOf(a)-pool.indexOf(b)); S.eset[l]=set; return set;}
 function estats(l){const set=eset(l), pool=PASSAGES.filter(p=>p.level===l);
   return {done:set.filter(id=>eDone(pool.find(p=>p.id===id))).length, fresh:pool.filter(p=>!S.done[p.id]&&!set.includes(p.id)).length};}
-function eUpdate(l){const set=eset(l), pool=PASSAGES.filter(p=>p.level===l), fresh=pool.filter(p=>!S.done[p.id]&&!set.includes(p.id)).map(p=>p.id);
+function eUpdate(l){const set=eset(l), pool=ePool(l), fresh=pool.filter(p=>!S.done[p.id]&&!set.includes(p.id)).map(p=>p.id);
   const done=set.filter(id=>eDone(pool.find(p=>p.id===id)));
   if(!done.length){toast("先把一篇的理解題和克漏字做完，再按更新",2200);return false;}
-  if(!fresh.length){toast("這一級的新文章都讀過了！請家長更新題庫",2400);return false;}
+  if(!fresh.length){toast(eAllDone(l)?"這一級全部做完了！按「🔁 重置」開始新一輪":"新文章都輪過了，把本組做完就能重置",2600);return false;}
   let n=0; S.eset[l]=set.map(id=>{ if(done.includes(id)&&fresh.length){n++;return fresh.shift();} return id; });
   save(); toast(`已更新：換上 ${n} 篇新文章`,2000); return true;}
 function openPassage(id,t){
   stopReading(); closeSheet();
+  vv=null; tv=null; QTR.clear();
   cur=PASSAGES.find(p=>p.id===id); if(!cur) return home(); tab=t||"read"; location.hash=id;
   S.seen=S.seen||[]; if(!S.seen.includes(id)){S.seen.push(id);save();}
   const s=stats(cur);
@@ -441,14 +461,16 @@ function openPassage(id,t){
     <button class="back" id="back">‹ ${LV[cur.level].n}文章列表</button>
     <h2 class="ptitle">${esc(cur.title)}</h2>
     <p class="psub">${cur.zh}・${LV[cur.level].n}（${LV[cur.level].d}）・約 ${s.words} 字</p>
+    <div class="tmbar"><span id="tmNow">⏱ 本頁 0:00</span><span id="tmAll">本篇合計 0:00</span><span class="tmidle" id="tmIdle">⏸ 沒有動作，暫停計時</span><button class="tmv" id="tmVoc">📒 單字表</button></div>
     <div class="tabs">
-      <button class="tab ${tab==="read"?"on":""}" data-t="read">📖 閱讀聽力</button>
-      <button class="tab ${tab==="qs"?"on":""}" data-t="qs">✅ 文意理解</button>
-      <button class="tab ${tab==="cl"?"on":""}" data-t="cl">✏️ 克漏字</button>
+      <button class="tab ${tab==="read"?"on":""}" data-t="read">📖 短文<small id="tt-read"></small></button>
+      <button class="tab ${tab==="qs"?"on":""}" data-t="qs">✅ 單選<small id="tt-qs"></small></button>
+      <button class="tab ${tab==="cl"?"on":""}" data-t="cl">✏️ 克漏字<small id="tt-cl"></small></button>
     </div>
     <div id="pane"></div>`;
-  $("#back").onclick=home;
-  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{stopReading();closeSheet();tab=b.dataset.t;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b));renderPane()});
+  $("#back").onclick=home; $("#tmVoc").onclick=()=>openVocab();
+  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{stopReading();closeSheet();tab=b.dataset.t;tmStart(cur.id,tab);document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b));renderPane()});
+  tmStart(cur.id,tab);
   $("#pane").addEventListener("click",e=>{
     if(tab==="read") return;
     const w=e.target.closest(".w"); if(!w) return;
@@ -517,7 +539,7 @@ function renderVocab(){
 }
 
 const KEYS="ABCD";
-function lookBar(){return `<div class="lookbar"><button class="tg ${S.look?"on":""}" id="lookTg">🔍 選項查單字：${S.look?"開":"關"}</button><span class="hint">題目裡的單字可直接點選查詢；開啟後，點選項裡的單字也只會查字、不會作答。</span></div>`}
+function lookBar(){return `<div class="lookbar"><button class="tg ${S.look?"on":""}" id="lookTg">🔍 選項查單字：${S.look?"開":"關"}</button>${tab==="qs"&&cur&&cur.qs.some(q=>q.zh)?`<button class="tg ${S.qtrAll?"on":""}" id="qtrAll">🈶 全部題目翻譯：${S.qtrAll?"開":"關"}</button>`:""}<span class="hint">題目裡的單字可直接點選查詢；開啟後，點選項裡的單字也只會查字、不會作答。</span></div>`}
 function bindLook(fn){const b=$("#lookTg"); if(b) b.onclick=()=>{S.look=!S.look; save(); const y=window.scrollY; fn(); window.scrollTo(0,y);};}
 function renderQs(){
   const r=rec(cur.id);
@@ -526,17 +548,22 @@ function renderQs(){
   if(done===cur.qs.length) h+=`<div class="sum"><div><div class="big">${ok} / ${cur.qs.length}</div><div class="s">文意理解完成</div></div><button id="redo">重新作答</button></div>`;
   h+=lookBar();
   cur.qs.forEach((q,qi)=>{
-    const ord=order(q.opts.length,cur.id+"q"+qi), a=r.qs[qi];
+    const ord=order(q.opts.length,cur.id+"q"+qi+rsd(cur)), a=r.qs[qi];
+    const zon=!!q.zh&&(S.qtrAll||QTR.has("q"+qi));
     h+=`<div class="q"><div class="qh"><span class="n">${qi+1}.</span><span data-say="${esc(q.q)}">${wordify(q.q)}</span></div>`;
+    h+=`<div class="qtools"><button class="qt" data-sayq="${qi}">🔊 唸題目</button><button class="qt" data-sayo="${qi}">🔊 唸選項</button>${q.zh?`<button class="qt ${zon?"on":""}" data-trq="${qi}">🈶 全句翻譯</button>`:""}</div>`;
+    if(zon) h+=`<div class="qzh">${esc(q.zh)}</div>`;
     ord.forEach((oi,pos)=>{
       let c=""; if(a){ if(oi===0) c="ok"; else if(oi===a.pick) c="bad"; }
-      h+=`<button class="opt ${c}" data-q="${qi}" data-o="${oi}" ${a?'data-done="1"':""}><span class="k">${KEYS[pos]}</span><span data-say="${esc(q.opts[oi])}">${wordify(q.opts[oi])}</span></button>`;
+      const oz=zon&&q.oz&&q.oz[oi]?`<small class="ozh">${esc(q.oz[oi])}</small>`:"";
+      h+=`<button class="opt ${c}" data-q="${qi}" data-o="${oi}" ${a?'data-done="1"':""}><span class="k">${KEYS[pos]}</span><span class="ot"><span data-say="${esc(q.opts[oi])}">${wordify(q.opts[oi])}</span>${oz}</span><i class="osay" data-say1="${esc(q.opts[oi])}">🔊</i></button>`;
     });
     if(a) h+=`<div class="exp">${a.ok?'<b class="okc">答對了！</b>':'<b class="badc">正確答案是 '+KEYS[ord.indexOf(0)]+'。</b>'} ${esc(q.exp)}</div>`;
     h+=`</div>`;
   });
   $("#pane").innerHTML=h;
-  document.querySelectorAll(".opt[data-q]").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".opt[data-q]").forEach(b=>b.onclick=e=>{
+    if(e.target.closest(".osay")) return;
     if(b.dataset.done) return;
     const qi=+b.dataset.q, oi=+b.dataset.o, okk=oi===0;
     r.qs[qi]={pick:oi,ok:okk}; const first=!(r.qPaid||{})[qi];
@@ -545,12 +572,12 @@ function renderQs(){
     const y=window.scrollY; renderQs(); window.scrollTo(0,y);
   });
   const rd=$("#redo"); if(rd) rd.onclick=()=>{r.qs={};save();renderQs();window.scrollTo(0,0)};
-  bindLook(renderQs);
+  bindLook(renderQs); bindQtools(renderQs);
 }
 
 let clCur=0;
 function renderCloze(){
-  const r=rec(cur.id); const paras=parse(cur);
+  const r=rec(cur.id); const paras=parse(cur), bsent=blankSents(paras);
   const done=Object.keys(r.cl).length, ok=Object.values(r.cl).filter(x=>x.ok).length;
   if(r.cl[clCur]) { const nx=cur.cloze.findIndex((_,i)=>!r.cl[i]); if(nx>=0) clCur=nx; }
   let h="";
@@ -565,10 +592,14 @@ function renderCloze(){
   })); h+="</p>";});
   h+=`</div>`;
   cur.cloze.forEach((c,ci)=>{
-    const ord=order(c.opts.length,cur.id+"c"+ci), a=r.cl[ci];
-    h+=`<div class="q cq" id="cq${ci}"><div class="qh"><span class="n">(${ci+1})</span><span style="color:var(--muted);font-weight:700;font-size:14px">選出最適合的答案</span></div><div class="opts2">`;
+    const ord=order(c.opts.length,cur.id+"c"+ci+rsd(cur)), a=r.cl[ci];
+    const bs=bsent[ci]||{}, zon=QTR.has("c"+ci), ztr=bs.si!==undefined?trOf(bs.si):null;
+    h+=`<div class="q cq" id="cq${ci}"><div class="qh"><span class="n">(${ci+1})</span><span style="color:var(--muted);font-weight:700;font-size:14px">選出最適合的答案</span></div>`;
+    h+=`<div class="csent">${esc(bs.show||"")}</div><div class="qtools"><button class="qt" data-sayc="${ci}">🔊 唸這句</button>${ztr?`<button class="qt ${zon?"on":""}" data-trc="${ci}">🈶 全句翻譯</button>`:""}</div>`;
+    if(zon&&ztr) h+=`<div class="qzh">${esc(ztr)}</div>`;
+    h+=`<div class="opts2">`;
     ord.forEach((oi,pos)=>{let cc=""; if(a){ if(oi===0) cc="ok"; else if(oi===a.pick) cc="bad"; }
-      h+=`<button class="opt ${cc}" data-c="${ci}" data-o="${oi}" ${a?'data-done="1"':""}><span class="k">${KEYS[pos]}</span><span data-say="${esc(c.opts[oi])}">${wordify(c.opts[oi])}</span></button>`;});
+      h+=`<button class="opt ${cc}" data-c="${ci}" data-o="${oi}" ${a?'data-done="1"':""}><span class="k">${KEYS[pos]}</span><span class="ot"><span data-say="${esc(c.opts[oi])}">${wordify(c.opts[oi])}</span></span><i class="osay" data-say1="${esc(c.opts[oi])}">🔊</i></button>`;});
     h+=`</div>`;
     if(a) h+=`<div class="exp">${a.ok?'<b class="okc">答對了！</b>':'<b class="badc">正確答案：'+esc(c.opts[0])+'</b>'} ${esc(c.exp)}</div>`;
     h+=`</div>`;
@@ -578,7 +609,8 @@ function renderCloze(){
     clCur=+b.dataset.b; document.querySelectorAll(".blank").forEach(x=>x.classList.toggle("cur",x===b&&!x.classList.contains("ok")&&!x.classList.contains("bad")));
     const t=$("#cq"+clCur); t.scrollIntoView({block:"center",behavior:"smooth"}); t.classList.remove("flash"); void t.offsetWidth; t.classList.add("flash");
   });
-  document.querySelectorAll(".opt[data-c]").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".opt[data-c]").forEach(b=>b.onclick=e=>{
+    if(e.target.closest(".osay")) return;
     if(b.dataset.done) return;
     const ci=+b.dataset.c, oi=+b.dataset.o, okk=oi===0;
     r.cl[ci]={pick:oi,ok:okk}; r.cPaid=r.cPaid||{}; const first=!r.cPaid[ci]; r.cPaid[ci]=true; save();
@@ -586,9 +618,136 @@ function renderCloze(){
     const y=window.scrollY; renderCloze(); window.scrollTo(0,y);
   });
   const rd=$("#redo"); if(rd) rd.onclick=()=>{r.cl={};clCur=0;save();renderCloze();window.scrollTo(0,0)};
-  bindLook(renderCloze);
+  bindLook(renderCloze); bindQtools(renderCloze,bsent);
   const cl=$("#clListen"); if(cl) cl.onclick=()=>{tab="read";document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x.dataset.t==="read"));renderPane();readFrom(0)};
 }
+
+
+// ═════════ 英文新增：全句翻譯／語音、分畫面計時、單字表、重置新一輪 ═════════
+const QTR=new Set();               // 這次開啟中，哪些題目打開了中文（q0、c2…）
+function rsd(p){const n=((S.eround||{})[p.level])||0; return n?"r"+n:"";}   // 重置後選項順序也換
+// 每個克漏字空格所在的句子：顯示用（空格→ ____）、朗讀用（空格→ blank）
+function blankSents(paras){const o={}; paras.forEach(par=>par.forEach(sent=>{
+  const bl=sent.tokens.filter(t=>t.blank!==undefined); if(!bl.length) return;
+  bl.forEach(t=>{ let show="", say=""; sent.tokens.forEach(x=>{ if(x.blank!==undefined){ show+=x.blank===t.blank?"____":"("+(x.blank+1)+")"; say+=x.blank===t.blank?" blank ":" "; } else { show+=x.s; say+=x.s; } });
+    o[t.blank]={si:sent.si,show:show.trim(),say:say.replace(/\s+/g," ").trim()}; }); })); return o;}
+function sayList(texts,r){ if(!synth){showWarn();return} stopReading(true); synth.cancel(); texts.forEach(t=>synth.speak(utter(t,r||rate))); }
+function bindQtools(fn,bsent){
+  const re=()=>keepY(fn);
+  document.querySelectorAll("[data-sayq]").forEach(b=>b.onclick=()=>sayOnce(cur.qs[+b.dataset.sayq].q,rate));
+  document.querySelectorAll("[data-sayo]").forEach(b=>b.onclick=()=>{const qi=+b.dataset.sayo,q=cur.qs[qi],ord=order(q.opts.length,cur.id+"q"+qi+rsd(cur));
+    sayList(ord.map((oi,pos)=>KEYS[pos]+". "+q.opts[oi]));});
+  document.querySelectorAll("[data-trq]").forEach(b=>b.onclick=()=>{const k="q"+b.dataset.trq; QTR.has(k)?QTR.delete(k):QTR.add(k); if(S.qtrAll&&!QTR.has(k)){S.qtrAll=false;save();} re();});
+  document.querySelectorAll("[data-sayc]").forEach(b=>b.onclick=()=>{const x=bsent&&bsent[+b.dataset.sayc]; if(x) sayOnce(x.say,rate);});
+  document.querySelectorAll("[data-trc]").forEach(b=>b.onclick=()=>{const k="c"+b.dataset.trc; QTR.has(k)?QTR.delete(k):QTR.add(k); re();});
+  document.querySelectorAll(".osay").forEach(b=>b.onclick=e=>{e.stopPropagation(); e.preventDefault(); sayOnce(b.dataset.say1,rate*0.95);});
+  const qa=$("#qtrAll"); if(qa) qa.onclick=()=>{S.qtrAll=!S.qtrAll; if(!S.qtrAll) QTR.clear(); save(); re();};
+}
+
+// ── 分畫面計時：短文／單選／克漏字各自累計；切到背景或 90 秒沒動作就暫停 ──
+const TMN={read:"短文",qs:"單選",cl:"克漏字"}, IDLE=90000;
+let tm=null, lastAct=Date.now();
+["pointerdown","keydown","scroll","touchstart"].forEach(ev=>window.addEventListener(ev,()=>{lastAct=Date.now();},{passive:true,capture:true}));
+function mmss(ms){const t=Math.round(ms/1000), h=Math.floor(t/3600), m=Math.floor(t%3600/60), sec=t%60; return h?`${h}:${p2(m)}:${p2(sec)}`:`${m}:${p2(sec)}`;}
+function tmRec(pid){S.etime=S.etime||{}; return S.etime[pid]||(S.etime[pid]={read:0,qs:0,cl:0});}
+function tmDay(){S.eday=S.eday||{}; const k=dayKey(Date.now()); return S.eday[k]||(S.eday[k]={read:0,qs:0,cl:0});}
+function tmStart(pid,t){ tm={pid,tab:t,sess:0}; tmRec(pid).at=Date.now(); lastAct=Date.now(); tmPaint(); }
+function tmStop(){ if(tm){ tm=null; save(); } }
+function tmPaint(){ if(!tm) return; const r=tmRec(tm.pid), n=$("#tmNow"); if(!n) return;
+  n.textContent=`⏱ ${TMN[tm.tab]} ${mmss(r[tm.tab])}`; $("#tmAll").textContent=`本篇合計 ${mmss(r.read+r.qs+r.cl)}`;
+  ["read","qs","cl"].forEach(k=>{const e=$("#tt-"+k); if(e) e.textContent=r[k]>=1000?" "+mmss(r[k]):"";}); }
+setInterval(()=>{ if(!tm||!cur||cur.id!==tm.pid) return;
+  const idle=document.hidden||(Date.now()-lastAct>IDLE&&!reading.on);
+  const ie=$("#tmIdle"); if(ie) ie.classList.toggle("on",idle);
+  if(idle) return;
+  const r=tmRec(tm.pid), d=tmDay(); r[tm.tab]+=1000; d[tm.tab]+=1000; tm.sess+=1000;
+  if(tm.sess%10000===0) save(); tmPaint(); },1000);
+document.addEventListener("visibilitychange",()=>{ if(document.hidden) save(); else lastAct=Date.now(); });
+function tmLine(p){const r=(S.etime||{})[p.id]; if(!r) return ""; const t=r.read+r.qs+r.cl; if(t<1000) return "";
+  return `<span class="bdg tm">⏱ ${mmss(t)}</span>`;}
+
+// ── 練習時間紀錄頁 ──
+let tv=null;
+function openTimes(){ stopReading(); closeSheet(); tmStop(); cur=null; tv=true; vv=null; location.hash="etime"; renderTimes(); window.scrollTo(0,0); }
+function renderTimes(){
+  const D=S.eday||{}, days=Object.keys(D).sort().reverse().slice(0,30), E=S.etime||{};
+  const tot=Object.values(D).reduce((a,x)=>({read:a.read+x.read,qs:a.qs+x.qs,cl:a.cl+x.cl}),{read:0,qs:0,cl:0});
+  const ps=PASSAGES.filter(p=>E[p.id]&&(E[p.id].read+E[p.id].qs+E[p.id].cl)>=1000).sort((a,b)=>(E[b.id].at||0)-(E[a.id].at||0));
+  const row=(lab,x)=>`<tr><td>${lab}</td><td>${mmss(x.read)}</td><td>${mmss(x.qs)}</td><td>${mmss(x.cl)}</td><td><b>${mmss(x.read+x.qs+x.cl)}</b></td></tr>`;
+  $("#app").innerHTML=`<button class="back" id="back">‹ 英文文章列表</button>
+  <section class="hero"><h1>⏱ 英文練習時間</h1><p>進入文章後自動計時，<b>短文、單選、克漏字</b>分開累計。App 切到背景或 90 秒沒有任何動作（播放朗讀時除外）會自動暫停。</p></section>
+  <div class="tmsum"><div><b>${mmss(tot.read)}</b><small>📖 短文</small></div><div><b>${mmss(tot.qs)}</b><small>✅ 單選</small></div><div><b>${mmss(tot.cl)}</b><small>✏️ 克漏字</small></div><div><b>${mmss(tot.read+tot.qs+tot.cl)}</b><small>全部合計</small></div></div>
+  <h3 class="sech" style="margin-top:16px">📅 每日（近 30 天）</h3>
+  ${days.length?`<div class="tblw"><table class="ttbl"><tr><th>日期</th><th>短文</th><th>單選</th><th>克漏字</th><th>合計</th></tr>${days.map(k=>row(dayLabel(Date.parse(k.replace(/\//g,"-")+"T12:00:00"))||k,D[k])).join("")}</table></div>`:`<p class="hint">還沒有紀錄，打開一篇文章開始練習吧！</p>`}
+  <h3 class="sech" style="margin-top:16px">📚 每篇文章</h3>
+  ${ps.length?`<div class="tblw"><table class="ttbl"><tr><th>文章</th><th>短文</th><th>單選</th><th>克漏字</th><th>合計</th></tr>${ps.map(p=>row(`<a href="#${p.id}">${esc(p.title)}</a><br><small>${LV[p.level].n}</small>`,E[p.id])).join("")}</table></div>`:""}
+  <button class="mbtn" id="tmClr" style="margin-top:16px;background:#F3F0E8;color:var(--muted)">🗑 清除計時紀錄</button>`;
+  $("#back").onclick=home;
+  $("#tmClr").onclick=()=>confirm2($("#tmClr"),"🗑 清除計時紀錄",()=>{S.etime={};S.eday={};save();renderTimes();});
+}
+
+// ── 單字表 ──
+let vv=null;
+function vlist(){S.vocab=S.vocab||[]; return S.vocab;}
+function vHas(w){w=String(w).toLowerCase(); return vlist().some(x=>x.w===w);}
+function vAdd(w,z,sent){w=String(w).toLowerCase().trim(); if(!w||vHas(w)) return false;
+  vlist().unshift({w,z:z||"",s:sent||"",src:cur?cur.title:"",pid:cur?cur.id:"",t:Date.now(),ok:false}); save(); return true;}
+function vDel(w){S.vocab=vlist().filter(x=>x.w!==w); save();}
+function openVocab(){ stopReading(); closeSheet(); tmStop(); if(cur) S.vback=cur.id; cur=null; vv={mode:"list",f:S.vf||"all"}; tv=null; location.hash="vocab"; renderVocabPage(); window.scrollTo(0,0); }
+function renderVocabPage(){
+  const L=vlist(), f=vv.f, show=L.filter(x=>f==="all"||(f==="new"?!x.ok:x.ok)), nNew=L.filter(x=>!x.ok).length;
+  const back=S.vback&&PASSAGES.some(p=>p.id===S.vback)?S.vback:null;
+  if(vv.mode==="card") return renderCard();
+  $("#app").innerHTML=`<button class="back" id="back">‹ ${back?"回到文章":"英文文章列表"}</button>
+  <section class="hero"><h1>📒 我的單字表</h1><p>在文章或題目中點單字，按「⭐ 加入單字表」就會收進來；也可以在下面自己輸入。</p></section>
+  <div class="vform"><input id="vw" placeholder="英文單字，例如 nervous" autocomplete="off" autocapitalize="off" spellcheck="false"><input id="vz" placeholder="中文意思（可留空，自動查）"><button id="vgo">＋ 加入</button></div>
+  <div class="vmsg" id="vmsg"></div>
+  <div class="lookbar">${[["all",`全部 ${L.length}`],["new",`還不熟 ${nNew}`],["ok",`已熟記 ${L.length-nNew}`]].map(([k,t])=>`<button class="tg ${f===k?"on":""}" data-vf="${k}">${t}</button>`).join("")}
+  <button class="tg" id="vcard" ${nNew?"":"disabled"}>🃏 抽卡複習（還不熟的）</button></div>
+  ${show.length?`<div class="vlist">${show.map(x=>`<div class="vrow ${x.ok?"ok":""}"><button class="vsay" data-w="${esc(x.w)}">🔊</button>
+    <div class="vbody"><b>${esc(x.w)}</b><span>${esc(x.z||lookup(x.w).v)}</span>${x.src?`<small>出自：${esc(x.src)}・${dayKey(x.t).slice(5)}</small>`:`<small>手動加入・${dayKey(x.t).slice(5)}</small>`}</div>
+    <button class="vok" data-w="${esc(x.w)}">${x.ok?"✅ 熟記":"☐ 熟記"}</button><button class="vdel" data-w="${esc(x.w)}" aria-label="刪除">✕</button></div>`).join("")}</div>`
+    :`<p class="hint">${L.length?"這個分類沒有單字。":"單字表還是空的。讀文章時點不會的單字，按「⭐ 加入單字表」就能收集起來！"}</p>`}`;
+  $("#back").onclick=()=>{ if(back){S.vback=null; openPassage(back,tab||"read");} else home(); };
+  const add=()=>{const w=$("#vw").value.trim().replace(/[^A-Za-z' -]/g,""); if(!w){$("#vmsg").textContent="請輸入英文單字";return;}
+    let z=$("#vz").value.trim(); if(!z){const lk=lookup(w); z=/查無/.test(lk.v)?"":lk.v;}
+    if(!vAdd(w,z)){$("#vmsg").textContent=`「${w}」已經在單字表裡了`;return;}
+    sayOnce(w,0.8); renderVocabPage(); $("#vmsg").textContent=`已加入「${w}」`+(z?"":"（查不到翻譯，可刪掉重加並自己輸入中文）"); };
+  $("#vgo").onclick=add; $("#vw").onkeydown=e=>{if(e.key==="Enter") add();}; $("#vz").onkeydown=e=>{if(e.key==="Enter") add();};
+  document.querySelectorAll("[data-vf]").forEach(b=>b.onclick=()=>{vv.f=S.vf=b.dataset.vf; save(); renderVocabPage();});
+  document.querySelectorAll(".vsay").forEach(b=>b.onclick=()=>sayOnce(b.dataset.w,0.8));
+  document.querySelectorAll(".vok").forEach(b=>b.onclick=()=>{const x=vlist().find(y=>y.w===b.dataset.w); if(x){x.ok=!x.ok; save(); keepY(renderVocabPage);}});
+  document.querySelectorAll(".vdel").forEach(b=>b.onclick=()=>confirm2(b,"✕",()=>{vDel(b.dataset.w); keepY(renderVocabPage);}));
+  const vc=$("#vcard"); if(vc) vc.onclick=()=>{vv.mode="card"; vv.deck=shuffle(vlist().filter(x=>!x.ok).map(x=>x.w)); vv.i=0; vv.flip=false; vv.got=0; renderCard();};
+}
+function renderCard(){
+  const d=vv.deck; if(vv.i>=d.length){ $("#app").innerHTML=`<button class="back" id="back">‹ 單字表</button><div class="vcard done"><b>🎉 複習完了！</b><span>這次記得 ${vv.got} / ${d.length} 個</span></div><button class="mbtn" id="again">🔁 再抽一次</button>`;
+    $("#back").onclick=()=>{vv.mode="list";renderVocabPage();}; $("#again").onclick=()=>{vv.deck=shuffle(vlist().filter(x=>!x.ok).map(x=>x.w)); vv.i=0; vv.got=0; vv.flip=false; if(!vv.deck.length){vv.mode="list";renderVocabPage();} else renderCard();}; return; }
+  const x=vlist().find(y=>y.w===d[vv.i]); if(!x){vv.i++; return renderCard();}
+  $("#app").innerHTML=`<button class="back" id="back">‹ 單字表</button>
+  <p class="hint" style="text-align:center">第 ${vv.i+1} / ${d.length} 張・先想想中文意思，再翻卡</p>
+  <button class="vcard" id="vflip"><b>${esc(x.w)}</b>${vv.flip?`<span>${esc(x.z||lookup(x.w).v)}</span>${x.s?`<small>${esc(x.s)}</small>`:""}`:`<small>點一下翻卡</small>`}</button>
+  <div class="vcbtns"><button id="vcs">🔊 發音</button>${vv.flip?`<button id="vno" class="no">😵 還不熟</button><button id="vyes" class="yes">😀 記得了</button>`:""}</div>`;
+  sayOnce(x.w,0.8);
+  $("#back").onclick=()=>{vv.mode="list";renderVocabPage();};
+  $("#vflip").onclick=()=>{vv.flip=!vv.flip; renderCard();};
+  $("#vcs").onclick=()=>sayOnce(x.w,0.8);
+  const nx=ok=>{ if(ok){x.ok=true; vv.got++; save();} vv.i++; vv.flip=false; renderCard(); };
+  const y=$("#vyes"); if(y) y.onclick=()=>nx(true); const n=$("#vno"); if(n) n.onclick=()=>nx(false);
+}
+
+// ── 重置：這一級全部文章做完後，開始新一輪（清除作答、重新洗牌出題組、選項順序也換；新一輪答對照常得點）──
+function ePool(l){const pool=PASSAGES.filter(p=>p.level===l), o=(S.eorder||{})[l]; if(!o) return pool;
+  const pos=new Map(o.map((id,i)=>[id,i])); return pool.slice().sort((a,b)=>(pos.has(a.id)?pos.get(a.id):1e9)-(pos.has(b.id)?pos.get(b.id):1e9));}
+function eAllDone(l){const pool=PASSAGES.filter(p=>p.level===l); return pool.length>0&&pool.every(eDone);}
+function eReset(l){ if(!eAllDone(l)){toast("這一級的文章全部做完後才能重置",2200);return;}
+  S.eround=S.eround||{}; S.eround[l]=(S.eround[l]||0)+1;
+  const pool=PASSAGES.filter(p=>p.level===l);
+  S.ehist=S.ehist||[]; S.ehist.push({t:Date.now(),l,n:pool.length,round:S.eround[l]});
+  pool.forEach(p=>{delete S.done[p.id];});
+  S.eorder=S.eorder||{}; S.eorder[l]=shuffle(pool.map(p=>p.id));
+  S.eset=S.eset||{}; S.eset[l]=[]; save();
+  toast(`🔁 已重置！${LV[l].n}第 ${S.eround[l]+1} 輪開始，題組重新洗牌`,2600); home(); }
 
 
 // ───────── 數學 ─────────
@@ -1154,7 +1313,7 @@ function dayLabel(t){const d=new Date(t), k=dayKey(t), today=dayKey(Date.now()),
 function hm(t){const d=new Date(t);return `${p2(d.getHours())}:${p2(d.getMinutes())}`}
 function minTxt(m){return m>=60?`${m} 分鐘（${Math.floor(m/60)} 小時${m%60?` ${m%60} 分`:""}）`:`${m} 分鐘`}
 function openWallet(view){
-  stopReading(); closeSheet(); kpClose(); cur=null; mcur=null; dcur=null; scur=null; qz=null;
+  stopReading(); closeSheet(); kpClose(); tmStop(); cur=null; mcur=null; dcur=null; scur=null; qz=null; vv=null; tv=null;
   if(view) wv=view; else if(!wv) wv="rdm";
   if(view) wdone=null;
   location.hash="wallet"; renderWallet(); window.scrollTo(0,0);
@@ -1781,7 +1940,9 @@ function route(){const id=location.hash.slice(1);
   else if(id==="wallet"){ if(!wv) openWallet(); }
   else if((id.startsWith("soc-")||id.startsWith("sci-"))&&ED==="jh"){ RK=id.slice(0,3); const u=RD().units.find(x=>RK+"-"+x.id===id); if(u&&(!scur||scur.id!==u.id)) openSoc(u.id); else if(!u&&!qz) home(); }
   else if(id==="chi"&&ED==="jh"){ if(!cq){S.subj="chi";home();} }
-  else if(cur||mcur||dcur||scur||qz||wv||cq) home();}
+  else if(id==="vocab"){ if(!vv) openVocab(); }
+  else if(id==="etime"){ if(!tv) openTimes(); }
+  else if(cur||mcur||dcur||scur||qz||wv||cq||vv||tv) home();}
 window.addEventListener("hashchange",route);
 $("#app").innerHTML='<div class="loading">載入題庫中…</div>';
 loadContent().then(()=>{
@@ -1803,6 +1964,8 @@ loadContent().then(()=>{
   else if(startId&&MATH.some(u=>u.id===startId)) openUnit(startId);
   else if(startId.startsWith("drill-")&&ED==="jh"){S.subj="drill";startDrill(startId.slice(6),S.dmode);}
   else if(startId==="wallet") openWallet();
+  else if(startId==="vocab") openVocab();
+  else if(startId==="etime") openTimes();
   else if((startId.startsWith("soc-")||startId.startsWith("sci-"))&&ED==="jh"&&(RK=startId.slice(0,3),RD().units.some(u=>RK+"-"+u.id===startId))){S.subj=RK;openSoc(startId.slice(4));}
   else home();
 });

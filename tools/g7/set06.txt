@@ -1,0 +1,426 @@
+// 國一短文 set06：動物與自然
+
+@ g7-151 | Smart Crows | 聰明的烏鴉
+> Many people think crows are bad birds because they are black and noisy. But crows are actually very smart. They are {one} of the smartest animals in the world.
+> Crows can use tools. For example, they use sticks to get food out of small holes. Some crows {even} drop nuts on the road. When cars drive over the nuts, the shells break. Then the crows eat the nuts inside.
+> Crows can also remember people's faces. If you are kind to a crow, it will remember you. Some crows even bring small gifts, like shiny stones, to people {who} feed them. But if you are mean to a crow, it will remember that, {too}. It may tell other crows about you! So be {nice} to crows.
+= 很多人認為烏鴉是壞鳥，因為牠們又黑又吵。
+= 但烏鴉其實非常聰明。
+= 牠們是世界上最聰明的動物之一。
+= 烏鴉會使用工具。
+= 例如，牠們用樹枝把食物從小洞裡弄出來。
+= 有些烏鴉甚至把堅果丟在馬路上。
+= 車子開過堅果時，殼就破了。
+= 然後烏鴉就吃裡面的堅果。
+= 烏鴉也能記住人的臉。
+= 如果你對一隻烏鴉好，牠會記得你。
+= 有些烏鴉甚至會帶小禮物，像是亮晶晶的石頭，給餵牠們的人。
+= 但如果你對烏鴉不好，牠也會記得。
+= 牠可能會告訴其他烏鴉關於你的事！
+= 所以要對烏鴉好一點。
+c one / some / many / any # one of the + 最高級 + 複數名詞：…之一。
+c even / ever / never / only # 「甚至」把堅果丟在路上：even。
+c who / which / what / where # 關係代名詞修飾人 people：who。
+c too / also / either / so # 肯定句句尾「也」：too。
+c nice / mean / angry / loud # 結論：所以要對烏鴉「好」。
+q Why do some crows drop nuts on the road? ｜ 有些烏鴉為什麼把堅果丟在路上？
++ So cars can break the shells. ｜ 讓車子把殼壓破。
+- To play a game. ｜ 為了玩遊戲。
+- To give gifts to people. ｜ 為了送禮物給人。
+- Because they don't like nuts. ｜ 因為牠們不喜歡堅果。
+x When cars drive over the nuts, the shells break.
+q What might a crow bring to people who feed it? ｜ 烏鴉可能會帶什麼給餵牠的人？
++ Shiny stones. ｜ 亮晶晶的石頭。
+- Nuts. ｜ 堅果。
+- Sticks. ｜ 樹枝。
+- Flowers. ｜ 花。
+x bring small gifts, like shiny stones.
+q What is the main idea of the article? ｜ 這篇文章的主旨是什麼？
++ Crows are smart birds. ｜ 烏鴉是聰明的鳥。
+- Crows are bad birds. ｜ 烏鴉是壞鳥。
+- Crows like cars. ｜ 烏鴉喜歡車子。
+- Crows are noisy. ｜ 烏鴉很吵。
+x But crows are actually very smart.
+d crows=n. 烏鴉（複數）; crow=n. 烏鴉; actually=adv. 事實上; smartest=adj. 最聰明的（smart 的最高級）; tools=n. 工具（複數）; sticks=n. 樹枝（複數）; holes=n. 洞（複數）; nuts=n. 堅果（複數）; shells=n. 殼（複數）; shiny=adj. 亮晶晶的; stones=n. 石頭（複數）; mean=adj. 刻薄的；不友善的
+
+@ g7-152 | Penguins | 企鵝
+> Penguins are birds, but they can't fly. Instead, they are great swimmers. They use their wings {like} flippers to move through the water.
+> Most penguins live in the southern part of the world. Some live in very cold places, like Antarctica. Their thick feathers and fat keep them {warm}. When it is very cold, penguins stand close together {in} a big group.
+> Penguin parents take good care of their babies. In some kinds of penguins, the father keeps the egg warm on his feet {for} about two months. During this time, he doesn't eat anything! The mother goes to the sea to find food. When she comes back, she {feeds} the baby penguin.
+= 企鵝是鳥，但牠們不會飛。
+= 相反地，牠們是很棒的游泳健將。
+= 牠們把翅膀當作鰭一樣，在水中移動。
+= 大部分的企鵝住在世界的南方。
+= 有些住在非常冷的地方，像是南極洲。
+= 牠們厚厚的羽毛和脂肪讓牠們保持溫暖。
+= 天氣很冷時，企鵝會緊靠在一起站成一大群。
+= 企鵝父母會好好照顧牠們的寶寶。
+= 有些種類的企鵝，爸爸會把蛋放在腳上保溫大約兩個月。
+= 在這段期間，牠什麼都不吃！
+= 媽媽會去海裡找食物。
+= 她回來時，就餵企鵝寶寶。
+c like / as / for / with # 把翅膀「當作」鰭一樣：like flippers。
+c warm / cold / wet / hungry # 厚羽毛和脂肪讓牠們保持「溫暖」。
+c in / on / at / by # in a group：成群。
+c for / since / in / at # for + 一段時間：大約兩個月。
+c feeds / feed / fed / feeding # 主詞 she，現在式 feeds。
+q How do penguins use their wings? ｜ 企鵝怎麼使用翅膀？
++ To swim. ｜ 用來游泳。
+- To fly. ｜ 用來飛。
+- To walk. ｜ 用來走路。
+- To keep eggs warm. ｜ 用來為蛋保溫。
+x They use their wings like flippers to move through the water.
+q What keeps penguins warm? ｜ 什麼讓企鵝保持溫暖？
++ Thick feathers and fat. ｜ 厚厚的羽毛和脂肪。
+- The sun. ｜ 太陽。
+- The sea water. ｜ 海水。
+- Their long legs. ｜ 牠們的長腿。
+x Their thick feathers and fat keep them warm.
+q What does the father penguin do with the egg? ｜ 企鵝爸爸怎麼處理蛋？
++ Keeps it warm on his feet. ｜ 放在腳上保溫。
+- Eats it. ｜ 吃掉它。
+- Takes it to the sea. ｜ 帶它到海裡。
+- Leaves it alone. ｜ 把它丟著不管。
+x the father keeps the egg warm on his feet.
+d penguins=n. 企鵝（複數）; penguin=n. 企鵝; swimmers=n. 游泳者（複數）; flippers=n. 鰭（複數）; southern=adj. 南方的; antarctica=n. 南極洲; thick=adj. 厚的; feathers=n. 羽毛（複數）; fat=n. 脂肪; group=n. 群體
+
+@ g7-153 | A Day at the Taipei Zoo | 台北動物園的一天
+> Last Saturday, my class went to the Taipei Zoo. It is one of the biggest zoos in Asia. We took the MRT there, and it {took} about forty minutes.
+> First, we saw the pandas. They were eating bamboo and looked very lazy. Next, we visited the koalas. They were sleeping in the trees. Our teacher said koalas sleep about twenty hours {a} day!
+> In the afternoon, we went to the Taiwan Animal Area. We saw Formosan black bears and pangolins. Pangolins are covered {with} hard scales. When they are afraid, they roll {into} a ball. Our guide told us that pangolins are in danger, so we should {protect} them. It was a fun and interesting trip.
+= 上星期六，我們班去台北市立動物園。
+= 它是亞洲最大的動物園之一。
+= 我們搭捷運去，大約花了四十分鐘。
+= 首先，我們看了貓熊。
+= 牠們正在吃竹子，看起來很懶洋洋。
+= 接著，我們去看無尾熊。
+= 牠們在樹上睡覺。
+= 我們老師說無尾熊一天大約睡二十個小時！
+= 下午，我們去了台灣動物區。
+= 我們看到台灣黑熊和穿山甲。
+= 穿山甲身上覆蓋著硬硬的鱗片。
+= 牠們害怕時，會捲成一顆球。
+= 我們的導覽員告訴我們穿山甲瀕臨危險，所以我們應該保護牠們。
+= 這是一趟好玩又有趣的旅行。
+c took / takes / take / taking # 花了（時間）：過去式 took。
+c a / an / the / one's # 一天睡二十小時：twenty hours a day。
+c with / by / of / in # be covered with…：被…覆蓋。
+c into / onto / to / in # roll into a ball：捲成一顆球。
+c protect / protects / protected / protecting # should + 原形動詞 protect。
+q How did the class go to the zoo? ｜ 這個班怎麼去動物園？
++ By MRT. ｜ 搭捷運。
+- By bus. ｜ 搭公車。
+- By car. ｜ 開車。
+- On foot. ｜ 走路。
+x We took the MRT there.
+q How many hours do koalas sleep a day? ｜ 無尾熊一天睡幾小時？
++ About twenty. ｜ 大約二十小時。
+- About twelve. ｜ 大約十二小時。
+- About forty. ｜ 大約四十小時。
+- About two. ｜ 大約兩小時。
+x koalas sleep about twenty hours a day!
+q What do pangolins do when they are afraid? ｜ 穿山甲害怕時會怎麼做？
++ Roll into a ball. ｜ 捲成一顆球。
+- Climb a tree. ｜ 爬到樹上。
+- Run away fast. ｜ 快速逃跑。
+- Eat bamboo. ｜ 吃竹子。
+x When they are afraid, they roll into a ball.
+d zoo=n. 動物園; zoos=n. 動物園（複數）; asia=n. 亞洲; pandas=n. 貓熊（複數）; lazy=adj. 懶惰的; koalas=n. 無尾熊（複數）; formosan=adj. 台灣的；Formosan black bear 台灣黑熊; pangolins=n. 穿山甲（複數）; covered=adj. 覆蓋的; scales=n. 鱗片（複數）; roll=v. 滾；捲; guide=n. 導覽員; danger=n. 危險; protect=v. 保護
+
+@ g7-154 | The Butterfly Garden | 蝴蝶園
+> Taiwan was once called the "Butterfly Kingdom." There are about four hundred kinds of butterflies here. Last week, I visited a butterfly garden {with} my aunt.
+> The garden was full of flowers. There were butterflies {everywhere}! Some were yellow, some were blue, and some had black and white spots. A worker told us that butterflies like flowers {because} they drink the sweet juice inside.
+> We also saw how a butterfly grows. First, it is an egg. Then it {becomes} a caterpillar. The caterpillar eats leaves and grows bigger. Next, it makes a hard shell around itself. After a few weeks, a beautiful butterfly comes out. It is {amazing}!
+= 台灣曾經被稱為「蝴蝶王國」。
+= 這裡大約有四百種蝴蝶。
+= 上星期，我和阿姨去參觀一座蝴蝶園。
+= 園裡到處都是花。
+= 到處都有蝴蝶！
+= 有些是黃色的，有些是藍色的，還有些有黑白斑點。
+= 一位工作人員告訴我們，蝴蝶喜歡花是因為牠們會喝花裡面的甜汁。
+= 我們也看到蝴蝶是怎麼長大的。
+= 首先，牠是一顆卵。
+= 然後牠變成毛毛蟲。
+= 毛毛蟲吃葉子，越長越大。
+= 接著，牠在自己身體周圍做一個硬殼。
+= 幾個星期後，一隻美麗的蝴蝶就出來了。
+= 真是太神奇了！
+c with / for / to / by # 和阿姨一起：with my aunt。
+c everywhere / nowhere / anywhere / somewhere # 肯定句「到處都是」：everywhere。
+c because / so / but / or # 說明蝴蝶喜歡花的原因：because。
+c becomes / become / became / becoming # 主詞 it，現在式 becomes。
+c amazing / amazed / amaze / amazes # 事物令人驚奇，用 -ing 形容詞 amazing。
+q How many kinds of butterflies are there in Taiwan? ｜ 台灣大約有幾種蝴蝶？
++ About four hundred. ｜ 大約四百種。
+- About forty. ｜ 大約四十種。
+- About four thousand. ｜ 大約四千種。
+- About fourteen. ｜ 大約十四種。
+x There are about four hundred kinds of butterflies here.
+q Why do butterflies like flowers? ｜ 蝴蝶為什麼喜歡花？
++ They drink the sweet juice inside. ｜ 牠們喝花裡面的甜汁。
+- They sleep in them. ｜ 牠們睡在花裡。
+- They like the colors. ｜ 牠們喜歡那些顏色。
+- They eat the leaves. ｜ 牠們吃葉子。
+x because they drink the sweet juice inside.
+q What comes right after the caterpillar stage? ｜ 毛毛蟲階段之後是什麼？
++ It makes a hard shell. ｜ 牠做一個硬殼。
+- It becomes an egg. ｜ 牠變成一顆卵。
+- It flies away. ｜ 牠飛走。
+- It drinks juice. ｜ 牠喝甜汁。
+x Next, it makes a hard shell around itself.
+d butterfly=n. 蝴蝶; butterflies=n. 蝴蝶（複數）; spots=n. 斑點（複數）; juice=n. 果汁；汁液; caterpillar=n. 毛毛蟲; itself=pron. 牠自己; amazing=adj. 令人驚奇的; stage=n. 階段
+
+@ g7-155 | Sea Turtles | 海龜
+> Sea turtles have lived on Earth for millions of years. They spend almost all their lives in the ocean. They can swim very {far}. Some swim thousands of kilometers every year.
+> Female sea turtles come back to the beach {where} they were born. They dig holes in the sand at night and lay their eggs. After about two months, the baby turtles come out and walk to the sea. Many of them don't survive because birds and fish {eat} them.
+> Today, sea turtles have a big problem: plastic. Sometimes they think plastic bags {are} jellyfish and eat them. This can kill them. In Taiwan, you can see sea turtles near Xiaoliuqiu. To protect them, we should use less plastic and {never} leave trash on the beach.
+= 海龜已經在地球上生活了數百萬年。
+= 牠們幾乎一生都待在海裡。
+= 牠們可以游得非常遠。
+= 有些每年游好幾千公里。
+= 母海龜會回到牠們出生的海灘。
+= 牠們晚上在沙裡挖洞產卵。
+= 大約兩個月後，小海龜會出來，走向大海。
+= 牠們有很多活不下來，因為鳥和魚會吃牠們。
+= 現在，海龜有一個大問題：塑膠。
+= 有時牠們以為塑膠袋是水母就吃下去。
+= 這可能會害死牠們。
+= 在台灣，你可以在小琉球附近看到海龜。
+= 為了保護牠們，我們應該少用塑膠，絕不把垃圾留在海灘上。
+c far / long / fast / much # swim far：游得遠。
+c where / which / who / when # 關係副詞修飾地方 the beach：where。
+c eat / eats / ate / eating # 主詞 birds and fish 複數，現在式 eat。
+c are / is / be / were # think + 子句，主詞 plastic bags 複數：are。
+c never / ever / always / often # 「絕不」把垃圾留在海灘：never。
+q Where do female sea turtles lay their eggs? ｜ 母海龜在哪裡產卵？
++ On the beach where they were born. ｜ 在牠們出生的海灘上。
+- In the deep ocean. ｜ 在深海裡。
+- On a small boat. ｜ 在小船上。
+- In a river. ｜ 在河裡。
+x Female sea turtles come back to the beach where they were born.
+q Why do sea turtles eat plastic bags? ｜ 海龜為什麼吃塑膠袋？
++ They think the bags are jellyfish. ｜ 牠們以為袋子是水母。
+- They like the taste. ｜ 牠們喜歡那個味道。
+- They are very hungry. ｜ 牠們非常餓。
+- Birds give the bags to them. ｜ 鳥把袋子給牠們。
+x Sometimes they think plastic bags are jellyfish and eat them.
+q Where can you see sea turtles in Taiwan? ｜ 在台灣哪裡可以看到海龜？
++ Near Xiaoliuqiu. ｜ 在小琉球附近。
+- In Taipei. ｜ 在台北。
+- At Sun Moon Lake. ｜ 在日月潭。
+- In Jiufen. ｜ 在九份。
+x In Taiwan, you can see sea turtles near Xiaoliuqiu.
+d turtles=n. 烏龜（複數）；sea turtles 海龜; earth=n. 地球; millions=n. 數百萬; kilometers=n. 公里（複數）; female=adj. 雌性的; dig=v. 挖; sand=n. 沙; lay=v. 產（卵）; survive=v. 存活; jellyfish=n. 水母; xiaoliuqiu=n. 小琉球; kill=v. 殺死
+
+@ g7-156 | Busy Bees | 忙碌的蜜蜂
+> Bees are small, but they are very important. They help plants make fruit and seeds. Without bees, we would not have {many} of the fruits and vegetables we eat.
+> Bees live together in a hive. A hive can have more than fifty thousand bees. There is only one queen bee in each hive. Her job is to lay eggs. Most of the other bees are worker bees. They collect food, clean the hive, and {take} care of the babies.
+> Worker bees visit flowers to collect nectar. They turn the nectar {into} honey. One bee makes only about half a teaspoon of honey in its whole life! {So} the next time you eat honey, remember how hard the bees worked. And if you see a bee, don't hurt it. Just stay calm and let it fly {away}.
+= 蜜蜂很小，但非常重要。
+= 牠們幫助植物結出果實和種子。
+= 沒有蜜蜂，我們吃的很多水果和蔬菜都不會存在。
+= 蜜蜂一起住在蜂巢裡。
+= 一個蜂巢可能有超過五萬隻蜜蜂。
+= 每個蜂巢只有一隻蜂后。
+= 她的工作是產卵。
+= 其他大部分的蜜蜂是工蜂。
+= 牠們收集食物、清理蜂巢、照顧寶寶。
+= 工蜂造訪花朵收集花蜜。
+= 牠們把花蜜變成蜂蜜。
+= 一隻蜜蜂一生只做大約半茶匙的蜂蜜！
+= 所以下次你吃蜂蜜時，記得蜜蜂多麼辛苦。
+= 如果你看到蜜蜂，不要傷害牠。
+= 只要保持冷靜，讓牠飛走就好。
+c many / much / a lot / little # 可數複數 fruits：many of。
+c take / takes / taking / took # 和 collect、clean 並列，主詞 They：take care of。
+c into / to / for / with # turn … into…：把…變成…。
+c So / But / Because / Or # 前面說明很辛苦，「所以」下次要記得：So。
+c away / off / out / down # fly away：飛走。
+q How many queen bees are in each hive? ｜ 每個蜂巢有幾隻蜂后？
++ One. ｜ 一隻。
+- Two. ｜ 兩隻。
+- Fifty. ｜ 五十隻。
+- Fifty thousand. ｜ 五萬隻。
+x There is only one queen bee in each hive.
+q What do worker bees turn nectar into? ｜ 工蜂把花蜜變成什麼？
++ Honey. ｜ 蜂蜜。
+- Eggs. ｜ 卵。
+- Seeds. ｜ 種子。
+- Fruit. ｜ 水果。
+x They turn the nectar into honey.
+q What should you do if you see a bee? ｜ 看到蜜蜂時應該怎麼做？
++ Stay calm and let it fly away. ｜ 保持冷靜，讓牠飛走。
+- Hit it. ｜ 打牠。
+- Run away fast. ｜ 快速逃跑。
+- Catch it. ｜ 抓住牠。
+x Just stay calm and let it fly away.
+d bees=n. 蜜蜂（複數）; bee=n. 蜜蜂; seeds=n. 種子（複數）; hive=n. 蜂巢; queen=n. 女王；queen bee 蜂后; nectar=n. 花蜜; honey=n. 蜂蜜; teaspoon=n. 茶匙; calm=adj. 冷靜的; hurt=v. 傷害
+
+@ g7-157 | A Cat Named Mochi | 一隻叫麻糬的貓
+> One rainy night, my sister heard a small sound outside our door. She opened it and found a tiny white kitten. It was wet and very {weak}.
+> We dried the kitten with a towel and gave it some warm milk. The next day, we took it to the vet. The vet said the kitten was about four weeks old and {healthy}. We decided to keep it. We named her Mochi {because} she was white and soft like a rice cake.
+> Now Mochi is one year old. She is very playful. She likes to chase toy mice and {hide} in boxes. Every morning, she jumps on my bed and wakes me up. She is better {than} an alarm clock! Our family loves Mochi very much.
+= 一個下雨的晚上，我姊姊聽到我們家門外有個小小的聲音。
+= 她打開門，發現一隻小小的白色小貓。
+= 牠全身濕透，非常虛弱。
+= 我們用毛巾把小貓擦乾，餵牠一些溫牛奶。
+= 隔天，我們帶牠去看獸醫。
+= 獸醫說小貓大約四週大，很健康。
+= 我們決定養牠。
+= 我們叫她麻糬，因為她又白又軟，像麻糬一樣。
+= 現在麻糬一歲了。
+= 她非常愛玩。
+= 她喜歡追玩具老鼠，還有躲在箱子裡。
+= 每天早上，她跳到我的床上把我叫醒。
+= 她比鬧鐘還好用！
+= 我們全家都非常愛麻糬。
+c weak / strong / fat / angry # 淋濕的小貓「虛弱」。
+c healthy / sick / hungry / dirty # 獸醫檢查後說「健康」，所以決定養。
+c because / so / but / or # 說明取名的原因：because。
+c hide / hides / hid / hiding # like to + 原形動詞；和 chase 並列：hide。
+c than / then / as / to # 比較級 better 後接 than。
+q Where did the sister find the kitten? ｜ 姊姊在哪裡發現小貓？
++ Outside their door. ｜ 在他們家門外。
+- In a park. ｜ 在公園。
+- At the vet. ｜ 在獸醫院。
+- At school. ｜ 在學校。
+x heard a small sound outside our door… found a tiny white kitten.
+q Why did they name the cat Mochi? ｜ 他們為什麼叫貓麻糬？
++ She was white and soft like a rice cake. ｜ 她又白又軟像麻糬。
+- She liked to eat rice cakes. ｜ 她喜歡吃麻糬。
+- The vet named her. ｜ 獸醫取的名字。
+- She was very small. ｜ 她很小。
+x because she was white and soft like a rice cake.
+q What does Mochi do every morning? ｜ 麻糬每天早上做什麼？
++ Wakes the writer up. ｜ 叫醒作者。
+- Goes to the vet. ｜ 去看獸醫。
+- Drinks milk. ｜ 喝牛奶。
+- Sleeps in a box. ｜ 睡在箱子裡。
+x she jumps on my bed and wakes me up.
+d tiny=adj. 極小的; kitten=n. 小貓; weak=adj. 虛弱的; towel=n. 毛巾; vet=n. 獸醫; mochi=n. 麻糬; playful=adj. 愛玩的; chase=v. 追; mice=n. 老鼠（mouse 的複數）; alarm=n. 警報；alarm clock 鬧鐘
+
+@ g7-158 | Camels | 駱駝
+> Camels live in deserts. The desert is very hot in the day and cold at night. There is very little water there, but camels can still live {well}.
+> Camels can go without water for more than a week. When they find water, they can drink about one hundred liters {in} just ten minutes! Many people think camels keep water in their humps. Actually, the humps are full of fat. The fat {gives} camels energy when there is no food.
+> Camels also have long eyelashes. They keep sand out of {their} eyes. Their big, flat feet help them walk on soft sand. For thousands of years, people {have} used camels to carry things across the desert. That's why camels are called "ships of the desert."
+= 駱駝住在沙漠裡。
+= 沙漠白天非常熱，晚上很冷。
+= 那裡的水非常少，但駱駝仍然可以活得很好。
+= 駱駝可以超過一星期不喝水。
+= 找到水時，牠們可以在短短十分鐘內喝下大約一百公升！
+= 很多人以為駱駝把水存在駝峰裡。
+= 事實上，駝峰裡充滿了脂肪。
+= 沒有食物時，脂肪會給駱駝能量。
+= 駱駝也有長長的睫毛。
+= 它們讓沙子不會跑進眼睛。
+= 牠們又大又平的腳幫助牠們在軟沙上行走。
+= 幾千年來，人們一直用駱駝載運東西穿越沙漠。
+= 這就是為什麼駱駝被稱為「沙漠之舟」。
+c well / good / nice / fine # 修飾動詞 live 用副詞 well。
+c in / for / at / on # 在十分鐘「內」：in ten minutes。
+c gives / give / giving / gave # 主詞 The fat 單數，現在式 gives。
+c their / they / them / theirs # 名詞 eyes 前用所有格 their。
+c have / has / are / were # 現在完成式，主詞 people：have used。
+q Where do camels live? ｜ 駱駝住在哪裡？
++ In deserts. ｜ 在沙漠。
+- In forests. ｜ 在森林。
+- In the ocean. ｜ 在海洋。
+- On mountains. ｜ 在山上。
+x Camels live in deserts.
+q What is inside a camel's hump? ｜ 駱駝的駝峰裡面是什麼？
++ Fat. ｜ 脂肪。
+- Water. ｜ 水。
+- Sand. ｜ 沙子。
+- Food. ｜ 食物。
+x Actually, the humps are full of fat.
+q Why are camels called "ships of the desert"? ｜ 駱駝為什麼被稱為「沙漠之舟」？
++ People use them to carry things across the desert. ｜ 人們用牠們載東西穿越沙漠。
+- They can swim. ｜ 牠們會游泳。
+- They look like ships. ｜ 牠們長得像船。
+- They live near the sea. ｜ 牠們住在海邊。
+x people have used camels to carry things across the desert.
+d camels=n. 駱駝（複數）; camel's=n. 駱駝的; deserts=n. 沙漠（複數）; desert=n. 沙漠; liters=n. 公升（複數）; humps=n. 駝峰（複數）; hump=n. 駝峰; energy=n. 能量; eyelashes=n. 睫毛（複數）; flat=adj. 平的; carry=v. 攜帶；搬運; ships=n. 船（複數）
+
+@ g7-159 | Frogs After Rain | 雨後的青蛙
+> In spring and summer, after a heavy rain, you can often hear frogs {singing} at night. "Croak, croak!" The sound is very loud.
+> Only male frogs sing. They sing to call female frogs. Each kind of frog has its own song, so female frogs know {which} frogs are the right kind.
+> Frogs begin life in water. Their eggs {become} tadpoles. Tadpoles have tails and live in water like fish. Slowly, they grow legs and lose their tails. Then they can live on land.
+> Frogs are good for people {because} they eat many insects, like mosquitoes. But today, there are fewer frogs. They need clean water to live, and many rivers and ponds are {dirty} now.
+= 在春天和夏天，下過大雨後，你常常可以在晚上聽到青蛙在唱歌。
+= 「呱、呱！」
+= 那聲音非常大聲。
+= 只有公青蛙會唱歌。
+= 牠們唱歌來呼喚母青蛙。
+= 每一種青蛙都有自己的歌，所以母青蛙知道哪些青蛙是對的種類。
+= 青蛙的一生從水裡開始。
+= 牠們的卵會變成蝌蚪。
+= 蝌蚪有尾巴，像魚一樣住在水裡。
+= 慢慢地，牠們長出腳，失去尾巴。
+= 然後牠們就能住在陸地上。
+= 青蛙對人類有益，因為牠們吃很多昆蟲，像是蚊子。
+= 但現在青蛙變少了。
+= 牠們需要乾淨的水才能生存，而現在很多河流和池塘都很髒。
+c singing / sing / sings / sang # hear + 受詞 + V-ing：聽到…正在…。
+c which / what / who / where # 知道「哪些」青蛙是對的種類：which。
+c become / becomes / became / becoming # 主詞 Their eggs 複數，現在式 become。
+c because / so / but / or # 說明對人類有益的原因：because。
+c dirty / clean / deep / cold # 需要乾淨的水，但河流很「髒」，所以青蛙變少。
+q Why do male frogs sing? ｜ 公青蛙為什麼唱歌？
++ To call female frogs. ｜ 為了呼喚母青蛙。
+- Because it is raining. ｜ 因為正在下雨。
+- To scare snakes. ｜ 為了嚇跑蛇。
+- To find food. ｜ 為了找食物。
+x They sing to call female frogs.
+q What is true about tadpoles? ｜ 關於蝌蚪，何者正確？
++ They have tails. ｜ 牠們有尾巴。
+- They live on land. ｜ 牠們住在陸地上。
+- They can sing. ｜ 牠們會唱歌。
+- They eat mosquitoes. ｜ 牠們吃蚊子。
+x Tadpoles have tails and live in water like fish.
+q Why are there fewer frogs today? ｜ 為什麼現在青蛙變少了？
++ Many rivers and ponds are dirty. ｜ 很多河流和池塘很髒。
+- People eat too many frogs. ｜ 人類吃太多青蛙。
+- There is too much rain. ｜ 雨太多了。
+- Frogs don't sing anymore. ｜ 青蛙不再唱歌了。
+x They need clean water to live, and many rivers and ponds are dirty now.
+d frogs=n. 青蛙（複數）; croak=n. 呱呱聲; male=adj. 雄性的; female=adj. 雌性的; tadpoles=n. 蝌蚪（複數）; tails=n. 尾巴（複數）; insects=n. 昆蟲（複數）; mosquitoes=n. 蚊子（複數）; ponds=n. 池塘（複數）; land=n. 陸地; fewer=adj. 較少的
+
+@ g7-160 | The Tallest Animal | 最高的動物
+> Giraffes are the tallest animals in the world. An adult giraffe can be over five meters tall. That is taller {than} a two-floor house!
+> A giraffe's long neck helps it eat leaves from tall trees. {Other} animals can't reach those leaves. Its tongue is also very long, about fifty centimeters. It is dark purple, so it doesn't get sunburned {easily}.
+> Giraffes don't sleep much. They sleep only about two hours a day, and they often sleep standing {up}. When they drink water, they have to spread their front legs wide. This is a {dangerous} time because lions may attack them.
+= 長頸鹿是世界上最高的動物。
+= 一隻成年長頸鹿可以超過五公尺高。
+= 那比一棟兩層樓的房子還高！
+= 長頸鹿的長脖子幫助牠吃高樹上的葉子。
+= 其他動物搆不到那些葉子。
+= 牠的舌頭也很長，大約五十公分。
+= 它是深紫色的，所以不容易曬傷。
+= 長頸鹿睡得不多。
+= 牠們一天大約只睡兩個小時，而且常常站著睡。
+= 牠們喝水時，必須把前腿張得很開。
+= 這是很危險的時候，因為獅子可能會攻擊牠們。
+c than / then / as / to # 比較級 taller 後接 than。
+c Other / Another / The other / Others # Other + 複數名詞 animals：其他動物。
+c easily / easy / easier / ease # 修飾動詞 get sunburned 用副詞 easily。
+c up / down / on / off # sleep standing up：站著睡。
+c dangerous / safe / boring / quiet # 因為獅子可能攻擊，所以是「危險的」時刻。
+q How tall can an adult giraffe be? ｜ 成年長頸鹿可以多高？
++ Over five meters. ｜ 超過五公尺。
+- About two meters. ｜ 大約兩公尺。
+- About fifty centimeters. ｜ 大約五十公分。
+- Over fifteen meters. ｜ 超過十五公尺。
+x An adult giraffe can be over five meters tall.
+q Why is a giraffe's tongue dark purple? ｜ 長頸鹿的舌頭為什麼是深紫色的？
++ So it doesn't get sunburned easily. ｜ 這樣才不容易曬傷。
+- So it can scare lions. ｜ 這樣可以嚇跑獅子。
+- Because it eats purple leaves. ｜ 因為牠吃紫色的葉子。
+- Because it drinks a lot of water. ｜ 因為牠喝很多水。
+x It is dark purple, so it doesn't get sunburned easily.
+q When are giraffes in danger? ｜ 長頸鹿什麼時候有危險？
++ When they drink water. ｜ 喝水的時候。
+- When they eat leaves. ｜ 吃葉子的時候。
+- When they sleep standing up. ｜ 站著睡覺的時候。
+- When they walk. ｜ 走路的時候。
+x When they drink water… This is a dangerous time.
+d giraffes=n. 長頸鹿（複數）; giraffe=n. 長頸鹿; giraffe's=n. 長頸鹿的; neck=n. 脖子; reach=v. 搆到；到達; tongue=n. 舌頭; centimeters=n. 公分（複數）; purple=adj. 紫色的; sunburned=adj. 曬傷的; spread=v. 張開; wide=adv. 寬地；張得很開; lions=n. 獅子（複數）; attack=v. 攻擊; tallest=adj. 最高的（tall 的最高級）

@@ -1,0 +1,443 @@
+// 國一短文 set10：世界與生活
+
+@ g7-191 | Breakfast Around the World | 世界各地的早餐
+> What do you eat for breakfast? People in different countries eat very different {things}.
+> In Japan, many people have rice, miso soup, and fish for breakfast. In England, a traditional breakfast has eggs, sausages, beans, and toast. It is very big, so people usually eat it {on} weekends.
+> In France, people often eat bread with butter and jam. They drink coffee {from} a big bowl. In Mexico, some people eat tortillas with eggs and spicy sauce.
+> In Taiwan, we have many choices. You can eat soy milk and clay oven rolls, rice balls, or egg pancakes. Some people even eat beef noodles {in} the morning! Which breakfast would you like to try? I want to try the English one {because} I love sausages.
+= 你早餐吃什麼？
+= 不同國家的人吃的東西非常不一樣。
+= 在日本，很多人早餐吃飯、味噌湯和魚。
+= 在英國，傳統的早餐有蛋、香腸、豆子和吐司。
+= 它的份量很大，所以人們通常在週末吃。
+= 在法國，人們常吃塗奶油和果醬的麵包。
+= 他們用大碗喝咖啡。
+= 在墨西哥，有些人吃墨西哥薄餅配蛋和辣醬。
+= 在台灣，我們有很多選擇。
+= 你可以吃豆漿配燒餅、飯糰或蛋餅。
+= 有些人甚至早上吃牛肉麵！
+= 你想試試哪一種早餐？
+= 我想試試英式早餐，因為我很愛香腸。
+c things / thing / something / anything # 很多不同的「東西」：複數 things。
+c on / in / at / for # on weekends：在週末。
+c from / with / by / in # 從大碗裡喝：drink from a bowl。
+c in / on / at / by # in the morning：在早上。
+c because / so / but / or # 說明原因：because。
+q What do many Japanese people eat for breakfast? ｜ 很多日本人早餐吃什麼？
++ Rice, miso soup, and fish. ｜ 飯、味噌湯和魚。
+- Bread and jam. ｜ 麵包和果醬。
+- Eggs and sausages. ｜ 蛋和香腸。
+- Tortillas. ｜ 墨西哥薄餅。
+x In Japan, many people have rice, miso soup, and fish.
+q Why do English people usually eat the big breakfast on weekends? ｜ 英國人為什麼通常在週末吃豐盛的早餐？
++ It is very big. ｜ 它份量很大。
+- It is expensive. ｜ 它很貴。
+- It is spicy. ｜ 它很辣。
+- They don't work on weekdays. ｜ 他們平日不工作。
+x It is very big, so people usually eat it on weekends.
+q How do people in France drink coffee? ｜ 法國人怎麼喝咖啡？
++ From a big bowl. ｜ 用大碗。
+- With milk tea. ｜ 配奶茶。
+- From a small cup. ｜ 用小杯子。
+- In the evening. ｜ 在晚上。
+x They drink coffee from a big bowl.
+d miso=n. 味噌; england=n. 英國; traditional=adj. 傳統的; jam=n. 果醬; mexico=n. 墨西哥; tortillas=n. 墨西哥薄餅（複數）; sauce=n. 醬汁; choices=n. 選擇（複數）; clay=n. 黏土；clay oven rolls 燒餅; oven=n. 烤爐; weekdays=n. 平日（複數）; english=adj. 英國的；n. 英文; japanese=adj. 日本的
+
+@ g7-192 | Snow in Taiwan | 台灣的雪
+> Many people think it never snows in Taiwan {because} it is warm most of the year. But it does snow on some high mountains in winter.
+> Hehuanshan is one of the most famous places to see snow in Taiwan. It is more than three thousand meters high. When a strong cold front comes, the mountain {turns} white.
+> Last January, my family drove there to see the snow. The road was very crowded because many people had the same idea! It took us six hours to get there. But when I saw the snow, I forgot how {tired} I was. I made a snowman and had a snowball fight with my brother.
+> If you want to go, remember to check the weather {first}. Wear warm clothes, and drive {carefully} because the road can be icy.
+= 很多人以為台灣從不下雪，因為一年中大部分時候都很溫暖。
+= 但冬天時，一些高山上真的會下雪。
+= 合歡山是台灣最有名的賞雪地點之一。
+= 它超過三千公尺高。
+= 強烈冷鋒來時，山就變成白色。
+= 去年一月，我們家開車去那裡看雪。
+= 路上非常擁擠，因為很多人都有一樣的想法！
+= 我們花了六個小時才到。
+= 但當我看到雪時，我忘了自己有多累。
+= 我堆了一個雪人，還和弟弟打了雪仗。
+= 如果你想去，記得先查看天氣。
+= 穿暖和的衣服，並小心開車，因為路面可能會結冰。
+c because / so / but / or # 說明原因：因為很溫暖。
+c turns / turn / turned / turning # 主詞 the mountain，現在式 turns。
+c tired / excited / happy / cold # 開了六小時的車，忘了有多「累」。
+c first / last / late / ever # 「先」查看天氣：first。
+c carefully / careful / care / careless # 修飾動詞 drive 用副詞 carefully。
+q How high is Hehuanshan? ｜ 合歡山有多高？
++ More than three thousand meters. ｜ 超過三千公尺。
+- About one thousand meters. ｜ 大約一千公尺。
+- About three hundred meters. ｜ 大約三百公尺。
+- More than six thousand meters. ｜ 超過六千公尺。
+x It is more than three thousand meters high.
+q Why did it take six hours to get there? ｜ 為什麼要花六小時才到？
++ The road was very crowded. ｜ 路上非常擁擠。
+- The car broke down. ｜ 車子壞了。
+- It was snowing heavily. ｜ 雪下得很大。
+- They got lost. ｜ 他們迷路了。
+x The road was very crowded because many people had the same idea!
+q What did the writer do in the snow? ｜ 作者在雪中做了什麼？
++ Made a snowman. ｜ 堆了一個雪人。
+- Went skiing. ｜ 去滑雪。
+- Took a nap. ｜ 睡午覺。
+- Drank hot tea. ｜ 喝熱茶。
+x I made a snowman and had a snowball fight with my brother.
+d snows=v. 下雪（snow）; hehuanshan=n. 合歡山; snowman=n. 雪人; snowball=n. 雪球；snowball fight 打雪仗; icy=adj. 結冰的; skiing=n. 滑雪; nap=n. 小睡
+
+@ g7-193 | Robots at Home | 家裡的機器人
+> Robots are not just in movies anymore. Today, many families have robots at home. They help people {with} housework.
+> The most popular home robot is the robot vacuum. It moves around the house and cleans the floor by itself. When its battery is low, it goes back to its charger {automatically}. My family has one. We call it "Little Bean." My cat is afraid {of} it and always runs away when it comes.
+> Some robots can talk. You can ask them about the weather, or tell them to play music. In the future, maybe robots will cook dinner {and} help us with our homework. But some people worry. They think people will become lazy if robots do {everything} for us. What do you think?
+= 機器人不再只出現在電影裡。
+= 現在，很多家庭家裡都有機器人。
+= 它們幫助人們做家事。
+= 最受歡迎的家用機器人是掃地機器人。
+= 它在房子裡到處移動，自己清潔地板。
+= 電池電量低時，它會自動回到充電座。
+= 我們家有一台。
+= 我們叫它「小豆」。
+= 我的貓很怕它，它一來就跑走。
+= 有些機器人會說話。
+= 你可以問它們天氣，或叫它們播放音樂。
+= 在未來，也許機器人會煮晚餐，還會幫我們寫作業。
+= 但有些人很擔心。
+= 他們認為如果機器人幫我們做所有事，人們會變懶。
+= 你覺得呢？
+c with / for / to / at # help + 人 + with + 事：幫某人做某事。
+c automatically / automatic / auto / automation # 修飾動詞 goes back 用副詞 automatically。
+c of / at / with / for # be afraid of…：害怕…。
+c and / but / or / so # 煮晚餐「和」幫寫作業：and。
+c everything / nothing / anything / something # 肯定句「所有事」：everything。
+q What does a robot vacuum do? ｜ 掃地機器人做什麼？
++ It cleans the floor. ｜ 它清潔地板。
+- It cooks dinner. ｜ 它煮晚餐。
+- It plays music. ｜ 它播放音樂。
+- It helps with homework. ｜ 它幫忙寫作業。
+x It moves around the house and cleans the floor by itself.
+q How does the writer's cat feel about Little Bean? ｜ 作者的貓對小豆有什麼感覺？
++ It is afraid of it. ｜ 牠很怕它。
+- It loves it. ｜ 牠很喜歡它。
+- It plays with it. ｜ 牠和它玩。
+- It sleeps on it. ｜ 牠睡在它上面。
+x My cat is afraid of it and always runs away when it comes.
+q What do some people worry about? ｜ 有些人擔心什麼？
++ People will become lazy. ｜ 人們會變懶。
+- Robots are too expensive. ｜ 機器人太貴。
+- Robots are noisy. ｜ 機器人很吵。
+- Cats don't like robots. ｜ 貓不喜歡機器人。
+x They think people will become lazy if robots do everything for us.
+d robots=n. 機器人（複數）; housework=n. 家事; vacuum=n. 吸塵器；robot vacuum 掃地機器人; battery=n. 電池; charger=n. 充電器; automatically=adv. 自動地; future=n. 未來
+
+@ g7-194 | Recycling Day | 資源回收日
+> In my neighborhood, the garbage truck comes every evening at seven o'clock. You can hear its music from far {away}. When people hear it, they take their trash out to the street.
+> On Monday, Wednesday, and Friday, the truck also takes recycling. Before we put out recycling, we must {sort} it. Paper goes in one bag, and plastic bottles go in another. Cans and glass bottles go in a third bag. We also wash the bottles {before} we recycle them.
+> At first, I thought sorting trash was a lot of {work}. But my teacher told us that Taiwan is one of the best countries in the world at recycling. Recycling saves trees and energy. Now I'm proud {to} help. I even remind my dad when he puts a bottle in the wrong bag!
+= 在我住的地區，垃圾車每天晚上七點來。
+= 你從很遠的地方就能聽到它的音樂。
+= 人們聽到時，就把垃圾拿到街上。
+= 星期一、三、五，垃圾車也收資源回收。
+= 我們拿出回收物之前，必須先分類。
+= 紙類放一袋，塑膠瓶放另一袋。
+= 鐵鋁罐和玻璃瓶放第三袋。
+= 我們回收瓶子前也會先洗乾淨。
+= 一開始，我覺得垃圾分類是很麻煩的事。
+= 但我的老師告訴我們，台灣是世界上資源回收做得最好的國家之一。
+= 回收可以拯救樹木並節省能源。
+= 現在我很驕傲能幫上忙。
+= 我爸爸把瓶子放錯袋子時，我甚至會提醒他！
+c away / off / out / up # far away：遙遠地。
+c sort / sorts / sorted / sorting # must + 原形動詞 sort（分類）。
+c before / after / until / since # 回收「前」先洗：before。
+c work / fun / money / time # a lot of work：很麻煩、很多工作。
+c to / for / and / of # be proud to + 原形動詞：很驕傲能…。
+q What time does the garbage truck come? ｜ 垃圾車幾點來？
++ At seven o'clock in the evening. ｜ 晚上七點。
+- At seven o'clock in the morning. ｜ 早上七點。
+- At five o'clock in the evening. ｜ 晚上五點。
+- At noon. ｜ 中午。
+x the garbage truck comes every evening at seven o'clock.
+q What do people do before they recycle bottles? ｜ 人們回收瓶子前要做什麼？
++ Wash them. ｜ 把它們洗乾淨。
+- Break them. ｜ 把它們打破。
+- Paint them. ｜ 把它們塗色。
+- Sell them. ｜ 把它們賣掉。
+x We also wash the bottles before we recycle them.
+q Why is the writer proud now? ｜ 作者現在為什麼很驕傲？
++ The writer can help with recycling. ｜ 作者能幫忙做資源回收。
+- The writer's dad recycles well. ｜ 作者的爸爸回收做得很好。
+- The writer drives the garbage truck. ｜ 作者開垃圾車。
+- The writer has many bottles. ｜ 作者有很多瓶子。
+x Now I'm proud to help.
+d recycling=n. 資源回收; garbage=n. 垃圾；garbage truck 垃圾車; truck=n. 卡車; sort=v. 分類; sorting=n. 分類; cans=n. 罐子（複數）; recycle=v. 回收; saves=v. 拯救；節省（save）
+
+@ g7-195 | Saving Money | 存錢
+> Every month, my parents give me five hundred dollars for pocket money. Before, I used to spend it all {in} the first week. I bought snacks, drinks, and stickers. By the end of the month, I had nothing {left}.
+> Last year, I wanted to buy a new bike. It cost four thousand dollars. My mom said, "If you want it, you have to save money {for} it."
+> So I made a plan. I put two hundred dollars in a piggy bank every month. I {stopped} buying drinks after school and brought water from home. I also helped my neighbor walk her dog and earned some money.
+> After ten months, I had enough money. I bought the bike {by} myself. Now I know that saving money is not easy, but it is worth it. I'm saving money {again}. This time, I want to buy a camera.
+= 我爸媽每個月給我五百元零用錢。
+= 以前，我常在第一個星期就把它全花光。
+= 我買零食、飲料和貼紙。
+= 到了月底，我什麼都不剩。
+= 去年，我想買一台新腳踏車。
+= 它要價四千元。
+= 我媽媽說：「如果你想要，你就必須為它存錢。」
+= 所以我訂了一個計畫。
+= 我每個月把兩百元放進小豬撲滿。
+= 我不再在放學後買飲料，而是從家裡帶水。
+= 我也幫鄰居遛狗，賺了一些錢。
+= 十個月後，我有足夠的錢了。
+= 我自己買了那台腳踏車。
+= 現在我知道存錢不容易，但是很值得。
+= 我又在存錢了。
+= 這次，我想買一台相機。
+c in / on / at / for # 在第一個星期：in the first week。
+c left / leave / leaving / leaves # have nothing left：什麼都不剩。
+c for / to / with / of # save money for…：為…存錢。
+c stopped / stop / stops / stopping # 過去的事：stopped；stop + V-ing 停止做…。
+c by / for / with / on # by myself：靠我自己。
+c again / ago / yet / never # 「又」在存錢了：again。
+q How much pocket money does the writer get each month? ｜ 作者每個月拿到多少零用錢？
++ Five hundred dollars. ｜ 五百元。
+- Two hundred dollars. ｜ 兩百元。
+- Four thousand dollars. ｜ 四千元。
+- One thousand dollars. ｜ 一千元。
+x my parents give me five hundred dollars for pocket money.
+q How did the writer save money? ｜ 作者怎麼存錢？
++ By not buying drinks and walking a dog. ｜ 不買飲料，並幫忙遛狗。
+- By selling stickers. ｜ 賣貼紙。
+- By asking Mom for more money. ｜ 向媽媽要更多錢。
+- By not eating lunch. ｜ 不吃午餐。
+x I stopped buying drinks… helped my neighbor walk her dog and earned some money.
+q What does the writer want to buy next? ｜ 作者接下來想買什麼？
++ A camera. ｜ 一台相機。
+- A bike. ｜ 一台腳踏車。
+- Stickers. ｜ 貼紙。
+- A piggy bank. ｜ 一個小豬撲滿。
+x This time, I want to buy a camera.
+d pocket=n. 口袋；pocket money 零用錢; stickers=n. 貼紙（複數）; save=v. 存（錢）; piggy=n. 小豬；piggy bank 小豬撲滿; earned=v. 賺（earn 的過去式）; myself=pron. 我自己; worth=adj. 值得的
+
+@ g7-196 | Tree Planting Day | 植樹節
+> March 12 is Tree Planting Day in Taiwan. On this day, many schools and groups plant trees {to} make the earth greener.
+> This year, our class went to a park near the river. A park worker taught us how to plant a tree. First, we dug a hole. It had to be deep and {wide} enough for the roots. Then we put the young tree in the hole and filled it with soil. Finally, we gave it lots of water.
+> Each group planted one tree. We put a sign with our class name {next} to it. Our teacher said trees give us clean air and shade. They also give homes {to} birds and insects.
+> I hope our tree grows tall and strong. I will visit it every year {and} see how big it gets.
+= 三月十二日是台灣的植樹節。
+= 這一天，很多學校和團體種樹，讓地球更綠。
+= 今年，我們班去了河邊附近的一座公園。
+= 一位公園的工作人員教我們怎麼種樹。
+= 首先，我們挖一個洞。
+= 洞必須夠深夠寬，才能放得下樹根。
+= 然後我們把小樹放進洞裡，用土填滿。
+= 最後，我們給它很多水。
+= 每一組種了一棵樹。
+= 我們在旁邊放了一個寫著我們班名的牌子。
+= 我們老師說樹給我們乾淨的空氣和樹蔭。
+= 它們也給鳥和昆蟲一個家。
+= 我希望我們的樹長得又高又壯。
+= 我每年都會去看它，看它長得多大。
+c to / for / and / of # to + 原形動詞表目的：為了讓地球更綠。
+c wide / narrow / small / short # 和 deep 並列，要夠深夠「寬」：wide。
+c next / near / close / beside # next to…：在…旁邊。
+c to / for / with / at # give … to…：把…給…。
+c and / but / or / so # 去看它「並且」看它長多大：and。
+q When is Tree Planting Day in Taiwan? ｜ 台灣的植樹節是哪一天？
++ March 12. ｜ 三月十二日。
+- April 12. ｜ 四月十二日。
+- March 21. ｜ 三月二十一日。
+- May 12. ｜ 五月十二日。
+x March 12 is Tree Planting Day in Taiwan.
+q What did the students do first? ｜ 學生們首先做什麼？
++ They dug a hole. ｜ 他們挖了一個洞。
+- They gave the tree water. ｜ 他們給樹澆水。
+- They put up a sign. ｜ 他們立了牌子。
+- They filled the hole with soil. ｜ 他們用土填洞。
+x First, we dug a hole.
+q What do trees give us, according to the teacher? ｜ 根據老師的說法，樹給我們什麼？
++ Clean air and shade. ｜ 乾淨的空氣和樹蔭。
+- Money and food. ｜ 錢和食物。
+- Water and soil. ｜ 水和土。
+- Paper and pencils. ｜ 紙和鉛筆。
+x trees give us clean air and shade.
+d planting=n. 種植; greener=adj. 更綠的（green 的比較級）; dug=v. 挖（dig 的過去式）; roots=n. 根（複數）; soil=n. 土壤; filled=v. 填滿（fill 的過去式）; sign=n. 牌子; shade=n. 陰涼處；樹蔭
+
+@ g7-197 | My Dream Job | 我的夢想工作
+> When I grow up, I want to be a vet. A vet is a doctor {for} animals.
+> I have loved animals since I was little. I have two cats and a hamster. Last year, one of my cats got very sick. She didn't eat anything {for} three days. We took her to the vet, and he saved her life. Since then, I have wanted to {become} a vet, too.
+> To be a vet, I need to study hard, especially science. I also need to be brave {because} sometimes animals are hurt badly. My mom says being a vet is not easy. Vets often work long hours, and some animals bite!
+> But I don't mind. I want to help sick animals feel better. I think it is the {most} meaningful job in the world.
+= 我長大後想當獸醫。
+= 獸醫是動物的醫生。
+= 我從小就熱愛動物。
+= 我有兩隻貓和一隻倉鼠。
+= 去年，我的一隻貓病得很重。
+= 她三天什麼都沒吃。
+= 我們帶她去看獸醫，他救了她一命。
+= 從那時起，我也一直想成為獸醫。
+= 要當獸醫，我必須努力讀書，尤其是自然科學。
+= 我也必須很勇敢，因為有時候動物傷得很重。
+= 我媽媽說當獸醫不容易。
+= 獸醫常常工作很長的時間，而且有些動物會咬人！
+= 但我不在意。
+= 我想幫助生病的動物好起來。
+= 我認為這是世界上最有意義的工作。
+c for / of / with / to # a doctor for animals：動物的醫生。
+c for / in / at / since # for + 一段時間：三天。
+c become / became / becomes / becoming # want to + 原形動詞 become。
+c because / so / but / or # 說明需要勇敢的原因：because。
+c most / more / much / very # the most + 形容詞：最…的。
+q What does the writer want to be? ｜ 作者想成為什麼？
++ A vet. ｜ 獸醫。
+- A nurse. ｜ 護理師。
+- A science teacher. ｜ 自然老師。
+- A zookeeper. ｜ 動物園管理員。
+x When I grow up, I want to be a vet.
+q Why does the writer want this job? ｜ 作者為什麼想要這份工作？
++ A vet once saved the writer's cat. ｜ 一位獸醫曾經救了作者的貓。
+- Vets make a lot of money. ｜ 獸醫賺很多錢。
+- The writer's mom is a vet. ｜ 作者的媽媽是獸醫。
+- Vets don't work long hours. ｜ 獸醫的工時不長。
+x he saved her life. Since then, I have wanted to become a vet, too.
+q What pets does the writer have? ｜ 作者有什麼寵物？
++ Two cats and a hamster. ｜ 兩隻貓和一隻倉鼠。
+- One cat and two dogs. ｜ 一隻貓和兩隻狗。
+- Two hamsters. ｜ 兩隻倉鼠。
+- A dog and a rabbit. ｜ 一隻狗和一隻兔子。
+x I have two cats and a hamster.
+d vet=n. 獸醫; vets=n. 獸醫（複數）; hamster=n. 倉鼠; saved=v. 拯救（save 的過去式）; especially=adv. 尤其; brave=adj. 勇敢的; badly=adv. 嚴重地; mind=v. 介意; meaningful=adj. 有意義的; zookeeper=n. 動物園管理員
+
+@ g7-198 | A Day Without Phones | 沒有手機的一天
+> Last Saturday, my family tried something new. We had a "No Phone Day." From morning {until} night, nobody could use a phone. Dad put all our phones in a box.
+> In the morning, I felt strange. I wanted to check my messages, but I couldn't. My sister kept {asking} what time it was. We had to look at the clock on the wall!
+> In the afternoon, we went hiking. Without phones, we talked more and {looked} at the trees and birds. Dad told us funny stories about when he was a kid. In the evening, we played cards {and} laughed a lot.
+> At the end of the day, Mom asked, "How did you feel today?" We all agreed it was a great day. Now we have a No Phone Day {once} a month.
+= 上星期六，我們家嘗試了一件新事情。
+= 我們過了一個「無手機日」。
+= 從早到晚，沒有人可以用手機。
+= 爸爸把我們所有的手機放進一個箱子裡。
+= 早上，我覺得很奇怪。
+= 我想查看訊息，但我不能。
+= 我妹妹一直問現在幾點。
+= 我們必須看牆上的時鐘！
+= 下午，我們去健行。
+= 沒有手機，我們聊得比較多，也會看看樹和鳥。
+= 爸爸告訴我們他小時候的好笑故事。
+= 晚上，我們玩撲克牌，笑得很開心。
+= 一天結束時，媽媽問：「你們今天覺得怎麼樣？」
+= 我們都同意這是很棒的一天。
+= 現在我們每個月都有一天無手機日。
+c until / since / before / from # from … until…：從…到…。
+c asking / ask / to ask / asked # keep + V-ing：一直做…。
+c looked / look / looks / looking # 和 talked 並列，過去式 looked。
+c and / but / or / so # 玩牌「而且」笑得很開心：and。
+c once / one / first / ones # once a month：一個月一次。
+q Where did Dad put the phones? ｜ 爸爸把手機放在哪裡？
++ In a box. ｜ 一個箱子裡。
+- In his car. ｜ 他的車裡。
+- On the wall. ｜ 牆上。
+- In the kitchen. ｜ 廚房裡。
+x Dad put all our phones in a box.
+q What did the family do in the afternoon? ｜ 這家人下午做了什麼？
++ They went hiking. ｜ 去健行。
+- They played cards. ｜ 玩撲克牌。
+- They watched TV. ｜ 看電視。
+- They went shopping. ｜ 去購物。
+x In the afternoon, we went hiking.
+q How often does the family have a No Phone Day now? ｜ 這家人現在多久有一次無手機日？
++ Once a month. ｜ 一個月一次。
+- Every day. ｜ 每天。
+- Once a week. ｜ 一星期一次。
+- Once a year. ｜ 一年一次。
+x Now we have a No Phone Day once a month.
+d strange=adj. 奇怪的; messages=n. 訊息（複數）; clock=n. 時鐘; hiking=n. 健行; cards=n. 撲克牌（複數）; agreed=v. 同意（agree 的過去式）
+
+@ g7-199 | A Trip to the Museum | 博物館之旅
+> Last Sunday, my dad took me to the National Taiwan Science Education Center. I thought museums were boring, but this one was {different}.
+> There were many things we could touch and try. In one room, I stood {inside} a giant bubble. In another room, I learned how the human body works. I saw a model of a heart. It was as big {as} a car!
+> My favorite part was the earthquake room. The floor shook like a real earthquake. I had to hold on {to} the table. It was a little scary, but it was fun. I learned how to stay safe during an earthquake.
+> We stayed there for five hours. Before we left, Dad bought me a science kit at the gift shop. I want to go back {again} soon.
+= 上星期日，我爸爸帶我去國立臺灣科學教育館。
+= 我以為博物館很無聊，但這一間不一樣。
+= 那裡有很多東西可以摸、可以試。
+= 在一個房間裡，我站進一個巨大的泡泡裡面。
+= 在另一個房間，我學到人體是怎麼運作的。
+= 我看到一個心臟模型。
+= 它跟一台車一樣大！
+= 我最喜歡的是地震體驗室。
+= 地板像真的地震一樣搖晃。
+= 我必須抓緊桌子。
+= 有點可怕，但很好玩。
+= 我學到地震時要如何保持安全。
+= 我們在那裡待了五個小時。
+= 離開前，爸爸在禮品店幫我買了一組科學實驗組。
+= 我想快點再去一次。
+c different / boring / same / small # 以為無聊「但」這間「不一樣」：different。
+c inside / outside / under / behind # 站在泡泡「裡面」：inside。
+c as / so / than / like # as + 形容詞 + as：和…一樣…。
+c to / at / on / with # hold on to…：抓緊…。
+c again / ago / yet / ever # go back again：再去一次。
+q What did the writer think about museums before? ｜ 作者以前覺得博物館怎麼樣？
++ They were boring. ｜ 很無聊。
+- They were scary. ｜ 很可怕。
+- They were expensive. ｜ 很貴。
+- They were fun. ｜ 很好玩。
+x I thought museums were boring.
+q How big was the heart model? ｜ 心臟模型有多大？
++ As big as a car. ｜ 跟一台車一樣大。
+- As big as a ball. ｜ 跟一顆球一樣大。
+- As big as a house. ｜ 跟一棟房子一樣大。
+- As big as a hand. ｜ 跟一隻手一樣大。
+x It was as big as a car!
+q What was the writer's favorite part? ｜ 作者最喜歡哪個部分？
++ The earthquake room. ｜ 地震體驗室。
+- The giant bubble. ｜ 巨大的泡泡。
+- The gift shop. ｜ 禮品店。
+- The heart model. ｜ 心臟模型。
+x My favorite part was the earthquake room.
+d education=n. 教育; center=n. 中心; giant=adj. 巨大的; human=adj. 人類的; model=n. 模型; heart=n. 心臟; shook=v. 搖晃（shake 的過去式）; kit=n. 一組用具；science kit 科學實驗組; museums=n. 博物館（複數）
+
+@ g7-200 | Looking Back on My First Year | 回顧國一這一年
+> My first year of junior high school is almost over. I can't believe how fast time {flies}!
+> At the beginning of the year, I was nervous. Everything was new: new school, new teachers, and new classmates. The homework was {much} harder than in elementary school, and I had more tests. Sometimes I stayed up late to study.
+> But I learned a lot this year. I joined the art club and made many good friends. My English got better {because} I read English stories every day. I also learned to manage my time well.
+> Of course, not everything was perfect. My math grades were not very good. Next year, I {will} spend more time on math. I'm looking forward to my second year. I'm sure it {will} be even better!
+= 我國中的第一年快要結束了。
+= 我不敢相信時間過得這麼快！
+= 學年剛開始時，我很緊張。
+= 每件事都是新的：新學校、新老師和新同學。
+= 作業比國小難得多，考試也比較多。
+= 有時候我熬夜讀書。
+= 但我今年學到很多。
+= 我參加了美術社，交了很多好朋友。
+= 我的英文進步了，因為我每天讀英文故事。
+= 我也學會了好好管理時間。
+= 當然，不是每件事都很完美。
+= 我的數學成績不太好。
+= 明年，我會花更多時間在數學上。
+= 我很期待我的國二生活。
+= 我相信它會更好！
+c flies / fly / flew / flying # 主詞 time 單數，現在式 flies。time flies 時光飛逝。
+c much / very / more / many # much + 比較級 harder：難得多。
+c because / so / but / or # 說明英文進步的原因：because。
+c will / am / was / did # Next year 未來式：will spend。
+c will / is / was / does # 對未來的確信：it will be even better。
+q How did the writer feel at the beginning of the year? ｜ 學年剛開始時作者覺得怎麼樣？
++ Nervous. ｜ 緊張。
+- Bored. ｜ 無聊。
+- Angry. ｜ 生氣。
+- Sleepy. ｜ 想睡。
+x At the beginning of the year, I was nervous.
+q Why did the writer's English get better? ｜ 作者的英文為什麼進步了？
++ The writer read English stories every day. ｜ 作者每天讀英文故事。
+- The writer went to a cram school. ｜ 作者去補習班。
+- The writer joined the art club. ｜ 作者參加美術社。
+- The writer had an English pen pal. ｜ 作者有一位英文筆友。
+x My English got better because I read English stories every day.
+q What will the writer do next year? ｜ 作者明年會做什麼？
++ Spend more time on math. ｜ 花更多時間在數學上。
+- Join a new club. ｜ 參加新社團。
+- Stop drawing. ｜ 停止畫畫。
+- Change schools. ｜ 轉學。
+x Next year, I will spend more time on math.
+d beginning=n. 開始; flies=v. 飛（fly）；time flies 時光飛逝; manage=v. 管理; perfect=adj. 完美的; forward=adv. 向前；look forward to 期待

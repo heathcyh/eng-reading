@@ -1,0 +1,426 @@
+// 國一短文 set04：興趣與運動
+
+@ g7-131 | Learning to Swim | 學游泳
+> Last summer, I took swimming lessons. Before that, I was afraid of water. I couldn't even put my face {in} the water.
+> My coach, Ms. Lee, was very patient. On the first day, she only asked me to blow bubbles in the water. Then she taught me how to {float}. It was hard at first, but she held my hands and said, "Relax. The water will hold you up."
+> After two weeks, I could swim {across} the pool. After a month, I could swim fifty meters without {stopping}. Now I go swimming with my dad every weekend. Swimming is good exercise, and it is also an important skill. I'm glad I didn't {give} up.
+= 去年夏天，我上了游泳課。
+= 在那之前，我很怕水。
+= 我甚至不敢把臉放進水裡。
+= 我的教練李老師非常有耐心。
+= 第一天，她只叫我在水裡吐泡泡。
+= 然後她教我怎麼漂浮。
+= 一開始很難，但她握著我的手說：「放輕鬆。
+= 水會把你撐起來。」
+= 兩個星期後，我可以游過泳池。
+= 一個月後，我可以不停地游五十公尺。
+= 現在我每個週末都和爸爸去游泳。
+= 游泳是很好的運動，也是一項重要的技能。
+= 我很高興我沒有放棄。
+c in / on / at / out # 把臉放「進」水裡：in the water。
+c float / floats / floating / floated # how to + 原形動詞 float（漂浮）。
+c across / along / through / over # 游過（橫越）泳池：across the pool。
+c stopping / stop / to stop / stopped # without + V-ing：不…地。
+c give / gave / giving / gives # didn't + 原形動詞；give up 放棄。
+q How did the writer feel about water before the lessons? ｜ 上課前作者對水的感覺如何？
++ Afraid. ｜ 害怕。
+- Excited. ｜ 興奮。
+- Bored. ｜ 無聊。
+- Happy. ｜ 開心。
+x Before that, I was afraid of water.
+q What did Ms. Lee ask the writer to do on the first day? ｜ 第一天李老師叫作者做什麼？
++ Blow bubbles in the water. ｜ 在水裡吐泡泡。
+- Swim fifty meters. ｜ 游五十公尺。
+- Jump into the pool. ｜ 跳進泳池。
+- Swim with Dad. ｜ 和爸爸游泳。
+x she only asked me to blow bubbles in the water.
+q How far could the writer swim after a month? ｜ 一個月後作者可以游多遠？
++ Fifty meters. ｜ 五十公尺。
+- Fifteen meters. ｜ 十五公尺。
+- Across the pool only. ｜ 只能游過泳池。
+- One hundred meters. ｜ 一百公尺。
+x After a month, I could swim fifty meters without stopping.
+d coach=n. 教練; patient=adj. 有耐心的; blow=v. 吹; bubbles=n. 泡泡（複數）; float=v. 漂浮; pool=n. 游泳池; meters=n. 公尺（複數）; skill=n. 技能; exercise=n. 運動
+
+@ g7-132 | Basketball After School | 放學後的籃球
+> Jason loves basketball more than anything. Every day after school, he plays basketball {with} his friends for an hour.
+> Jason is not very tall, so it is hard for him to {get} the ball from taller players. But he is fast, and he is good at passing the ball. His coach says Jason is the best team player {on} the team.
+> Last month, Jason's team had a big game against another school. In the last minute, the score was 40 to 40. Jason {passed} the ball to his teammate, and she scored! They won the game. Everyone cheered for Jason, but he said, "We won {because} we worked together."
+= 傑森愛籃球勝過一切。
+= 每天放學後，他和朋友打一個小時的籃球。
+= 傑森不是很高，所以他很難從較高的球員手中拿到球。
+= 但他速度很快，而且很會傳球。
+= 他的教練說傑森是隊上最有團隊精神的球員。
+= 上個月，傑森的球隊和另一所學校有一場大比賽。
+= 最後一分鐘，比數是四十比四十。
+= 傑森把球傳給他的隊友，她得分了！
+= 他們贏了比賽。
+= 大家都為傑森歡呼，但他說：「我們贏了，是因為我們一起努力。」
+c with / to / for / at # 和朋友打球：play with。
+c get / gets / got / getting # it is hard for 人 to + 原形動詞。
+c on / in / at / of # on the team：在隊上。
+c passed / pass / passes / passing # 過去的事：passed。
+c because / so / but / if # 說明贏的原因：because。
+q What is Jason good at? ｜ 傑森擅長什麼？
++ Passing the ball. ｜ 傳球。
+- Jumping high. ｜ 跳很高。
+- Scoring a lot. ｜ 得很多分。
+- Coaching. ｜ 當教練。
+x he is good at passing the ball.
+q Who scored the last point? ｜ 誰得到最後一分？
++ Jason's teammate. ｜ 傑森的隊友。
+- Jason. ｜ 傑森。
+- The coach. ｜ 教練。
+- A player from the other school. ｜ 另一所學校的球員。
+x Jason passed the ball to his teammate, and she scored!
+q What does Jason think is the reason they won? ｜ 傑森認為他們贏的原因是什麼？
++ Everyone worked together. ｜ 大家一起努力。
+- He is very fast. ｜ 他速度很快。
+- The other team was weak. ｜ 對手很弱。
+- The coach was good. ｜ 教練很好。
+x We won because we worked together.
+d players=n. 球員（複數）; passing=n. 傳球; against=prep. 對抗; score=n. 比數；v. 得分; scored=v. 得分（score 的過去式）; teammate=n. 隊友; cheered=v. 歡呼（cheer 的過去式）
+
+@ g7-133 | My Guitar Lessons | 我的吉他課
+> When I was eleven, my uncle gave me an old guitar. I didn't know how to play it, so it stayed in the corner of my room {for} a long time.
+> This year, I started taking guitar lessons {at} a music school. My teacher is a young man with long hair. He plays in a band on weekends. In the first lesson, he taught me three easy chords. My fingers hurt a lot after practicing, but he told me it was {normal}.
+> Now I practice thirty minutes every day. I can play five songs. My favorite one is a birthday song. Next month is my mom's birthday, and I am going to play {it} for her. I hope she will be surprised. Someday, I want to {play} in a band like my teacher.
+= 我十一歲時，叔叔給了我一把舊吉他。
+= 我不知道怎麼彈，所以它在我房間的角落放了很久。
+= 今年，我開始在一間音樂學校上吉他課。
+= 我的老師是一位留著長髮的年輕人。
+= 他週末在一個樂團表演。
+= 第一堂課，他教我三個簡單的和弦。
+= 練習後我的手指很痛，但他告訴我這很正常。
+= 現在我每天練習三十分鐘。
+= 我會彈五首歌。
+= 我最喜歡的是一首生日歌。
+= 下個月是我媽媽的生日，我打算彈給她聽。
+= 我希望她會很驚喜。
+= 總有一天，我想像我的老師一樣在樂團演奏。
+c for / since / in / on # for a long time：很長一段時間。
+c at / on / in / to # 在某間學校上課：at a music school。
+c normal / strange / terrible / angry # 老師安慰：手指痛是「正常」的。
+c it / them / one / that # 代替前面提到的那首 birthday song：it。
+c play / plays / played / playing # want to + 原形動詞 play。
+q Who gave the writer the guitar? ｜ 誰給作者吉他？
++ The writer's uncle. ｜ 作者的叔叔。
+- The guitar teacher. ｜ 吉他老師。
+- The writer's mom. ｜ 作者的媽媽。
+- A band member. ｜ 一位樂團成員。
+x my uncle gave me an old guitar.
+q What happened after the writer practiced? ｜ 作者練習後發生什麼事？
++ The writer's fingers hurt. ｜ 作者的手指會痛。
+- The guitar broke. ｜ 吉他壞了。
+- The teacher got angry. ｜ 老師生氣了。
+- The writer joined a band. ｜ 作者加入了樂團。
+x My fingers hurt a lot after practicing.
+q What does the writer plan to do next month? ｜ 作者下個月打算做什麼？
++ Play a song for Mom's birthday. ｜ 在媽媽生日時彈一首歌。
+- Buy a new guitar. ｜ 買一把新吉他。
+- Join a band. ｜ 加入一個樂團。
+- Stop taking lessons. ｜ 停止上課。
+x Next month is my mom's birthday, and I am going to play it for her.
+d guitar=n. 吉他; band=n. 樂團; chords=n. 和弦（複數）; fingers=n. 手指（複數）; normal=adj. 正常的; practicing=v. 練習（practice）; someday=adv. 總有一天
+
+@ g7-134 | Drawing Comics | 畫漫畫
+> Nina loves reading comics, and she also loves drawing them. She always {carries} a small notebook with her. When she has free time, she draws in it.
+> Her comics are about a little cat named Captain Meow. Captain Meow can fly, and he helps animals {in} trouble. Every week, Nina draws a new story. Her classmates enjoy reading them {so} much that they often wait for the next story.
+> Last month, Nina's teacher told her about a comic contest for students. Nina sent in her best Captain Meow story. Yesterday, she got a letter. She won {second} prize! The prize was a set of drawing pens. Nina was very happy. She says she will {keep} drawing and become a real comic artist one day.
+= 妮娜熱愛看漫畫，也熱愛畫漫畫。
+= 她總是隨身帶著一本小筆記本。
+= 她有空的時候，就在上面畫畫。
+= 她的漫畫是關於一隻叫喵喵隊長的小貓。
+= 喵喵隊長會飛，而且他會幫助有困難的動物。
+= 每星期，妮娜都畫一個新故事。
+= 她的同學非常喜歡看，所以常常等著下一個故事。
+= 上個月，妮娜的老師告訴她一個學生漫畫比賽。
+= 妮娜寄出了她最好的喵喵隊長故事。
+= 昨天，她收到一封信。
+= 她得了第二名！
+= 獎品是一組繪圖筆。
+= 妮娜非常開心。
+= 她說她會繼續畫畫，有一天成為真正的漫畫家。
+c carries / carry / carrying / carried # 主詞 She，現在式 carries。
+c in / on / at / with # in trouble：有困難。
+c so / too / such / very # so … that …：如此…以致於…。
+c second / two / twice / both # 得第二名：second prize。
+c keep / keeps / kept / keeping # will + 原形 keep；keep + V-ing 持續做。
+q What is Captain Meow? ｜ 喵喵隊長是什麼？
++ A cat that can fly. ｜ 一隻會飛的貓。
+- A dog that helps people. ｜ 一隻會幫助人的狗。
+- Nina's real pet. ｜ 妮娜真正的寵物。
+- A comic artist. ｜ 一位漫畫家。
+x a little cat named Captain Meow. Captain Meow can fly.
+q What did Nina win? ｜ 妮娜贏得什麼？
++ A set of drawing pens. ｜ 一組繪圖筆。
+- A notebook. ｜ 一本筆記本。
+- Some money. ｜ 一些錢。
+- A comic book. ｜ 一本漫畫書。
+x The prize was a set of drawing pens.
+q What does Nina want to be in the future? ｜ 妮娜將來想成為什麼？
++ A comic artist. ｜ 漫畫家。
+- A teacher. ｜ 老師。
+- A vet. ｜ 獸醫。
+- A pilot. ｜ 飛行員。
+x become a real comic artist one day.
+d comics=n. 漫畫（複數）; notebook=n. 筆記本; captain=n. 隊長；船長; trouble=n. 麻煩; contest=n. 比賽; prize=n. 獎品；名次; artist=n. 藝術家
+
+@ g7-135 | The Badminton Game | 羽球比賽
+> Badminton is very popular in Taiwan. Many people play it in parks and schools. My sister Kelly is on her school badminton team. She practices {three} times a week.
+> Last Saturday, Kelly had a game. My parents and I went to watch {her}. Her opponent was a tall girl from Kaohsiung. The tall girl hit the shuttlecock very hard. Kelly lost the first game, 15 to 21.
+> During the break, Kelly drank some water and {listened} to her coach. In the second game, she moved faster and made fewer mistakes. She won 21 to 18. The third game was very close, but Kelly won {it}! We all jumped up and shouted. Kelly said, "I never give up, {even} when I am losing."
+= 羽球在台灣非常受歡迎。
+= 很多人在公園和學校打羽球。
+= 我姊姊凱莉是學校羽球隊的隊員。
+= 她一星期練習三次。
+= 上星期六，凱莉有一場比賽。
+= 我爸媽和我去看她比賽。
+= 她的對手是一個來自高雄的高個子女生。
+= 那個高個子女生把羽球打得很用力。
+= 凱莉第一局以十五比二十一輸了。
+= 休息時，凱莉喝了一些水，並聽教練的話。
+= 第二局，她移動得更快，失誤也更少。
+= 她以二十一比十八贏了。
+= 第三局非常接近，但凱莉贏了！
+= 我們都跳起來大叫。
+= 凱莉說：「就算落後，我也從不放棄。」
+c three / third / thirty / three's # 一星期三次：three times。
+c her / she / hers / herself # watch 的受詞：her。
+c listened / listens / listen / listening # 和 drank 一致，過去式 listened。
+c it / them / one / its # 代替 the third game：it。
+c even / still / only / yet # even when：即使當…。
+q How often does Kelly practice? ｜ 凱莉多久練習一次？
++ Three times a week. ｜ 一星期三次。
+- Every day. ｜ 每天。
+- Once a week. ｜ 一星期一次。
+- Twice a month. ｜ 一個月兩次。
+x She practices three times a week.
+q What was the score of the second game? ｜ 第二局的比數是多少？
++ 21 to 18. ｜ 二十一比十八。
+- 15 to 21. ｜ 十五比二十一。
+- 21 to 15. ｜ 二十一比十五。
+- 18 to 21. ｜ 十八比二十一。
+x She won 21 to 18.
+q Who won the match in the end? ｜ 最後誰贏了比賽？
++ Kelly. ｜ 凱莉。
+- The girl from Kaohsiung. ｜ 高雄來的女生。
+- Nobody. ｜ 沒有人。
+- The writer. ｜ 作者。
+x The third game was very close, but Kelly won it!
+d badminton=n. 羽毛球; opponent=n. 對手; kaohsiung=n. 高雄; shuttlecock=n. 羽毛球（球）; break=n. 休息; fewer=adj. 較少的; mistakes=n. 錯誤（複數）; close=adj. 接近的；勢均力敵的
+
+@ g7-136 | A Day of Fishing | 釣魚的一天
+> My grandpa loves fishing. Last Sunday, he took me to a lake to fish. We left home {at} five in the morning because fish are hungry early in the day.
+> Grandpa showed me how to put a worm on the hook. I didn't like touching the worm. It was soft and {wet}! Then we threw our lines into the water and waited. And waited. And waited. Grandpa {said} fishing teaches us to be patient.
+> After two hours, my line moved. I pulled hard, and a big fish came out of the water! I was so excited. Grandpa took a picture of me with the fish. {Then} we put it back into the lake. Grandpa said, "Let it grow {bigger}."
+= 我爺爺熱愛釣魚。
+= 上星期日，他帶我去湖邊釣魚。
+= 我們早上五點就出門，因為魚在一大早時很餓。
+= 爺爺示範怎麼把蟲放在魚鉤上。
+= 我不喜歡碰那隻蟲。
+= 牠又軟又濕！
+= 然後我們把釣線拋進水裡等待。
+= 等啊。
+= 等啊等。
+= 爺爺說釣魚教我們要有耐心。
+= 兩個小時後，我的釣線動了。
+= 我用力拉，一條大魚就被拉出水面！
+= 我好興奮。
+= 爺爺幫我和魚拍了一張照片。
+= 然後我們把牠放回湖裡。
+= 爺爺說：「讓牠長得更大吧。」
+c at / in / on / for # 在幾點：at five。
+c wet / dry / hard / hot # 蟲摸起來又軟又「濕」。
+c said / says / say / saying # 過去的事：said。
+c Then / Before / Because / So # 拍照「然後」把魚放回去：Then。
+c bigger / big / biggest / more big # 長得更大：比較級 bigger。
+q Why did they leave home early? ｜ 他們為什麼很早出門？
++ Fish are hungry early in the day. ｜ 魚在一大早時很餓。
+- The lake was far away. ｜ 湖很遠。
+- Grandpa had to work later. ｜ 爺爺之後要上班。
+- It was too hot later. ｜ 晚一點會太熱。
+x because fish are hungry early in the day.
+q What does Grandpa think fishing teaches us? ｜ 爺爺認為釣魚教會我們什麼？
++ To be patient. ｜ 要有耐心。
+- To be fast. ｜ 要快。
+- To be brave. ｜ 要勇敢。
+- To be strong. ｜ 要強壯。
+x Grandpa said fishing teaches us to be patient.
+q What did they do with the fish? ｜ 他們怎麼處理那條魚？
++ They put it back into the lake. ｜ 把牠放回湖裡。
+- They cooked it for dinner. ｜ 煮來當晚餐。
+- They sold it. ｜ 把牠賣了。
+- They took it home as a pet. ｜ 帶回家當寵物。
+x we put it back into the lake.
+d fishing=n. 釣魚; worm=n. 蟲; hook=n. 鉤子; threw=v. 丟（throw 的過去式）; lines=n. 線（複數）；釣線; patient=adj. 有耐心的; pulled=v. 拉（pull 的過去式）
+
+@ g7-137 | Our School Band | 我們的學校樂隊
+> Our school band has forty members. They practice in the music room every Tuesday and Thursday after school. You can {hear} the music from the playground.
+> Eric plays the trumpet in the band. At first, he couldn't make any good sounds. His trumpet sounded {like} an angry duck! But he practiced every day, and now he is one of the best players.
+> Next month, the band will play at the school's birthday party. The players are working very hard. Their teacher, Mr. Wu, is strict. He {makes} them practice the same song again and again. Eric is {a little} nervous, but he is also excited. He hopes his parents will come {to} the show.
+= 我們學校的樂隊有四十個成員。
+= 他們每星期二和星期四放學後在音樂教室練習。
+= 你在操場就能聽到音樂。
+= 艾瑞克在樂隊裡吹小號。
+= 一開始，他吹不出好聽的聲音。
+= 他的小號聽起來像一隻生氣的鴨子！
+= 但他每天練習，現在他是最棒的團員之一。
+= 下個月，樂隊會在校慶上表演。
+= 團員們都很努力練習。
+= 他們的老師吳老師很嚴格。
+= 他讓他們一次又一次地練同一首歌。
+= 艾瑞克有點緊張，但也很興奮。
+= 他希望爸媽會來看表演。
+c hear / hears / heard / hearing # can + 原形動詞 hear。
+c like / as / to / for # sound like + 名詞：聽起來像…。
+c makes / make / making / made # 主詞 He，現在式 makes；make + 人 + 原形動詞。
+c a little / a few / many / few # 修飾形容詞 nervous：a little 有點。
+c to / at / in / for # come to the show：來看表演。
+q When does the band practice? ｜ 樂隊什麼時候練習？
++ Every Tuesday and Thursday. ｜ 每星期二和星期四。
+- Every day. ｜ 每天。
+- Every weekend. ｜ 每個週末。
+- Every Monday and Friday. ｜ 每星期一和星期五。
+x They practice … every Tuesday and Thursday after school.
+q What did Eric's trumpet sound like at first? ｜ 一開始艾瑞克的小號聽起來像什麼？
++ An angry duck. ｜ 一隻生氣的鴨子。
+- A happy bird. ｜ 一隻快樂的鳥。
+- A big dog. ｜ 一隻大狗。
+- A piano. ｜ 一架鋼琴。
+x His trumpet sounded like an angry duck!
+q What kind of teacher is Mr. Wu? ｜ 吳老師是怎樣的老師？
++ A strict teacher. ｜ 嚴格的老師。
+- A lazy teacher. ｜ 懶惰的老師。
+- A funny teacher. ｜ 好笑的老師。
+- A new teacher. ｜ 新來的老師。
+x Their teacher, Mr. Wu, is strict.
+d members=n. 成員（複數）; trumpet=n. 小號；喇叭; sounds=n. 聲音（複數）; sounded=v. 聽起來（sound 的過去式）; duck=n. 鴨子; strict=adj. 嚴格的; nervous=adj. 緊張的; show=n. 表演
+
+@ g7-138 | Collecting Stamps | 集郵
+> My grandfather has a special hobby. He collects stamps. He started {when} he was a boy, so he has thousands of stamps now.
+> He keeps them in big books. Some stamps have pictures of birds, and some {have} pictures of famous buildings. His oldest stamp is from 1950. He says it is very {valuable}.
+> Last weekend, Grandpa showed me his stamp books. He told me a story about each stamp. I learned a lot about different countries. Grandpa gave me a book and some stamps {to} start my own collection. Now, every time I get a letter, I {cut} out the stamp. Stamps are like small pieces of history.
+= 我爺爺有一個特別的嗜好。
+= 他收集郵票。
+= 他從小就開始，所以他現在有好幾千張郵票。
+= 他把它們放在大本子裡。
+= 有些郵票上有鳥的圖案，有些有著名建築的圖案。
+= 他最老的郵票是一九五〇年的。
+= 他說它非常有價值。
+= 上週末，爺爺給我看他的集郵冊。
+= 他告訴我每一張郵票的故事。
+= 我學到很多關於不同國家的事。
+= 爺爺給我一本冊子和一些郵票，讓我開始自己的收藏。
+= 現在，每次我收到信，我都會把郵票剪下來。
+= 郵票就像小小的歷史片段。
+c when / before / until / because # 「當」他還是男孩時就開始：when。
+c have / has / having / had # 主詞 some (stamps) 複數，現在式 have。
+c valuable / cheap / boring / dirty # 最老的郵票通常很「有價值」。
+c to / for / and / of # to + 原形動詞表目的：為了開始收藏。
+c cut / cuts / cutting / to cut # 主詞 I，現在式 cut。
+q What is the grandfather's hobby? ｜ 爺爺的嗜好是什麼？
++ Collecting stamps. ｜ 集郵。
+- Writing letters. ｜ 寫信。
+- Drawing birds. ｜ 畫鳥。
+- Taking pictures. ｜ 拍照。
+x He collects stamps.
+q When is his oldest stamp from? ｜ 他最老的郵票是哪一年的？
++ 1950. ｜ 一九五〇年。
+- 1915. ｜ 一九一五年。
+- 1990. ｜ 一九九〇年。
+- 1905. ｜ 一九〇五年。
+x His oldest stamp is from 1950.
+q What does the writer do now when getting a letter? ｜ 作者現在收到信時會做什麼？
++ Cuts out the stamp. ｜ 把郵票剪下來。
+- Throws it away. ｜ 把信丟掉。
+- Gives it to Grandpa. ｜ 交給爺爺。
+- Writes back right away. ｜ 馬上回信。
+x every time I get a letter, I cut out the stamp.
+d hobby=n. 嗜好; collects=v. 收集（collect）; stamps=n. 郵票（複數）; stamp=n. 郵票; thousands=n. 數千; valuable=adj. 有價值的; collection=n. 收藏; history=n. 歷史; buildings=n. 建築物（複數）
+
+@ g7-139 | The Chess Club | 西洋棋社
+> I joined the chess club this year. Before that, I only knew how the pieces {move}. I didn't know any good ways to win.
+> Our club teacher, Mr. Huang, is a very good player. He teaches us to think {before} we move. "Don't move too fast," he always says. "Think about what your opponent will {do} next."
+> Every Wednesday, we play games against each other. I lost almost every game at first. My friend Leo won {more} games than me. But I kept learning. Last week, I finally beat Leo for the first time! He was surprised, and I was very proud. Chess is not just a game. It teaches me {to} be careful and patient.
+= 我今年加入了西洋棋社。
+= 在那之前，我只知道棋子怎麼走。
+= 我不知道任何好的致勝方法。
+= 我們社團的老師黃老師是一位很厲害的棋手。
+= 他教我們下棋前要先思考。
+= 「不要走太快。」他總是這麼說。
+= 「想想你的對手下一步會怎麼走。」
+= 每星期三，我們互相對下。
+= 一開始我幾乎每一局都輸。
+= 我的朋友李歐贏的局數比我多。
+= 但我一直學習。
+= 上星期，我終於第一次打敗李歐！
+= 他很驚訝，我也非常驕傲。
+= 西洋棋不只是一個遊戲。
+= 它教我要細心和有耐心。
+c move / moves / moved / moving # how + 子句，主詞 the pieces 複數，現在式 move。
+c before / after / until / since # 走棋「前」先思考：before。
+c do / does / did / doing # will + 原形動詞 do。
+c more / many / much / most # 有 than，用比較級 more。
+c to / for / and / of # teach + 人 + to + 原形動詞。
+q What does Mr. Huang always tell the students? ｜ 黃老師總是告訴學生什麼？
++ Don't move too fast. ｜ 不要走太快。
+- Always attack first. ｜ 一定要先攻擊。
+- Play every day. ｜ 每天都要下棋。
+- Never lose. ｜ 永遠不要輸。
+x "Don't move too fast," he always says.
+q What happened last week? ｜ 上星期發生了什麼事？
++ The writer beat Leo for the first time. ｜ 作者第一次打敗李歐。
+- Leo beat Mr. Huang. ｜ 李歐打敗黃老師。
+- The writer quit the club. ｜ 作者退出社團。
+- The writer lost to Leo again. ｜ 作者又輸給李歐。
+x Last week, I finally beat Leo for the first time!
+q What does chess teach the writer? ｜ 西洋棋教會作者什麼？
++ To be careful and patient. ｜ 要細心和有耐心。
+- To be fast. ｜ 要快速。
+- To be funny. ｜ 要有趣。
+- To be strong. ｜ 要強壯。
+x It teaches me to be careful and patient.
+d chess=n. 西洋棋; pieces=n. 棋子；片（複數）; opponent=n. 對手; beat=v. 打敗（過去式也是 beat）; proud=adj. 驕傲的
+
+@ g7-140 | Riding Bikes by the River | 河濱騎腳踏車
+> There are long bike paths along the rivers in Taipei. On weekends, many families ride bikes there. Last Sunday, my family {rented} bikes and rode along the Tamsui River.
+> The weather was perfect. It was sunny but not too hot. We {saw} many people running, walking their dogs, and flying kites. My little sister rode a small bike {with} training wheels. She was slow, so we stopped many times to wait for her.
+> After an hour, we stopped at a park and had a picnic. Mom brought rice balls and fruit. Then we rode to Tamsui and watched the sunset. It was {beautiful}. We were tired when we got home, {but} we all had a good time.
+= 台北的河邊有很長的自行車道。
+= 週末時，很多家庭在那裡騎腳踏車。
+= 上星期日，我們家租了腳踏車，沿著淡水河騎。
+= 天氣非常好。
+= 天氣晴朗但不會太熱。
+= 我們看到很多人在跑步、遛狗和放風箏。
+= 我妹妹騎一台有輔助輪的小腳踏車。
+= 她騎得很慢，所以我們停下來等她很多次。
+= 一個小時後，我們在一座公園停下來野餐。
+= 媽媽帶了飯糰和水果。
+= 然後我們騎到淡水看夕陽。
+= 夕陽很美。
+= 我們到家時很累，但我們都玩得很開心。
+c rented / rent / rents / renting # 過去式 rented（租）。
+c saw / see / seen / seeing # 過去式 saw。
+c with / and / for / by # 有…的：a bike with training wheels。
+c beautiful / beautifully / beauty / ugly # be 動詞 was 後面接形容詞 beautiful。
+c but / so / or / because # 很累「但」玩得開心：but。
+q How was the weather last Sunday? ｜ 上星期日天氣如何？
++ Sunny but not too hot. ｜ 晴朗但不太熱。
+- Rainy and cold. ｜ 下雨又冷。
+- Very hot. ｜ 非常熱。
+- Windy and cloudy. ｜ 風大又多雲。
+x It was sunny but not too hot.
+q Why did the family stop many times? ｜ 這家人為什麼停下來很多次？
++ To wait for the little sister. ｜ 為了等妹妹。
+- To take pictures. ｜ 為了拍照。
+- To eat snacks. ｜ 為了吃零食。
+- To fix the bikes. ｜ 為了修腳踏車。
+x She was slow, so we stopped many times to wait for her.
+q What did they do in Tamsui? ｜ 他們在淡水做什麼？
++ Watched the sunset. ｜ 看夕陽。
+- Had a picnic. ｜ 野餐。
+- Rented bikes. ｜ 租腳踏車。
+- Flew kites. ｜ 放風箏。
+x Then we rode to Tamsui and watched the sunset.
+d paths=n. 小路（複數）；bike paths 自行車道; along=prep. 沿著; rented=v. 租（rent 的過去式）; rode=v. 騎（ride 的過去式）; tamsui=n. 淡水; perfect=adj. 完美的; training=n. 訓練；training wheels 輔助輪; wheels=n. 輪子（複數）; sunset=n. 夕陽; picnic=n. 野餐

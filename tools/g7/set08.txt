@@ -1,0 +1,465 @@
+// 國一短文 set08：人物與故事
+
+@ g7-171 | The Kind Bus Driver | 親切的公車司機
+> Mr. Lu is a bus driver in my town. He has driven the same bus for twenty years. Everyone on the bus knows {him}.
+> Every morning, Mr. Lu says "Good morning!" to every passenger. He always waits for old people until they sit {down}. When it rains, he reminds students to take their umbrellas.
+> One day, a little boy got on the bus alone. He was crying because he couldn't find his mom. Mr. Lu stopped the bus at the next station and {called} the police. He stayed with the boy until his mom came. The boy's mom thanked him again and again.
+> To me, Mr. Lu is not just a bus driver. He is a hero {who} makes our town a {better} place.
+= 盧先生是我們鎮上的公車司機。
+= 他已經開同一條路線的公車二十年了。
+= 公車上每個人都認識他。
+= 每天早上，盧先生都對每位乘客說「早安！」
+= 他總是等老人家坐下後才開車。
+= 下雨時，他會提醒學生帶傘。
+= 有一天，一個小男孩獨自上了公車。
+= 他在哭，因為他找不到他媽媽。
+= 盧先生在下一站停車，並打電話給警察。
+= 他陪著男孩，直到男孩的媽媽來。
+= 男孩的媽媽一再地感謝他。
+= 對我來說，盧先生不只是公車司機。
+= 他是一位讓我們的小鎮變得更好的英雄。
+c him / he / his / himself # knows 的受詞：him。
+c down / up / on / off # sit down：坐下。
+c called / calls / call / calling # 和 stopped 並列，過去式 called。
+c who / which / what / where # 關係代名詞修飾人 a hero：who。
+c better / good / best / well # 讓小鎮變成「更好的」地方：比較級 better。
+q How long has Mr. Lu driven the bus? ｜ 盧先生開公車多久了？
++ Twenty years. ｜ 二十年。
+- Two years. ｜ 兩年。
+- Ten years. ｜ 十年。
+- Thirty years. ｜ 三十年。
+x He has driven the same bus for twenty years.
+q Why was the little boy crying? ｜ 小男孩為什麼在哭？
++ He couldn't find his mom. ｜ 他找不到媽媽。
+- He lost his umbrella. ｜ 他弄丟了傘。
+- He fell down. ｜ 他跌倒了。
+- He missed his stop. ｜ 他坐過站了。
+x He was crying because he couldn't find his mom.
+q What does the writer think of Mr. Lu? ｜ 作者覺得盧先生怎麼樣？
++ He is a hero. ｜ 他是一位英雄。
+- He drives too fast. ｜ 他開太快。
+- He is not friendly. ｜ 他不友善。
+- He should find a new job. ｜ 他應該換工作。
+x He is a hero who makes our town a better place.
+d driver=n. 司機; driven=v. 駕駛（drive 的過去分詞）; passenger=n. 乘客; reminds=v. 提醒（remind）; police=n. 警察; hero=n. 英雄; town=n. 城鎮
+
+@ g7-172 | The Boy Who Planted Trees | 種樹的男孩
+> Ten years ago, there were no trees on the hill behind Leo's village. When it rained {heavily}, mud came down the hill and into people's houses.
+> Leo was only nine years old, but he wanted to help. He decided {to} plant one tree every weekend. People laughed at him. "One tree can't change anything," they said.
+> Leo didn't stop. Every weekend, he carried water up the hill and planted a small tree. After two years, some of his friends began to {help} him. After five years, many people in the village joined them.
+> Today, the hill is green and full of trees. Birds sing there, {and} the mud doesn't come down anymore. Now nobody laughs {at} Leo. They call him "the Tree Boy."
+= 十年前，李歐村莊後面的山丘上沒有任何樹。
+= 雨下得很大時，泥巴就從山上流下來，流進人們的房子裡。
+= 李歐只有九歲，但他想幫忙。
+= 他決定每個週末種一棵樹。
+= 人們嘲笑他。
+= 「一棵樹改變不了什麼。」他們說。
+= 李歐沒有停止。
+= 每個週末，他都提著水上山，種下一棵小樹。
+= 兩年後，他的一些朋友開始幫他。
+= 五年後，村裡很多人都加入了他們。
+= 現在，山丘綠油油的，長滿了樹。
+= 鳥兒在那裡唱歌，泥巴也不再流下來了。
+= 現在沒有人嘲笑李歐了。
+= 他們叫他「種樹男孩」。
+c heavily / heavy / heavier / heaviness # 修飾動詞 rained 用副詞 heavily。
+c to / for / and / of # decide to + 原形動詞。
+c help / helps / helped / helping # begin to + 原形動詞 help。
+c and / but / or / so # 鳥兒唱歌「而且」泥巴不再流下：and。
+c at / to / with / on # laugh at…：嘲笑…。
+q What was the problem in Leo's village? ｜ 李歐的村莊有什麼問題？
++ Mud came down when it rained. ｜ 下雨時泥巴流下來。
+- There was no water. ｜ 沒有水。
+- There were too many birds. ｜ 鳥太多了。
+- The trees were too tall. ｜ 樹太高了。
+x When it rained heavily, mud came down the hill and into people's houses.
+q How did people feel about Leo's plan at first? ｜ 一開始人們對李歐的計畫有什麼看法？
++ They laughed at him. ｜ 他們嘲笑他。
+- They helped him right away. ｜ 他們馬上幫他。
+- They gave him money. ｜ 他們給他錢。
+- They were very proud. ｜ 他們非常驕傲。
+x People laughed at him.
+q What can we learn from the story? ｜ 我們可以從故事學到什麼？
++ Small actions can make a big change. ｜ 小小的行動能帶來大改變。
+- Trees are not important. ｜ 樹不重要。
+- Children can't help. ｜ 小孩幫不上忙。
+- We should laugh at others. ｜ 我們應該嘲笑別人。
+x 一次一棵樹，最後整座山都綠了。
+d planted=v. 種植（plant 的過去式）; plant=v. 種植; village=n. 村莊; mud=n. 泥巴; carried=v. 搬運（carry 的過去式）; nobody=pron. 沒有人; actions=n. 行動（複數）
+
+@ g7-173 | The Honest Boy | 誠實的男孩
+> One afternoon, Daniel was walking home from school. He saw a black wallet {on} the ground. He picked it up and opened it. Inside, there were five thousand dollars and an ID card.
+> Daniel thought about the money. He could buy a new video game {with} it. But he knew it was wrong. The owner must be very {worried}. So he took the wallet to the police station near his school.
+> The police found the owner. She was an old woman. The money was for her {medicine}. She came to Daniel's school to thank him. She wanted to give him some money, but Daniel said no. "I just did the right thing," he said. The principal was proud of him and {praised} him in front of the whole school.
+= 一天下午，丹尼爾放學走路回家。
+= 他看到地上有一個黑色皮夾。
+= 他撿起來打開。
+= 裡面有五千元和一張身分證。
+= 丹尼爾想了想那筆錢。
+= 他可以用它買一個新的電玩遊戲。
+= 但他知道那是不對的。
+= 失主一定非常擔心。
+= 所以他把皮夾送到學校附近的警察局。
+= 警察找到了失主。
+= 她是一位老婆婆。
+= 那筆錢是要買她的藥的。
+= 她來到丹尼爾的學校感謝他。
+= 她想給他一些錢，但丹尼爾拒絕了。
+= 「我只是做了對的事。」他說。
+= 校長以他為榮，並在全校面前稱讚他。
+c on / in / at / under # 在地上：on the ground。
+c with / by / for / of # 用那筆錢買：buy … with it。
+c worried / happy / bored / excited # 掉了錢的人一定很「擔心」。
+c medicine / games / toys / clothes # 老婆婆的錢是要買「藥」，凸顯錢的重要。
+c praised / praise / praises / praising # 和 was 一致，過去式 praised。
+q What did Daniel find? ｜ 丹尼爾發現了什麼？
++ A wallet. ｜ 一個皮夾。
+- A video game. ｜ 一個電玩遊戲。
+- A phone. ｜ 一支手機。
+- A bag. ｜ 一個袋子。
+x He saw a black wallet on the ground.
+q What did Daniel do with the wallet? ｜ 丹尼爾怎麼處理皮夾？
++ He took it to the police station. ｜ 他把它送到警察局。
+- He kept the money. ｜ 他留下那筆錢。
+- He gave it to his teacher. ｜ 他把它交給老師。
+- He threw it away. ｜ 他把它丟掉。
+x he took the wallet to the police station.
+q Why did Daniel say no to the money? ｜ 丹尼爾為什麼拒絕那筆錢？
++ He thought he just did the right thing. ｜ 他認為他只是做了對的事。
+- The money was too little. ｜ 錢太少了。
+- His mom told him to. ｜ 他媽媽叫他這樣做。
+- He didn't like the woman. ｜ 他不喜歡那位女士。
+x "I just did the right thing," he said.
+d honest=adj. 誠實的; wallet=n. 皮夾; ground=n. 地面; id=n. 身分證明；ID card 身分證; owner=n. 主人；失主; video=n. 影片；video game 電玩遊戲; praised=v. 稱讚（praise 的過去式）; principal=n. 校長
+
+@ g7-174 | A New Student from Japan | 從日本來的新同學
+> This semester, a new student joined our class. Her name is Yuki, and she is from Osaka, Japan. Her father works {for} a company in Taipei, so her family moved here.
+> On the first day, Yuki looked nervous. She could speak only a little Chinese. {But} her English was very good. So we talked to her in English. She told us about her life in Japan. In her old school, students clean the classroom {by} themselves every day. We do that, too!
+> Yuki is learning Chinese very fast. She practices with us every day. In return, she teaches us some Japanese words. "Arigatou" means "thank you." Now Yuki has many friends, and she says she {loves} Taiwanese food, especially beef noodles. We are happy to have her {in} our class.
+= 這學期，有一位新同學加入我們班。
+= 她叫由紀，來自日本大阪。
+= 她爸爸在台北的一家公司工作，所以她們全家搬來這裡。
+= 第一天，由紀看起來很緊張。
+= 她只會說一點點中文。
+= 但她的英文非常好。
+= 所以我們用英文和她說話。
+= 她告訴我們她在日本的生活。
+= 在她以前的學校，學生每天自己打掃教室。
+= 我們也是這樣！
+= 由紀學中文學得很快。
+= 她每天和我們練習。
+= 作為回報，她教我們一些日文單字。
+= 「Arigatou」的意思是「謝謝」。
+= 現在由紀有很多朋友，她說她熱愛台灣食物，尤其是牛肉麵。
+= 我們很高興她在我們班上。
+c for / at / with / on # work for + 公司：為…工作。
+c But / So / Because / And # 中文不好「但」英文很好：But。
+c by / for / with / of # by themselves：靠自己。
+c loves / love / loving / loved # 主詞 she，現在式 loves。
+c in / on / at / to # 在我們班上：in our class。
+q Why did Yuki's family move to Taipei? ｜ 由紀全家為什麼搬到台北？
++ Her father works for a company there. ｜ 她爸爸在那裡的公司工作。
+- She wanted to learn Chinese. ｜ 她想學中文。
+- Her grandparents live there. ｜ 她的祖父母住在那裡。
+- She loves beef noodles. ｜ 她熱愛牛肉麵。
+x Her father works for a company in Taipei, so her family moved here.
+q How did the class talk to Yuki on the first day? ｜ 第一天全班怎麼和由紀溝通？
++ In English. ｜ 用英文。
+- In Chinese. ｜ 用中文。
+- In Japanese. ｜ 用日文。
+- By drawing pictures. ｜ 用畫圖。
+x So we talked to her in English.
+q What does "Arigatou" mean? ｜ 「Arigatou」是什麼意思？
++ Thank you. ｜ 謝謝。
+- Good morning. ｜ 早安。
+- Goodbye. ｜ 再見。
+- I'm sorry. ｜ 對不起。
+x "Arigatou" means "thank you."
+d japan=n. 日本; osaka=n. 大阪; company=n. 公司; themselves=pron. 他們自己; return=n. 回報；in return 作為回報; japanese=adj. 日本的；n. 日文; especially=adv. 尤其; arigatou=日文「謝謝」; yuki=n. 由紀（人名）
+
+@ g7-175 | The Ant and the Dove | 螞蟻與鴿子
+> One hot day, an ant went to a river to drink some water. Suddenly, a big wave {washed} it into the river. The ant couldn't swim. "Help! Help!" it cried.
+> A dove was sitting in a tree near the river. She saw the ant and wanted to help it. She quickly picked a leaf and dropped it {into} the water near the ant. The ant climbed onto the leaf and floated safely to the shore.
+> A few days later, a hunter came to the forest. He saw the dove and {pointed} his gun at her. The ant saw this. It ran to the hunter and bit his foot hard. "Ouch!" the hunter shouted. He moved, and the dove flew {away}.
+> The dove helped the ant, and the ant helped the dove. One good turn {deserves} another.
+= 一個炎熱的日子，一隻螞蟻到河邊喝水。
+= 突然，一個大浪把牠沖進河裡。
+= 螞蟻不會游泳。
+= 「救命！
+= 救命！」牠大叫。
+= 一隻鴿子坐在河邊的一棵樹上。
+= 她看到螞蟻，想幫助牠。
+= 她很快地摘了一片葉子，丟到螞蟻附近的水裡。
+= 螞蟻爬上葉子，安全地漂到岸邊。
+= 幾天後，一個獵人來到森林。
+= 他看到鴿子，用槍瞄準她。
+= 螞蟻看到了這一幕。
+= 牠跑向獵人，用力咬了他的腳。
+= 「哎唷！」獵人大叫。
+= 他一動，鴿子就飛走了。
+= 鴿子幫助了螞蟻，螞蟻也幫助了鴿子。
+= 善有善報。
+c washed / washes / wash / washing # 故事用過去式：washed（沖）。
+c into / onto / out / off # 丟「進」水裡：into the water。
+c pointed / points / point / pointing # 和 saw 並列，過去式 pointed。
+c away / off / out / down # fly away：飛走。
+c deserves / deserve / deserved / deserving # 主詞 One good turn 單數，現在式 deserves。
+q How did the dove help the ant? ｜ 鴿子怎麼幫助螞蟻？
++ She dropped a leaf into the water. ｜ 她把一片葉子丟進水裡。
+- She carried the ant in her mouth. ｜ 她用嘴把螞蟻叼走。
+- She called other birds. ｜ 她叫其他的鳥來。
+- She jumped into the river. ｜ 她跳進河裡。
+x She quickly picked a leaf and dropped it into the water near the ant.
+q How did the ant help the dove? ｜ 螞蟻怎麼幫助鴿子？
++ It bit the hunter's foot. ｜ 牠咬了獵人的腳。
+- It took the gun away. ｜ 牠把槍拿走。
+- It told the dove to fly. ｜ 牠叫鴿子飛走。
+- It brought her some food. ｜ 牠帶食物給她。
+x It ran to the hunter and bit his foot hard.
+q What is the lesson of the story? ｜ 這個故事的寓意是什麼？
++ If you help others, they may help you. ｜ 你幫助別人，別人也可能幫助你。
+- Ants are stronger than birds. ｜ 螞蟻比鳥強壯。
+- Don't drink river water. ｜ 不要喝河水。
+- Hunters are always bad. ｜ 獵人都是壞人。
+x One good turn deserves another. 善有善報。
+d ant=n. 螞蟻; dove=n. 鴿子; suddenly=adv. 突然; wave=n. 波浪; climbed=v. 爬（climb 的過去式）; onto=prep. 到…上面; floated=v. 漂浮（float 的過去式）; safely=adv. 安全地; shore=n. 岸邊; hunter=n. 獵人; hunter's=n. 獵人的; forest=n. 森林; pointed=v. 指向；瞄準（point 的過去式）; gun=n. 槍; bit=v. 咬（bite 的過去式）; ouch=int. 哎唷; deserves=v. 應得（deserve）; turn=n. 行為；good turn 善行; lesson=n. 教訓
+
+@ g7-176 | The Boy Who Cried Wolf | 放羊的孩子
+> Once upon a time, there was a boy who took care of sheep near a village. Every day, he sat on the hill and watched the sheep. He felt very {bored}.
+> One day, he had an idea. He shouted, "Wolf! Wolf! A wolf is eating the sheep!" The villagers ran up the hill to help him. But there was no wolf. The boy laughed {at} them. The villagers were angry and went home.
+> A few days later, the boy did the same thing {again}. The villagers came running, but there was still no wolf.
+> Then one evening, a real wolf came. The boy shouted, "Wolf! Wolf! Please help!" But this time, nobody came. They thought he was {lying} again. The wolf ate many of the sheep. If you often tell lies, people won't believe you {even} when you tell the truth.
+= 從前從前，有一個男孩在村莊附近放羊。
+= 他每天坐在山丘上看著羊群。
+= 他覺得非常無聊。
+= 有一天，他想到一個主意。
+= 他大喊：「狼來了！
+= 狼來了！
+= 有狼在吃羊！」
+= 村民們跑上山去幫他。
+= 但根本沒有狼。
+= 男孩嘲笑他們。
+= 村民們很生氣，就回家了。
+= 幾天後，男孩又做了同樣的事。
+= 村民們跑了過來，但還是沒有狼。
+= 後來有一天傍晚，真的狼來了。
+= 男孩大喊：「狼來了！
+= 狼來了！
+= 請幫幫我！」
+= 但這一次，沒有人來。
+= 他們以為他又在說謊了。
+= 狼吃掉了很多羊。
+= 如果你常說謊，就算你說實話，別人也不會相信你。
+c bored / boring / bore / bores # 人「感到」無聊用 -ed 形容詞 bored。
+c at / to / with / on # laugh at…：嘲笑…。
+c again / ago / yet / ever # 「又」做了同樣的事：again。
+c lying / lie / lied / lies # 過去進行式 was lying：在說謊。
+c even / still / only / ever # even when：即使當…。
+q Why did the boy shout "Wolf!" the first time? ｜ 男孩第一次為什麼大喊「狼來了」？
++ He was bored and wanted to have fun. ｜ 他很無聊，想找樂子。
+- He saw a real wolf. ｜ 他看到真的狼。
+- He was hurt. ｜ 他受傷了。
+- He lost a sheep. ｜ 他弄丟了一隻羊。
+x He felt very bored… He had an idea.
+q Why didn't the villagers come the last time? ｜ 最後一次村民為什麼沒來？
++ They thought he was lying again. ｜ 他們以為他又在說謊。
+- They were sleeping. ｜ 他們在睡覺。
+- They couldn't hear him. ｜ 他們聽不到他。
+- They were afraid of the wolf. ｜ 他們怕狼。
+x They thought he was lying again.
+q What is the lesson of the story? ｜ 這個故事的寓意是什麼？
++ Liars are not believed even when they tell the truth. ｜ 說謊的人即使說實話也不會被相信。
+- Wolves are dangerous. ｜ 狼很危險。
+- Taking care of sheep is boring. ｜ 放羊很無聊。
+- Villagers are always angry. ｜ 村民總是很生氣。
+x If you often tell lies, people won't believe you even when you tell the truth.
+d wolf=n. 狼; wolves=n. 狼（複數）; sheep=n. 羊; villagers=n. 村民（複數）; lying=v. 說謊（lie）; lies=n. 謊話（複數）; truth=n. 實話; liars=n. 說謊者（複數）
+
+@ g7-177 | The Lion and the Mouse | 獅子與老鼠
+> One day, a lion was sleeping under a tree. A little mouse ran over his face {by} mistake. The lion woke up and caught the mouse with his big paw.
+> "Please let me go!" cried the mouse. "If you let me go, I will help you someday." The lion laughed. "How can a little mouse like you help a big lion like me?" But he {let} the mouse go.
+> A few weeks later, the lion was caught in a hunter's net. He tried hard, but he couldn't get {out}. He roared loudly. The mouse heard him and came quickly. It bit the ropes {with} its sharp teeth. Soon, the lion was free.
+> "You laughed at me," said the mouse, "but now you know that even a little mouse can help a lion." Little friends can be {great} friends.
+= 有一天，一隻獅子在樹下睡覺。
+= 一隻小老鼠不小心從他臉上跑過去。
+= 獅子醒了，用他的大爪子抓住了老鼠。
+= 「請放我走！」老鼠哭喊著。
+= 「如果你放我走，總有一天我會幫你的。」
+= 獅子笑了。
+= 「像你這樣的小老鼠怎麼能幫像我這樣的大獅子？」
+= 但他還是放老鼠走了。
+= 幾個星期後，獅子被獵人的網子困住了。
+= 他很努力掙扎，但出不來。
+= 他大聲吼叫。
+= 老鼠聽到了，很快就來了。
+= 牠用尖銳的牙齒咬斷繩子。
+= 很快地，獅子就自由了。
+= 「你曾經嘲笑我，」老鼠說，「但現在你知道，就算是一隻小老鼠也能幫助獅子。」
+= 小朋友也能成為好朋友。
+c by / for / with / in # by mistake：不小心。
+c let / lets / letting / to let # 過去式 let（三態同形）；let + 受詞 + 原形。
+c out / in / up / on # get out：出來。
+c with / by / for / at # 用牙齒：with its teeth。
+c great / small / bad / lazy # 小朋友也能成為「好」朋友（great）。
+q How did the lion catch the mouse? ｜ 獅子怎麼抓到老鼠？
++ With his paw. ｜ 用他的爪子。
+- With a net. ｜ 用網子。
+- With his mouth. ｜ 用他的嘴。
+- With a rope. ｜ 用繩子。
+x caught the mouse with his big paw.
+q Why did the lion laugh? ｜ 獅子為什麼笑？
++ He didn't believe a mouse could help him. ｜ 他不相信老鼠能幫他。
+- The mouse told a joke. ｜ 老鼠講了笑話。
+- He was very happy. ｜ 他非常開心。
+- The mouse was funny-looking. ｜ 老鼠長得很好笑。
+x How can a little mouse like you help a big lion like me?
+q How did the mouse help the lion? ｜ 老鼠怎麼幫助獅子？
++ It bit the ropes of the net. ｜ 牠咬斷網子的繩子。
+- It called the hunter. ｜ 牠叫獵人來。
+- It brought food. ｜ 牠帶來食物。
+- It woke the lion up. ｜ 牠叫醒獅子。
+x It bit the ropes with its sharp teeth.
+d lion=n. 獅子; mouse=n. 老鼠; mistake=n. 錯誤；by mistake 不小心; paw=n. 爪子; caught=v. 抓住（catch 的過去式）; net=n. 網子; roared=v. 吼叫（roar 的過去式）; ropes=n. 繩子（複數）; sharp=adj. 尖銳的; free=adj. 自由的; funny-looking=adj. 長得好笑的
+
+@ g7-178 | The Fox and the Grapes | 狐狸與葡萄
+> One summer day, a hungry fox was walking through a farm. He saw some grapes {hanging} from a tall vine. They were purple and juicy. "Those grapes look delicious," he said to himself.
+> The fox jumped up to get them, but he couldn't reach them. He stepped back, ran, and jumped {again}. He still couldn't reach them. He tried {many} times. Each time, he missed.
+> Finally, the fox was tired. He sat down and looked {up} at the grapes. "Hmph," he said. "Those grapes are sour anyway. I don't want them." Then he walked away.
+> Sometimes, when people can't get something, they say it isn't good. {That} way, they feel better. This is called "sour grapes."
+= 一個夏日，一隻飢餓的狐狸走過一座農場。
+= 他看到高高的藤蔓上掛著一些葡萄。
+= 它們紫紫的，看起來很多汁。
+= 「那些葡萄看起來好好吃。」他自言自語。
+= 狐狸跳起來想摘葡萄，但搆不到。
+= 他退後、助跑，再跳一次。
+= 他還是搆不到。
+= 他試了很多次。
+= 每一次都沒碰到。
+= 最後，狐狸累了。
+= 他坐下來，抬頭看著葡萄。
+= 「哼。」他說。
+= 「反正那些葡萄是酸的。
+= 我才不想要。」
+= 然後他就走開了。
+= 有時候，人們得不到某樣東西時，就說它不好。
+= 這樣一來，他們就會覺得好過一點。
+= 這叫做「酸葡萄」心理。
+c hanging / hang / hangs / hanged # see + 受詞 + V-ing：看到…正掛著。
+c again / ago / before / once # 「再」跳一次：again。
+c many / much / a lot / lots # 可數 times：many times。
+c up / down / out / off # look up at…：抬頭看…。
+c That / This / There / What # That way：這樣一來。
+q Why did the fox want the grapes? ｜ 狐狸為什麼想要葡萄？
++ He was hungry. ｜ 他很餓。
+- He wanted to sell them. ｜ 他想賣掉它們。
+- They were sour. ｜ 它們很酸。
+- His friend asked for them. ｜ 他的朋友想要。
+x a hungry fox… "Those grapes look delicious."
+q Why did the fox say the grapes were sour? ｜ 狐狸為什麼說葡萄是酸的？
++ He couldn't get them. ｜ 因為他摘不到。
+- He tasted them. ｜ 他嚐過了。
+- A farmer told him. ｜ 農夫告訴他的。
+- They were green. ｜ 它們是綠色的。
+x 吃不到才說葡萄酸，讓自己好過一點。
+q What does "sour grapes" mean? ｜ 「酸葡萄」是什麼意思？
++ Saying something is bad because you can't get it. ｜ 因為得不到而說某樣東西不好。
+- Fruit that is not ready to eat. ｜ 還不能吃的水果。
+- Feeling hungry. ｜ 覺得餓。
+- Trying again and again. ｜ 一再嘗試。
+x when people can't get something, they say it isn't good.
+d fox=n. 狐狸; hanging=v. 懸掛（hang）; vine=n. 藤蔓; himself=pron. 他自己; reach=v. 搆到; stepped=v. 踏步（step 的過去式）; missed=v. 沒碰到（miss 的過去式）; hmph=int. 哼; sour=adj. 酸的; anyway=adv. 反正
+
+@ g7-179 | The Old Man's Shop | 老爺爺的店
+> There is a small shop on the corner of my street. An old man, Mr. Tsai, has run it for fifty years. The shop sells snacks, drinks, and toys. It is {older} than my parents!
+> When my dad was a boy, he bought candy there. Now I buy candy there, too. Mr. Tsai remembers {everyone} in the neighborhood. He always gives children an extra piece of candy.
+> Last month, a big convenience store opened nearby. Fewer people came to Mr. Tsai's shop. I was worried that he would {close} it. So I told my classmates about the shop. We made a poster and put it {on} the school wall.
+> Now many students go to Mr. Tsai's shop after school. He is very happy. He says we gave his shop a second {life}.
+= 我住的那條街轉角有一間小店。
+= 一位老爺爺蔡先生已經經營它五十年了。
+= 這間店賣零食、飲料和玩具。
+= 它比我爸媽年紀還大！
+= 我爸爸小時候在那裡買糖果。
+= 現在我也在那裡買糖果。
+= 蔡爺爺記得附近的每一個人。
+= 他總是多給孩子一顆糖。
+= 上個月，附近開了一家大型便利商店。
+= 來蔡爺爺店裡的人變少了。
+= 我擔心他會把店收起來。
+= 所以我把這間店的事告訴同學。
+= 我們做了一張海報，貼在學校牆上。
+= 現在很多學生放學後會去蔡爺爺的店。
+= 他非常開心。
+= 他說我們讓他的店重獲新生。
+c older / old / oldest / more old # 有 than，比較級 older。
+c everyone / anyone / no one / someone # 肯定句「每一個人」：everyone。
+c close / closes / closed / closing # would + 原形動詞 close。
+c on / in / at / under # 貼在牆上：on the wall。
+c life / home / name / face # give … a second life：讓…重獲新生。
+q How long has Mr. Tsai run the shop? ｜ 蔡先生經營這間店多久了？
++ Fifty years. ｜ 五十年。
+- Fifteen years. ｜ 十五年。
+- Five years. ｜ 五年。
+- One year. ｜ 一年。
+x has run it for fifty years.
+q Why did fewer people go to Mr. Tsai's shop? ｜ 為什麼去蔡先生店裡的人變少了？
++ A big convenience store opened nearby. ｜ 附近開了一家大型便利商店。
+- Mr. Tsai was sick. ｜ 蔡先生生病了。
+- The candy was too expensive. ｜ 糖果太貴了。
+- The shop moved away. ｜ 店搬走了。
+x Last month, a big convenience store opened nearby. Fewer people came.
+q How did the writer help Mr. Tsai? ｜ 作者怎麼幫助蔡先生？
++ By making a poster with classmates. ｜ 和同學一起做海報。
+- By giving him money. ｜ 給他錢。
+- By working in the shop. ｜ 在店裡幫忙。
+- By opening a new shop. ｜ 開一間新店。
+x We made a poster and put it on the school wall.
+d neighborhood=n. 鄰近地區；街坊; nearby=adv. 在附近; poster=n. 海報; extra=adj. 額外的
+
+@ g7-180 | The Clever Rabbit | 聰明的兔子
+> Long ago, a big lion lived in a forest. Every day, he killed many animals for food. The animals were very {afraid}. So they made a deal with the lion. Each day, one animal would go to the lion, {and} he would stop hunting.
+> One day, it was the rabbit's turn. The rabbit was small, but he was clever. He walked very slowly and arrived late. The lion was angry. "Why are you {late}?" he roared.
+> "Another lion stopped me on the way," said the rabbit. "He says he is the king of the forest." The lion was very angry. "Take me to him!" The rabbit took him to a deep well. "He lives down there," said the rabbit. The lion looked into the well and saw his own reflection. He thought it was the other lion. He jumped in to fight it, and he never came {out}. The rabbit used his brain, not his {strength}.
+= 很久以前，一隻大獅子住在森林裡。
+= 他每天都殺很多動物當食物。
+= 動物們非常害怕。
+= 所以他們和獅子做了一個約定。
+= 每天會有一隻動物去找獅子，而獅子就不再狩獵。
+= 有一天，輪到兔子。
+= 兔子很小，但他很聰明。
+= 他走得很慢，很晚才到。
+= 獅子很生氣。
+= 「你為什麼遲到？」他吼道。
+= 「路上有另一隻獅子攔住我，」兔子說。
+= 「他說他是森林之王。」
+= 獅子非常生氣。
+= 「帶我去找他！」
+= 兔子帶他到一口深井旁。
+= 「他住在下面。」兔子說。
+= 獅子往井裡看，看到自己的倒影。
+= 他以為那是另一隻獅子。
+= 他跳進去要跟牠打架，就再也沒有出來了。
+= 兔子用的是頭腦，而不是力氣。
+c afraid / happy / brave / hungry # 獅子每天殺動物，動物們很「害怕」。
+c and / but / or / so # 一隻動物去，「而且」獅子停止狩獵：and。
+c late / early / fast / slow # 前面說兔子很晚才到：Why are you late?
+c out / in / up / down # come out：出來。
+c strength / speed / size / teeth # 用頭腦而不是「力氣」：strength。
+q What deal did the animals make with the lion? ｜ 動物們和獅子做了什麼約定？
++ One animal would go to the lion each day. ｜ 每天派一隻動物去找獅子。
+- They would leave the forest. ｜ 他們會離開森林。
+- They would bring him fruit. ｜ 他們會帶水果給他。
+- They would fight him. ｜ 他們會跟他打。
+x Each day, one animal would go to the lion.
+q Why was the rabbit late? ｜ 兔子為什麼遲到？
++ He walked slowly on purpose. ｜ 他故意走得很慢。
+- Another lion stopped him. ｜ 另一隻獅子攔住他。
+- He got lost. ｜ 他迷路了。
+- He was sleeping. ｜ 他在睡覺。
+x He walked very slowly and arrived late. 另一隻獅子是兔子編的。
+q What did the lion see in the well? ｜ 獅子在井裡看到什麼？
++ His own reflection. ｜ 他自己的倒影。
+- Another real lion. ｜ 另一隻真的獅子。
+- The rabbit. ｜ 兔子。
+- Some fish. ｜ 一些魚。
+x saw his own reflection.
+d clever=adj. 聰明的; deal=n. 約定；交易; hunting=v. 打獵（hunt）; rabbit's=n. 兔子的; arrived=v. 抵達（arrive 的過去式）; king=n. 國王; deep=adj. 深的; well=n. 井; reflection=n. 倒影; strength=n. 力氣; purpose=n. 目的；on purpose 故意地

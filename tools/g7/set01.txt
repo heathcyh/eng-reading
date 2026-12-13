@@ -1,0 +1,421 @@
+// 國一短文 set01：學校與自己
+
+@ g7-101 | My First Day of Junior High | 國中的第一天
+> Today was my first day of junior high school. I got up early and put on my new uniform. My mom {took} a picture of me before I left home.
+> My new school is much bigger than my elementary school. There are {four} floors in each building. My classroom is on the third floor. At first, I didn't know anyone in my class. Then a girl named Joy sat next to me and said hello. She was very friendly, and we talked about our {favorite} singers.
+> Our homeroom teacher, Mr. Lin, is tall and funny. He told us {to} be kind to each other. I think I will {like} my new school.
+= 今天是我上國中的第一天。
+= 我很早起床，穿上我的新制服。
+= 我出門前媽媽幫我拍了一張照片。
+= 我的新學校比我的國小大很多。
+= 每棟大樓都有四層樓。
+= 我的教室在三樓。
+= 一開始，我班上一個人都不認識。
+= 後來一個叫喬伊的女生坐在我旁邊跟我打招呼。
+= 她非常友善，我們聊了我們最喜歡的歌手。
+= 我們的導師林老師又高又好笑。
+= 他告訴我們要善待彼此。
+= 我想我會喜歡我的新學校。
+c took / take / takes / taking # 過去發生的事，用過去式 took。
+c four / fourth / forty / four's # 「有四層樓」用基數 four。
+c favorite / favor / favorites / favoring # 名詞 singers 前面用形容詞 favorite（最喜歡的）。
+c to / for / and / on # tell + 人 + to + 原形動詞：告訴某人去做某事。
+c like / likes / liked / liking # will 後面接原形動詞 like。
+q Who sat next to the writer? ｜ 誰坐在作者旁邊？
++ A girl named Joy. ｜ 一個叫喬伊的女生。
+- Mr. Lin. ｜ 林老師。
+- The writer's mom. ｜ 作者的媽媽。
+- A tall boy. ｜ 一個高個子男生。
+x a girl named Joy sat next to me and said hello.
+q Where is the writer's classroom? ｜ 作者的教室在哪裡？
++ On the third floor. ｜ 在三樓。
+- On the first floor. ｜ 在一樓。
+- On the fourth floor. ｜ 在四樓。
+- In the elementary school. ｜ 在國小裡。
+x My classroom is on the third floor.
+q How did the writer feel about the new school? ｜ 作者覺得新學校怎麼樣？
++ The writer will probably like it. ｜ 作者大概會喜歡它。
+- The writer hates it. ｜ 作者討厭它。
+- The writer thinks it is too small. ｜ 作者覺得它太小。
+- The writer wants to go back to elementary school. ｜ 作者想回到國小。
+x 最後一句 I think I will like my new school.
+d uniform=n. 制服; homeroom=n. 導師班；homeroom teacher 導師; elementary=adj. 初級的；elementary school 國小
+
+@ g7-102 | My Best Friend Kevin | 我最好的朋友凱文
+> Kevin is my best friend. We are in the same class, and we live on the same street. Every morning, we walk to school {together}.
+> Kevin is short, but he runs very fast. He is the best runner in our class. He is also good {at} math. When I have problems with my homework, he always helps me. I am good at English, so I help him {with} his English.
+> On weekends, we often play basketball in the park. Sometimes we {go} to the library and read comic books. Kevin's birthday is next Friday. I want to give him a basketball. I hope he {will} like it.
+= 凱文是我最好的朋友。
+= 我們同班，而且住在同一條街上。
+= 每天早上，我們一起走路上學。
+= 凱文個子矮，但他跑得非常快。
+= 他是我們班跑得最快的人。
+= 他數學也很好。
+= 當我的作業有問題時，他總是幫我。
+= 我英文很好，所以我幫他學英文。
+= 週末時，我們常在公園打籃球。
+= 有時候我們去圖書館看漫畫書。
+= 凱文的生日是下星期五。
+= 我想送他一顆籃球。
+= 我希望他會喜歡。
+c together / alone / again / away # 兩人「一起」走路上學。
+c at / in / on / for # be good at…：擅長…。
+c with / to / of / by # help + 人 + with + 事：幫某人做某事。
+c go / goes / going / went # 主詞 we，現在簡單式用原形 go。
+c will / is / does / was # 對未來的期望：will + 原形動詞。
+q What is Kevin good at? ｜ 凱文擅長什麼？
++ Running and math. ｜ 跑步和數學。
+- English and art. ｜ 英文和美術。
+- Swimming and music. ｜ 游泳和音樂。
+- Cooking. ｜ 烹飪。
+x He runs very fast… He is also good at math.
+q What do the two boys often do on weekends? ｜ 兩個男孩週末常做什麼？
++ They play basketball in the park. ｜ 他們在公園打籃球。
+- They go swimming. ｜ 他們去游泳。
+- They study math at school. ｜ 他們在學校讀數學。
+- They visit Kevin's grandma. ｜ 他們去探望凱文的奶奶。
+x On weekends, we often play basketball in the park.
+q What will the writer give Kevin? ｜ 作者會送凱文什麼？
++ A basketball. ｜ 一顆籃球。
+- A comic book. ｜ 一本漫畫書。
+- A birthday cake. ｜ 一個生日蛋糕。
+- A math book. ｜ 一本數學書。
+x I want to give him a basketball.
+d comic=adj. 漫畫的；comic book 漫畫書
+
+@ g7-103 | The School Club Fair | 社團博覽會
+> Last Wednesday, our school had a club fair on the playground. There were more than twenty clubs, {so} it was very crowded.
+> The dance club students danced to {loud} music. The science club showed us a small robot. It could walk and say "Hello!" The cooking club gave us free cookies. They were {delicious}.
+> I couldn't decide which club to join. My friend Amy joined the dance club because she loves dancing. I like drawing, so {finally} I chose the art club. Our first club meeting is this Friday. We are going to draw pictures of our school. I can't {wait}!
+= 上星期三，我們學校在操場舉辦了社團博覽會。
+= 有二十多個社團，所以非常擁擠。
+= 熱舞社的學生隨著大聲的音樂跳舞。
+= 科學社展示了一個小機器人給我們看。
+= 它會走路，還會說「哈囉！」
+= 烹飪社送我們免費的餅乾。
+= 它們很好吃。
+= 我無法決定要參加哪個社團。
+= 我的朋友艾咪參加了熱舞社，因為她熱愛跳舞。
+= 我喜歡畫畫，所以最後我選了美術社。
+= 我們第一次社團聚會是這個星期五。
+= 我們要畫我們學校的圖。
+= 我等不及了！
+c so / but / because / or # 社團很多，「所以」很擁擠：so。
+c loud / loudly / louder / loudest # 修飾名詞 music 用形容詞 loud。
+c delicious / terrible / angry / sleepy # 免費餅乾「很好吃」。
+c finally / never / often / slowly # 想了很久「最後」選了美術社。
+c wait / waiting / waits / waited # can't 後接原形動詞：I can't wait! 等不及了！
+q What did the cooking club give the students? ｜ 烹飪社給學生什麼？
++ Free cookies. ｜ 免費的餅乾。
+- A small robot. ｜ 一個小機器人。
+- Pictures of the school. ｜ 學校的圖畫。
+- Free drinks. ｜ 免費的飲料。
+x The cooking club gave us free cookies.
+q Why did Amy join the dance club? ｜ 艾咪為什麼參加熱舞社？
++ She loves dancing. ｜ 她熱愛跳舞。
+- She likes robots. ｜ 她喜歡機器人。
+- She wants to make cookies. ｜ 她想做餅乾。
+- Her teacher told her to. ｜ 她老師叫她參加。
+x because she loves dancing.
+q Which club did the writer join? ｜ 作者參加了哪個社團？
++ The art club. ｜ 美術社。
+- The dance club. ｜ 熱舞社。
+- The science club. ｜ 科學社。
+- The cooking club. ｜ 烹飪社。
+x finally I chose the art club.
+d fair=n. 博覽會；市集; crowded=adj. 擁擠的; robot=n. 機器人; club=n. 社團; meeting=n. 會議；聚會
+
+@ g7-104 | A Rainy Monday | 下雨的星期一
+> It rained {heavily} this morning. I took my umbrella, but my shoes and socks still got wet on the way to school.
+> When I got to school, many students were wet, too. Our teacher {turned} on the fans to dry the floor. In the first class, I felt cold and couldn't think well.
+> At lunchtime, the rain stopped and the sun came out. My friend Ben and I went to the playground, {but} it was full of water. We couldn't play ball there. So we stayed in the classroom and played a word game {instead}.
+> After school, I put my shoes in the sun. Tomorrow I will wear my old shoes and {bring} an extra pair of socks.
+= 今天早上雨下得很大。
+= 我帶了傘，但在上學途中我的鞋子和襪子還是濕了。
+= 我到學校時，很多學生也都濕了。
+= 我們老師打開電風扇把地板吹乾。
+= 第一節課時，我覺得很冷，沒辦法好好思考。
+= 午餐時間，雨停了，太陽出來了。
+= 我的朋友班和我去操場，但操場上全都是水。
+= 我們不能在那裡打球。
+= 所以我們留在教室，改玩文字遊戲。
+= 放學後，我把鞋子放在太陽下。
+= 明天我會穿我的舊鞋，並帶一雙備用的襪子。
+c heavily / heavy / heavier / heaviness # 修飾動詞 rained 用副詞 heavily（雨下得很大）。
+c turned / turns / turning / turn # 過去的事，用過去式 turned。turn on 打開。
+c but / so / because / or # 去了操場「但是」都是水：but。
+c instead / too / again / early # 不能打球，「改為」玩文字遊戲：instead。
+c bring / brings / brought / bringing # will 後接原形動詞 bring。
+q What happened to the writer's shoes? ｜ 作者的鞋子怎麼了？
++ They got wet. ｜ 它們濕了。
+- They were lost. ｜ 它們不見了。
+- They were broken. ｜ 它們壞了。
+- They got dirty in the park. ｜ 它們在公園弄髒了。
+x my shoes and socks still got wet.
+q Why didn't the students play ball at lunchtime? ｜ 學生午餐時間為什麼沒打球？
++ The playground was full of water. ｜ 操場上都是水。
+- It was still raining. ｜ 還在下雨。
+- They had a test. ｜ 他們有考試。
+- The teacher said no. ｜ 老師說不行。
+x it was full of water. We couldn't play ball there.
+q What will the writer do tomorrow? ｜ 作者明天會做什麼？
++ Bring extra socks. ｜ 帶備用的襪子。
+- Stay at home. ｜ 待在家裡。
+- Buy a new umbrella. ｜ 買一把新傘。
+- Play ball on the playground. ｜ 在操場打球。
+x bring an extra pair of socks.
+d socks=n. 襪子（複數）; fans=n. 電風扇（fan 的複數）; extra=adj. 額外的；備用的; pair=n. 一雙；一對
+
+@ g7-105 | My Morning Routine | 我的早晨例行公事
+> I get up at six thirty every morning. First, I wash my face and brush my teeth. Then I {make} my bed.
+> My mom usually makes breakfast for us. I often have eggs, toast, and a glass of milk. My dad {doesn't} eat breakfast at home. He buys a sandwich on his way to work.
+> At seven fifteen, I check my schoolbag {to} make sure I have everything. Last week I forgot my math book, and my teacher wasn't happy. Now I always check my bag {before} I leave.
+> I take the bus to school at seven thirty. It takes about twenty minutes. I am never late {for} school.
+= 我每天早上六點半起床。
+= 首先，我洗臉、刷牙。
+= 然後我整理床鋪。
+= 我媽媽通常幫我們做早餐。
+= 我常吃蛋、吐司，再喝一杯牛奶。
+= 我爸爸不在家吃早餐。
+= 他在上班途中買一個三明治。
+= 七點十五分，我檢查書包，確定東西都帶了。
+= 上星期我忘了帶數學課本，我的老師不太高興。
+= 現在我出門前一定會檢查書包。
+= 我七點半搭公車上學。
+= 大約要二十分鐘。
+= 我上學從不遲到。
+c make / do / take / have # make the bed：整理床鋪。
+c doesn't / don't / isn't / aren't # 主詞 My dad 第三人稱單數，一般動詞否定用 doesn't。
+c to / for / at / of # to + 原形動詞表示目的：為了確定…。
+c before / after / when / until # 「出門前」檢查書包：before。
+c for / to / at / in # be late for…：…遲到。
+q What does the writer do right after brushing teeth? ｜ 作者刷完牙後馬上做什麼？
++ Makes the bed. ｜ 整理床鋪。
+- Eats breakfast. ｜ 吃早餐。
+- Takes the bus. ｜ 搭公車。
+- Checks the schoolbag. ｜ 檢查書包。
+x First … brush my teeth. Then I make my bed.
+q Where does the writer's dad get breakfast? ｜ 作者的爸爸在哪裡買早餐？
++ He buys it on his way to work. ｜ 在上班途中買。
+- He eats at home. ｜ 在家吃。
+- He eats at school. ｜ 在學校吃。
+- He doesn't eat breakfast at all. ｜ 他完全不吃早餐。
+x He buys a sandwich on his way to work.
+q Why does the writer check the schoolbag every morning now? ｜ 作者現在為什麼每天早上檢查書包？
++ The writer once forgot a book. ｜ 作者曾經忘了帶課本。
+- Mom tells the writer to. ｜ 媽媽叫作者這麼做。
+- The bag is new. ｜ 書包是新的。
+- The bus is often late. ｜ 公車常常遲到。
+x Last week I forgot my math book… Now I always check my bag.
+d routine=n. 例行公事; toast=n. 吐司; schoolbag=n. 書包
+
+@ g7-106 | Our Class Fish | 我們班的魚
+> There is a fish tank in our classroom. In the tank, there {are} five small goldfish. They are orange and white. We named them after the days of the week: Monday, Tuesday, Wednesday, Thursday, and Friday.
+> Every day, two students take care {of} the fish. They give the fish food and check the water. We must not give them too much food, {or} they will get sick.
+> Last month, the tank got dirty. Our teacher and I cleaned it {together}. We moved the fish into a bowl first. It took an hour. Now the water is clean, and the fish swim {happily}.
+= 我們教室裡有一個魚缸。
+= 魚缸裡有五隻小金魚。
+= 牠們是橘色和白色的。
+= 我們用星期幾替牠們命名：星期一、星期二、星期三、星期四和星期五。
+= 每天有兩位同學照顧這些魚。
+= 他們餵魚吃東西並檢查水。
+= 我們不可以給牠們太多食物，否則牠們會生病。
+= 上個月，魚缸變髒了。
+= 我們老師和我一起清洗它。
+= 我們先把魚移到一個碗裡。
+= 花了一個小時。
+= 現在水很乾淨，魚兒快樂地游來游去。
+c are / is / be / has # There are + 複數名詞 five small goldfish。
+c of / for / with / to # take care of：照顧。
+c or / and / so / but # 祈使語氣／must 後面的 or：否則。
+c together / alone / quickly / late # 老師和我「一起」清洗。
+c happily / happy / happiness / happier # 修飾動詞 swim 用副詞 happily。
+q How many goldfish are in the tank? ｜ 魚缸裡有幾隻金魚？
++ Five. ｜ 五隻。
+- Two. ｜ 兩隻。
+- Seven. ｜ 七隻。
+- Three. ｜ 三隻。
+x there are five small goldfish.
+q Why must the students not give the fish too much food? ｜ 為什麼學生不能給魚太多食物？
++ The fish will get sick. ｜ 魚會生病。
+- The fish will get too big. ｜ 魚會長得太大。
+- The food is expensive. ｜ 飼料很貴。
+- The teacher wants to feed them. ｜ 老師想自己餵牠們。
+x or they will get sick.
+q What did they do first when they cleaned the tank? ｜ 清洗魚缸時他們先做什麼？
++ They moved the fish into a bowl. ｜ 把魚移到碗裡。
+- They bought new fish. ｜ 買新的魚。
+- They gave the fish food. ｜ 餵魚。
+- They named the fish. ｜ 替魚命名。
+x We moved the fish into a bowl first.
+d tank=n. 水箱；fish tank 魚缸; goldfish=n. 金魚; bowl=n. 碗
+
+@ g7-107 | The Lost Pencil Case | 遺失的鉛筆盒
+> Yesterday I lost my pencil case. It was blue and had a cat on it. My aunt gave it to me {for} my birthday, so I was very sad.
+> I looked for it everywhere. I looked in my desk, under my chair, and in the music room. {But} I couldn't find it. Then I went to the school office {and} asked about it.
+> This morning, a boy from another class came to my classroom. He had my pencil case in his hand! He found it {in} the library. I said, "Thank you so much!" He smiled and said, "You're welcome." I was so {happy} that I gave him my favorite candy.
+= 昨天我弄丟了我的鉛筆盒。
+= 它是藍色的，上面有一隻貓。
+= 那是阿姨送我的生日禮物，所以我很難過。
+= 我到處找它。
+= 我找了我的書桌、椅子底下，還有音樂教室。
+= 但我找不到它。
+= 然後我去學校辦公室問。
+= 今天早上，一個別班的男生來到我的教室。
+= 他手上拿著我的鉛筆盒！
+= 他在圖書館找到它的。
+= 我說：「非常謝謝你！」
+= 他笑著說：「不客氣。」
+= 我好開心，所以送給他我最喜歡的糖果。
+c for / at / in / with # for my birthday：作為生日禮物。
+c But / So / Because / Or # 到處找「但是」找不到：But。
+c and / but / or / so # 去辦公室「並且」詢問：and。
+c in / at / to / on # 在圖書館裡找到：in the library。
+c happy / sad / angry / tired # so…that…：開心到送他糖果。
+q What did the pencil case look like? ｜ 鉛筆盒長什麼樣子？
++ It was blue with a cat on it. ｜ 藍色的，上面有一隻貓。
+- It was red with a dog on it. ｜ 紅色的，上面有一隻狗。
+- It was big and black. ｜ 又大又黑。
+- It was pink with flowers. ｜ 粉紅色有花。
+x It was blue and had a cat on it.
+q Where did the boy find the pencil case? ｜ 男生在哪裡找到鉛筆盒？
++ In the library. ｜ 在圖書館。
+- In the music room. ｜ 在音樂教室。
+- Under the writer's chair. ｜ 在作者的椅子底下。
+- In the school office. ｜ 在學校辦公室。
+x He found it in the library.
+q What did the writer give the boy? ｜ 作者送那個男生什麼？
++ Candy. ｜ 糖果。
+- A pencil case. ｜ 一個鉛筆盒。
+- Some money. ｜ 一些錢。
+- A book. ｜ 一本書。
+x I gave him my favorite candy.
+d pencil=n. 鉛筆；pencil case 鉛筆盒; office=n. 辦公室; candy=n. 糖果
+
+@ g7-108 | The Breakfast Shop | 早餐店
+> There is a small breakfast shop near my school. It opens at six o'clock every morning. Mrs. Wang {runs} the shop with her son.
+> The shop sells many kinds of food, like sandwiches, rice balls, and egg pancakes. The egg pancakes are the most popular. They are hot and cheap. One {costs} only thirty dollars. The shop also sells soy milk and black tea.
+> Mrs. Wang remembers {every} student's favorite food. When I walk in, she always says, "Good morning! Egg pancake {with} cheese?" Her shop is always busy, but she is never in a bad mood. I like {going} there before school.
+= 我學校附近有一間小早餐店。
+= 它每天早上六點開門。
+= 王太太和她兒子一起經營這家店。
+= 這家店賣很多種食物，像是三明治、飯糰和蛋餅。
+= 蛋餅最受歡迎。
+= 它們熱騰騰又便宜。
+= 一份只要三十元。
+= 這家店也賣豆漿和紅茶。
+= 王太太記得每個學生最喜歡吃什麼。
+= 我一走進去，她總是說：「早安！」
+= 「起司蛋餅嗎？」
+= 她的店總是很忙，但她從不心情不好。
+= 我喜歡上學前去那裡。
+c runs / run / running / ran # 主詞 Mrs. Wang 單數，現在式 runs（經營）。
+c costs / cost / spends / takes # 東西「值、花費」多少錢用 cost；主詞 One 單數用 costs。
+c every / all / both / many # every + 單數名詞 student's。
+c with / and / or / of # 蛋餅「加」起司：with cheese。
+c going / go / goes / went # like + V-ing：喜歡做…。
+q What is the most popular food at the shop? ｜ 店裡最受歡迎的食物是什麼？
++ Egg pancakes. ｜ 蛋餅。
+- Rice balls. ｜ 飯糰。
+- Sandwiches. ｜ 三明治。
+- Soy milk. ｜ 豆漿。
+x The egg pancakes are the most popular.
+q How much is one egg pancake? ｜ 一份蛋餅多少錢？
++ Thirty dollars. ｜ 三十元。
+- Thirteen dollars. ｜ 十三元。
+- Sixty dollars. ｜ 六十元。
+- Fifty dollars. ｜ 五十元。
+x One costs only thirty dollars.
+q Which is true about Mrs. Wang? ｜ 關於王太太，何者正確？
++ She remembers what students like to eat. ｜ 她記得學生喜歡吃什麼。
+- She is often angry. ｜ 她常常生氣。
+- She opens the shop at nine. ｜ 她九點開店。
+- She runs the shop with her daughter. ｜ 她和女兒一起經營店。
+x Mrs. Wang remembers every student's favorite food.
+d pancake=n. 薄煎餅；egg pancake 蛋餅; soy=n. 黃豆；soy milk 豆漿; mood=n. 心情; popular=adj. 受歡迎的
+
+@ g7-109 | Dad's Day Off | 爸爸的休假日
+> My dad works very hard. He is a nurse at a big hospital. He often works at night, so he {is} usually tired.
+> Last Sunday was his day off. He didn't go to work, and he didn't sleep {all} day. He took my sister and me to the park. We flew a kite there. The wind was strong, so the kite went very {high}.
+> In the afternoon, we went to a noodle shop. Dad ordered beef noodles for all of us. Then we went home and watched a movie together. It was a {great} day. I hope Dad can have more days off, {because} I like spending time with him.
+= 我爸爸工作非常辛苦。
+= 他是一家大醫院的護理師。
+= 他常上夜班，所以通常很累。
+= 上星期日是他的休假日。
+= 他沒去上班，也沒有睡一整天。
+= 他帶我妹妹和我去公園。
+= 我們在那裡放風箏。
+= 風很強，所以風箏飛得很高。
+= 下午，我們去了一家麵店。
+= 爸爸幫我們全部的人點了牛肉麵。
+= 然後我們回家一起看電影。
+= 那是很棒的一天。
+= 我希望爸爸能有更多休假，因為我喜歡和他相處。
+c is / are / does / be # 主詞 he，後接形容詞 tired，用 be 動詞 is。
+c all / every / each / whole # all day：一整天。
+c high / tall / long / big # 風箏飛得很高：go high。
+c great / bad / boring / terrible # 前文都是快樂的事，所以是很棒的一天。
+c because / but / so / or # 後面是原因：because。
+q What is the writer's dad's job? ｜ 作者爸爸的工作是什麼？
++ A nurse. ｜ 護理師。
+- A doctor. ｜ 醫生。
+- A cook. ｜ 廚師。
+- A bus driver. ｜ 公車司機。
+x He is a nurse at a big hospital.
+q What did they do in the park? ｜ 他們在公園做什麼？
++ They flew a kite. ｜ 放風箏。
+- They rode bikes. ｜ 騎腳踏車。
+- They had a picnic. ｜ 野餐。
+- They played basketball. ｜ 打籃球。
+x We flew a kite there.
+q Why is the dad usually tired? ｜ 爸爸為什麼通常很累？
++ He often works at night. ｜ 他常上夜班。
+- He sleeps all day. ｜ 他整天睡覺。
+- He goes to the park every day. ｜ 他每天去公園。
+- He watches too many movies. ｜ 他看太多電影。
+x He often works at night, so he is usually tired.
+d nurse=n. 護理師; hospital=n. 醫院; kite=n. 風箏; flew=v. 飛（fly 的過去式）; ordered=v. 點餐（order 的過去式）; noodle=n. 麵
+
+@ g7-110 | A Note from Mom | 媽媽留的紙條
+> Dear Lily,
+> I have to work late today, so I won't be home {until} eight o'clock. Your dinner is in the fridge. Please {heat} it up in the microwave for two minutes.
+> After dinner, please wash the dishes and take out the trash. Don't forget to feed the cat. Her food is {on} the kitchen table.
+> Please finish your homework before you {watch} TV. If you need help, you can call me or Grandma. Don't open the door for {strangers}.
+> Love,
+> Mom
+= 親愛的莉莉：
+= 我今天得加班，所以要到八點才會回家。
+= 你的晚餐在冰箱裡。
+= 請用微波爐加熱兩分鐘。
+= 晚餐後，請洗碗並把垃圾拿出去。
+= 別忘了餵貓。
+= 牠的食物在廚房桌上。
+= 請在看電視前寫完作業。
+= 如果需要幫忙，可以打電話給我或奶奶。
+= 不要幫陌生人開門。
+= 愛你的
+= 媽媽
+c until / since / for / during # not…until…：直到…才…。
+c heat / heats / heating / to heat # 祈使句 Please + 原形動詞 heat。
+c on / in / under / at # 在桌上：on the table。
+c watch / watches / watching / watched # before + 子句，主詞 you，現在式 watch。
+c strangers / friends / teachers / family # 安全提醒：不要幫「陌生人」開門。
+q When will Mom get home? ｜ 媽媽幾點會到家？
++ At eight o'clock. ｜ 八點。
+- At two o'clock. ｜ 兩點。
+- At six o'clock. ｜ 六點。
+- Tomorrow morning. ｜ 明天早上。
+x I won't be home until eight o'clock.
+q Which is NOT one of Lily's jobs today? ｜ 何者「不是」莉莉今天要做的事？
++ Cook dinner. ｜ 煮晚餐。
+- Wash the dishes. ｜ 洗碗。
+- Feed the cat. ｜ 餵貓。
+- Take out the trash. ｜ 倒垃圾。
+x 晚餐已經在冰箱，只要加熱，不用煮。
+q Who can Lily call if she needs help? ｜ 莉莉需要幫忙時可以打給誰？
++ Mom or Grandma. ｜ 媽媽或奶奶。
+- Her teacher. ｜ 她的老師。
+- Her neighbor. ｜ 她的鄰居。
+- Her classmates. ｜ 她的同學。
+x you can call me or Grandma.
+d fridge=n. 冰箱; microwave=n. 微波爐; heat=v. 加熱; trash=n. 垃圾; dishes=n. 碗盤（dish 的複數）; strangers=n. 陌生人（複數）; feed=v. 餵

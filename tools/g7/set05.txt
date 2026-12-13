@@ -1,0 +1,422 @@
+// 國一短文 set05：節慶與台灣
+
+@ g7-141 | Chinese New Year | 農曆新年
+> Chinese New Year is the most important holiday in Taiwan. Before the holiday, people clean their houses and put up red spring couplets {on} their doors.
+> On New Year's Eve, families get together and have a big dinner. We usually eat fish {because} the Chinese word for fish sounds like "extra." It means we will have more than enough next year.
+> After dinner, children get red envelopes {from} their parents and grandparents. There is money in them. Many people stay up late {on} that night. On the first day of the new year, people visit temples and wish {for} good luck. It is a happy time for everyone.
+= 農曆新年是台灣最重要的節日。
+= 過節前，人們打掃房子，並在門上貼紅色的春聯。
+= 除夕夜，家人團聚吃一頓豐盛的晚餐。
+= 我們通常吃魚，因為「魚」的中文聽起來像「餘」。
+= 它的意思是明年會有多餘的。
+= 晚餐後，孩子們從父母和祖父母那裡拿到紅包。
+= 裡面有錢。
+= 很多人那天晚上會熬夜。
+= 新年第一天，人們去廟裡祈求好運。
+= 對每個人來說，這都是快樂的時光。
+c on / in / at / under # 貼在門「上」：on their doors。
+c because / so / but / or # 後面說明吃魚的原因：because。
+c from / to / for / with # get … from + 人：從某人那裡得到。
+c on / in / at / by # 特定的晚上：on that night。
+c for / to / with / at # wish for…：祈求…。
+q What do people put on their doors before the holiday? ｜ 過節前人們在門上貼什麼？
++ Red spring couplets. ｜ 紅色的春聯。
+- Red envelopes. ｜ 紅包。
+- Pictures of fish. ｜ 魚的圖片。
+- Lanterns. ｜ 燈籠。
+x put up red spring couplets on their doors.
+q Why do people eat fish on New Year's Eve? ｜ 人們為什麼在除夕吃魚？
++ The word sounds like "extra." ｜ 這個字聽起來像「餘」。
+- Fish is cheap. ｜ 魚很便宜。
+- Children love fish. ｜ 孩子喜歡吃魚。
+- It is easy to cook. ｜ 它很好煮。
+x the Chinese word for fish sounds like "extra."
+q What do people do on the first day of the new year? ｜ 新年第一天人們做什麼？
++ Visit temples. ｜ 去廟裡。
+- Clean their houses. ｜ 打掃房子。
+- Go back to work. ｜ 回去上班。
+- Go to school. ｜ 去上學。
+x On the first day of the new year, people visit temples.
+d holiday=n. 節日；假日; couplets=n. 對聯（複數）；spring couplets 春聯; eve=n. 前夕；New Year's Eve 除夕; envelopes=n. 信封（複數）；red envelopes 紅包; temples=n. 廟（複數）; luck=n. 運氣; enough=adj. 足夠的
+
+@ g7-142 | The Dragon Boat Festival | 端午節
+> The Dragon Boat Festival is on the fifth day of the fifth month of the lunar calendar. It is {usually} in June.
+> On this day, people eat rice dumplings. They are made of sticky rice, meat, and other things. People wrap {them} in bamboo leaves. My grandma makes the best rice dumplings in the world.
+> The most exciting part of the festival is the dragon boat race. Each boat has about twenty people. They row {together} while a drummer hits a big drum. Thousands of people {watch} the races by the river.
+> There is also a fun game. At noon, people try to make an egg stand {on} its end. They say it brings good luck.
+= 端午節在農曆五月初五。
+= 它通常在六月。
+= 這一天，人們吃粽子。
+= 粽子是用糯米、肉和其他東西做的。
+= 人們用竹葉把它們包起來。
+= 我奶奶做的粽子是全世界最好吃的。
+= 這個節日最刺激的部分是龍舟比賽。
+= 每艘船大約有二十個人。
+= 他們一起划船，同時一位鼓手敲著大鼓。
+= 成千上萬的人在河邊觀看比賽。
+= 還有一個有趣的遊戲。
+= 中午時，人們試著讓一顆蛋立起來。
+= 據說這會帶來好運。
+c usually / never / always / once # 農曆日期每年不同，「通常」在六月。
+c them / it / they / their # 代替 rice dumplings 當受詞：them。
+c together / alone / slowly / quietly # 二十人「一起」划：together。
+c watch / watches / watching / watched # 主詞 Thousands of people 複數，現在式 watch。
+c on / in / at / by # stand on its end：立在尾端上。
+q When is the Dragon Boat Festival usually? ｜ 端午節通常在什麼時候？
++ In June. ｜ 六月。
+- In May. ｜ 五月。
+- In January. ｜ 一月。
+- In September. ｜ 九月。
+x It is usually in June.
+q What are rice dumplings wrapped in? ｜ 粽子用什麼包？
++ Bamboo leaves. ｜ 竹葉。
+- Paper. ｜ 紙。
+- Plastic bags. ｜ 塑膠袋。
+- Banana leaves. ｜ 香蕉葉。
+x People wrap them in bamboo leaves.
+q What do people try to do with an egg at noon? ｜ 中午時人們試著用蛋做什麼？
++ Make it stand. ｜ 讓它立起來。
+- Eat it. ｜ 吃掉它。
+- Throw it into the river. ｜ 把它丟進河裡。
+- Paint it red. ｜ 把它塗成紅色。
+x people try to make an egg stand on its end.
+d dragon=n. 龍; festival=n. 節日; lunar=adj. 陰曆的；lunar calendar 農曆; calendar=n. 曆法；日曆; sticky=adj. 黏的；sticky rice 糯米; wrap=v. 包；裹; bamboo=n. 竹子; leaves=n. 葉子（leaf 的複數）; race=n. 比賽; row=v. 划船; drummer=n. 鼓手; drum=n. 鼓
+
+@ g7-143 | Moon Festival Barbecue | 中秋烤肉
+> In Taiwan, many families have a barbecue {on} the Moon Festival. This year, my family had a barbecue on our roof with our neighbors.
+> Dad was in charge of the fire. He cooked corn, sausages, and chicken wings. Mom {cut} pomelos and served mooncakes. My friend Sam and I made funny hats {from} pomelo skin.
+> At about eight o'clock, the full moon came out. It was big and bright. Grandma told us the story of Chang'e, a woman {who} flew to the moon long ago. We looked up at the moon and tried to find her. We ate and talked {until} late at night. It was a warm and happy evening.
+= 在台灣，很多家庭在中秋節烤肉。
+= 今年，我們家和鄰居在我們的屋頂上烤肉。
+= 爸爸負責顧火。
+= 他烤了玉米、香腸和雞翅。
+= 媽媽切柚子，並端上月餅。
+= 我的朋友山姆和我用柚子皮做了好笑的帽子。
+= 大約八點時，滿月出來了。
+= 它又大又亮。
+= 奶奶告訴我們嫦娥的故事，她是很久以前飛到月亮上的女子。
+= 我們抬頭看月亮，試著找到她。
+= 我們邊吃邊聊到深夜。
+= 那是一個溫暖又快樂的夜晚。
+c on / in / at / for # 特定節日當天：on the Moon Festival。
+c cut / cuts / cutting / to cut # 過去式 cut（cut 三態同形），和 served 並列。
+c from / with / by / of # make … from…：用…做成。
+c who / which / what / where # 關係代名詞修飾人 a woman：who。
+c until / since / before / from # 聊「到」深夜：until。
+q Where did the family have the barbecue? ｜ 這家人在哪裡烤肉？
++ On the roof. ｜ 在屋頂上。
+- In the park. ｜ 在公園。
+- By the river. ｜ 在河邊。
+- In the living room. ｜ 在客廳。
+x my family had a barbecue on our roof.
+q What did the children make from pomelo skin? ｜ 孩子們用柚子皮做什麼？
++ Funny hats. ｜ 好笑的帽子。
+- Small boats. ｜ 小船。
+- Lanterns. ｜ 燈籠。
+- Masks. ｜ 面具。
+x My friend Sam and I made funny hats from pomelo skin.
+q Who told the story of Chang'e? ｜ 誰講了嫦娥的故事？
++ Grandma. ｜ 奶奶。
+- Dad. ｜ 爸爸。
+- Sam. ｜ 山姆。
+- A neighbor. ｜ 一位鄰居。
+x Grandma told us the story of Chang'e.
+d barbecue=n. 烤肉; roof=n. 屋頂; charge=n. 負責；in charge of 負責…; sausages=n. 香腸（複數）; wings=n. 翅膀（複數）；chicken wings 雞翅; served=v. 端上（serve 的過去式）; mooncakes=n. 月餅（複數）; chang'e=n. 嫦娥
+
+@ g7-144 | The Lantern Festival | 元宵節
+> The Lantern Festival comes fifteen days {after} Chinese New Year. It is the last day of the New Year holidays.
+> On this night, people eat sweet rice balls called tangyuan. They are round, {like} the full moon. They mean that the family is together. My favorite tangyuan have black sesame inside.
+> People also go out to see lanterns. Long ago, lanterns {were} made of paper and had candles inside. Today, many lanterns use LED lights. They come in all shapes, like animals and cartoon characters. In Pingxi, people write their wishes on sky lanterns and let them fly {into} the sky. It is a beautiful sight, but some people worry that the lanterns are bad {for} the environment.
+= 元宵節在農曆新年後十五天。
+= 它是新年假期的最後一天。
+= 這天晚上，人們吃叫做湯圓的甜糯米球。
+= 它們是圓的，就像滿月一樣。
+= 它們代表家人團圓。
+= 我最喜歡的湯圓是黑芝麻內餡的。
+= 人們也會出門看燈籠。
+= 很久以前，燈籠是用紙做的，裡面有蠟燭。
+= 現在，很多燈籠使用 LED 燈。
+= 它們有各種形狀，像是動物和卡通人物。
+= 在平溪，人們把願望寫在天燈上，讓它們飛上天空。
+= 那是很美的景象，但有些人擔心天燈對環境不好。
+c after / before / during / since # 新年「之後」十五天：after。
+c like / as / for / to # 像滿月一樣：like the full moon。
+c were / was / are / did # 被動語態，主詞 lanterns 複數、過去：were made。
+c into / onto / out / off # 飛「進」天空：into the sky。
+c for / to / with / at # be bad for…：對…不好。
+q What do tangyuan look like? ｜ 湯圓看起來像什麼？
++ The full moon. ｜ 滿月。
+- A lantern. ｜ 燈籠。
+- A fish. ｜ 一條魚。
+- A star. ｜ 星星。
+x They are round, like the full moon.
+q What did old lanterns have inside? ｜ 以前的燈籠裡面有什麼？
++ Candles. ｜ 蠟燭。
+- LED lights. ｜ LED 燈。
+- Money. ｜ 錢。
+- Wishes. ｜ 願望。
+x lanterns were made of paper and had candles inside.
+q What do some people worry about? ｜ 有些人擔心什麼？
++ Sky lanterns are bad for the environment. ｜ 天燈對環境不好。
+- Tangyuan are too sweet. ｜ 湯圓太甜。
+- There are too many people. ｜ 人太多。
+- The holiday is too short. ｜ 假期太短。
+x some people worry that the lanterns are bad for the environment.
+d lantern=n. 燈籠; lanterns=n. 燈籠（複數）; tangyuan=n. 湯圓; round=adj. 圓的; sesame=n. 芝麻; candles=n. 蠟燭（複數）; shapes=n. 形狀（複數）; characters=n. 角色（複數）; pingxi=n. 平溪; wishes=n. 願望（複數）; sight=n. 景象; environment=n. 環境; led=n. LED 發光二極體
+
+@ g7-145 | A Trip to Jiufen | 九份之旅
+> Jiufen is a small mountain town in New Taipei City. Long ago, it was a gold mining town. Many people {lived} there to look for gold.
+> Today, Jiufen is famous for its old streets and teahouses. Last weekend, my family took a bus there. The streets were narrow and crowded, but there {were} many interesting shops. We tried taro balls. They were soft, chewy, and sweet.
+> Then we went to a teahouse on the hill. From the window, we could {see} the ocean. When it got dark, red lanterns lit up the streets. It was like a scene {from} a movie. I took many photos. I want to come back {again} someday.
+= 九份是新北市的一個山城。
+= 很久以前，它是一個採金礦的小鎮。
+= 很多人住在那裡找黃金。
+= 現在，九份以老街和茶館聞名。
+= 上週末，我們家搭公車去那裡。
+= 街道又窄又擁擠，但有很多有趣的店。
+= 我們吃了芋圓。
+= 它們又軟、又有嚼勁、又甜。
+= 然後我們去山丘上的一間茶館。
+= 從窗戶我們可以看到海。
+= 天黑時，紅燈籠照亮了街道。
+= 就像電影裡的場景一樣。
+= 我拍了很多照片。
+= 我希望有一天能再來。
+c lived / live / lives / living # Long ago 過去式 lived。
+c were / was / is / are # there + be + 複數 many shops，過去用 were。
+c see / saw / seeing / sees # could + 原形動詞 see。
+c from / of / on / at # 電影「裡的」場景：a scene from a movie。
+c again / ago / yet / still # come back again：再來一次。
+q What was Jiufen long ago? ｜ 九份以前是什麼？
++ A gold mining town. ｜ 採金礦的小鎮。
+- A fishing village. ｜ 漁村。
+- A big city. ｜ 大城市。
+- A tea farm. ｜ 茶園。
+x Long ago, it was a gold mining town.
+q How did the family get to Jiufen? ｜ 這家人怎麼去九份？
++ By bus. ｜ 搭公車。
+- By train. ｜ 搭火車。
+- By car. ｜ 開車。
+- On foot. ｜ 走路。
+x my family took a bus there.
+q What could they see from the teahouse window? ｜ 從茶館窗戶他們可以看到什麼？
++ The ocean. ｜ 海。
+- A gold mine. ｜ 金礦。
+- Taipei 101. ｜ 台北一〇一。
+- A movie. ｜ 電影。
+x From the window, we could see the ocean.
+d jiufen=n. 九份; gold=n. 黃金; mining=n. 採礦; teahouses=n. 茶館（複數）; teahouse=n. 茶館; narrow=adj. 窄的; taro=n. 芋頭；taro balls 芋圓; ocean=n. 海洋; lit=v. 點亮（light 的過去式）; scene=n. 場景; hill=n. 小山
+
+@ g7-146 | Sun Moon Lake | 日月潭
+> Sun Moon Lake is the largest lake in Taiwan. It is in Nantou. One part of the lake is round {like} the sun, and the other part is long like the moon. That is {how} it got its name.
+> There are many ways to enjoy the lake. You can take a boat {across} the lake. You can ride a bike on the path around it. You can also take a cable car up the mountain. From the cable car, you can see the whole lake.
+> The Thao people live near the lake. They have their own language and culture. Every year, many visitors come to learn {about} their culture. If you go to Sun Moon Lake, don't forget {to} try the black tea. It is famous all over Taiwan.
+= 日月潭是台灣最大的湖。
+= 它在南投。
+= 湖的一部分像太陽一樣圓，另一部分像月亮一樣長。
+= 這就是它名字的由來。
+= 有很多方式可以享受這個湖。
+= 你可以搭船橫越湖面。
+= 你可以在環湖步道上騎腳踏車。
+= 你也可以搭纜車上山。
+= 從纜車上，你可以看到整個湖。
+= 邵族人住在湖的附近。
+= 他們有自己的語言和文化。
+= 每年都有很多遊客來學習他們的文化。
+= 如果你去日月潭，別忘了試試紅茶。
+= 它在全台灣都很有名。
+c like / as / for / with # 像太陽一樣圓：like the sun。
+c how / what / why / where # That is how…：這就是…的方式／由來。
+c across / through / along / between # 搭船橫越湖面：across the lake。
+c about / of / for / with # learn about…：學習關於…。
+c to / for / and / of # don't forget to + 原形動詞：別忘了要去做。
+q Where is Sun Moon Lake? ｜ 日月潭在哪裡？
++ In Nantou. ｜ 在南投。
+- In Taipei. ｜ 在台北。
+- In Kaohsiung. ｜ 在高雄。
+- In Yilan. ｜ 在宜蘭。
+x It is in Nantou.
+q How can you see the whole lake? ｜ 怎麼樣可以看到整個湖？
++ From the cable car. ｜ 從纜車上。
+- From a boat. ｜ 從船上。
+- From a bike. ｜ 從腳踏車上。
+- From a tea shop. ｜ 從茶店。
+x From the cable car, you can see the whole lake.
+q What is the lake area famous for? ｜ 這個湖的地區以什麼聞名？
++ Black tea. ｜ 紅茶。
+- Bubble tea. ｜ 珍珠奶茶。
+- Coffee. ｜ 咖啡。
+- Green tea. ｜ 綠茶。
+x don't forget to try the black tea. It is famous all over Taiwan.
+d largest=adj. 最大的（large 的最高級）; nantou=n. 南投; cable=n. 纜繩；cable car 纜車; thao=n. 邵族; language=n. 語言; culture=n. 文化; whole=adj. 整個的
+
+@ g7-147 | Tomb Sweeping Day | 清明節
+> Tomb Sweeping Day is in early April. On this day, Taiwanese people visit their family members' tombs {to} remember them.
+> Last year, my family went to my great-grandfather's tomb in the mountains. We left early in the morning {because} the traffic is always bad on this holiday. When we got there, we cleaned the tomb and pulled out the weeds. Then we put flowers and food in front of {it}.
+> My dad told me stories about my great-grandfather. He was a farmer, and he worked very hard {to} take care of his family. I never met him, but I felt close to him after hearing the stories. On this holiday, many families also eat spring rolls. They are thin and full {of} vegetables.
+= 清明節在四月初。
+= 這一天，台灣人去家人的墳墓祭拜，來紀念他們。
+= 去年，我們家去山上我曾祖父的墳墓。
+= 我們一大早就出發，因為這個節日的交通總是很糟。
+= 我們到了之後，清掃墳墓並拔掉雜草。
+= 然後我們在墳前擺上花和食物。
+= 我爸爸告訴我關於曾祖父的故事。
+= 他是一位農夫，為了照顧家人非常努力工作。
+= 我從沒見過他，但聽完故事後，我覺得和他很親近。
+= 在這個節日，很多家庭也吃潤餅。
+= 它們很薄，裡面包滿了蔬菜。
+c to / for / and / with # to + 原形動詞表目的：為了紀念他們。
+c because / so / but / or # 後面說明一早出發的原因：because。
+c it / them / its / they # 代替 the tomb：it。
+c to / for / and / of # to + 原形動詞表目的：為了照顧家人。
+c of / with / in / for # be full of…：充滿…。
+q When is Tomb Sweeping Day? ｜ 清明節是什麼時候？
++ In early April. ｜ 四月初。
+- In late May. ｜ 五月底。
+- In early January. ｜ 一月初。
+- In September. ｜ 九月。
+x Tomb Sweeping Day is in early April.
+q Why did the family leave early? ｜ 這家人為什麼很早出發？
++ The traffic is bad on this holiday. ｜ 這個節日交通很糟。
+- It was too hot later. ｜ 晚一點會太熱。
+- The tomb is near their home. ｜ 墳墓在他們家附近。
+- They wanted to eat breakfast there. ｜ 他們想在那裡吃早餐。
+x because the traffic is always bad on this holiday.
+q What was the great-grandfather's job? ｜ 曾祖父的工作是什麼？
++ A farmer. ｜ 農夫。
+- A teacher. ｜ 老師。
+- A doctor. ｜ 醫生。
+- A fisherman. ｜ 漁夫。
+x He was a farmer.
+d tomb=n. 墳墓; tombs=n. 墳墓（複數）; sweeping=n. 打掃；Tomb Sweeping Day 清明節; remember=v. 記得；紀念; great-grandfather's=n. 曾祖父的; great-grandfather=n. 曾祖父; traffic=n. 交通; farmer=n. 農夫; rolls=n. 捲（複數）；spring rolls 潤餅；春捲; thin=adj. 薄的
+
+@ g7-148 | Christmas at School | 學校的聖誕節
+> Christmas is not a holiday in Taiwan, but many schools {celebrate} it. At my school, our English teacher, Ms. Brown, planned a Christmas party for our class.
+> We decorated the classroom with stars and lights. There was a small Christmas tree {in} the corner. Ms. Brown taught us to sing Christmas songs. She also told us {how} people celebrate Christmas in her country, Canada.
+> Everyone brought a small gift that cost {less} than one hundred dollars. We put the gifts in a big box. Then each person took one gift from the box. I got a pair of warm socks with reindeer on them. I loved them! At the end of the party, Ms. Brown gave each of us a candy cane. It was the {best} English class of the year.
+= 聖誕節在台灣不是假日，但很多學校會慶祝。
+= 在我的學校，我們的英文老師布朗老師為我們班計畫了一場聖誕派對。
+= 我們用星星和燈裝飾教室。
+= 角落裡有一棵小聖誕樹。
+= 布朗老師教我們唱聖誕歌。
+= 她也告訴我們在她的國家加拿大，人們怎麼慶祝聖誕節。
+= 每個人都帶了一份不超過一百元的小禮物。
+= 我們把禮物放進一個大箱子裡。
+= 然後每個人從箱子裡拿一份禮物。
+= 我拿到一雙上面有麋鹿的保暖襪子。
+= 我好喜歡！
+= 派對最後，布朗老師給我們每人一根拐杖糖。
+= 那是一整年最棒的英文課。
+c celebrate / celebrates / celebrated / celebrating # 主詞 many schools 複數，現在式 celebrate。
+c in / on / at / under # 在角落裡：in the corner。
+c how / what / where / who # 告訴我們人們「如何」慶祝：how。
+c less / more / fewer / little # cost less than…：花費少於…（不超過）。
+c best / better / good / well # the best + 名詞：最棒的。
+q Who planned the Christmas party? ｜ 誰計畫了聖誕派對？
++ The English teacher. ｜ 英文老師。
+- The principal. ｜ 校長。
+- The students. ｜ 學生們。
+- The writer's mom. ｜ 作者的媽媽。
+x our English teacher, Ms. Brown, planned a Christmas party.
+q How much could each gift cost? ｜ 每份禮物可以花多少錢？
++ Less than one hundred dollars. ｜ 少於一百元。
+- More than one hundred dollars. ｜ 多於一百元。
+- Exactly fifty dollars. ｜ 剛好五十元。
+- Any price. ｜ 多少都可以。
+x a small gift that cost less than one hundred dollars.
+q What gift did the writer get? ｜ 作者拿到什麼禮物？
++ Socks. ｜ 襪子。
+- A candy cane. ｜ 拐杖糖。
+- A Christmas tree. ｜ 聖誕樹。
+- A book. ｜ 一本書。
+x I got a pair of warm socks with reindeer on them.
+d christmas=n. 聖誕節; celebrate=v. 慶祝; gift=n. 禮物; gifts=n. 禮物（複數）; reindeer=n. 麋鹿; cane=n. 手杖；candy cane 拐杖糖; stars=n. 星星（複數）
+
+@ g7-149 | A Halloween Party | 萬聖節派對
+> Halloween is on October 31. In Western countries, children wear costumes and go from house to house. They say "Trick or treat!" and get candy.
+> Our English club had a Halloween party this year. Everyone {had} to wear a costume. I dressed up as a vampire. My friend Ruby was a witch with a tall black hat. Our teacher came as a pumpkin. He looked {so} funny that we couldn't stop laughing.
+> We made jack-o'-lanterns {out} of paper. Then we played games. In one game, we had to pick up apples from a bowl of water {without} using our hands. My face got all wet! At the end, the teacher gave a prize for the best costume. Ruby won it. Her costume was {scarier} than everyone else's.
+= 萬聖節在十月三十一日。
+= 在西方國家，孩子們穿上服裝挨家挨戶地拜訪。
+= 他們說「不給糖就搗蛋！」，然後拿到糖果。
+= 我們的英語社今年辦了一場萬聖節派對。
+= 每個人都必須穿上服裝。
+= 我打扮成吸血鬼。
+= 我的朋友露比是戴著高高黑帽子的女巫。
+= 我們的老師扮成南瓜。
+= 他看起來好好笑，我們笑個不停。
+= 我們用紙做了南瓜燈籠。
+= 然後我們玩遊戲。
+= 其中一個遊戲，我們必須不用手從一碗水裡咬起蘋果。
+= 我的臉全濕了！
+= 最後，老師頒發最佳服裝獎。
+= 露比得獎了。
+= 她的服裝比其他人的都可怕。
+c had / has / have / having # 過去式：had to 必須。
+c so / such / too / very # so … that…：如此…以致於…。
+c out / from / off / by # make … out of…：用…做成。
+c without / with / by / for # without + V-ing：不用…。
+c scarier / scary / scariest / more scary # 有 than，用比較級 scarier。
+q What do children say on Halloween? ｜ 萬聖節時孩子們說什麼？
++ "Trick or treat!" ｜ 「不給糖就搗蛋！」
+- "Happy New Year!" ｜ 「新年快樂！」
+- "Merry Christmas!" ｜ 「聖誕快樂！」
+- "Thank you!" ｜ 「謝謝！」
+x They say "Trick or treat!" and get candy.
+q What was the teacher's costume? ｜ 老師扮成什麼？
++ A pumpkin. ｜ 南瓜。
+- A vampire. ｜ 吸血鬼。
+- A witch. ｜ 女巫。
+- A ghost. ｜ 鬼。
+x Our teacher came as a pumpkin.
+q Why did the writer's face get wet? ｜ 作者的臉為什麼濕了？
++ The writer picked up apples from water without hands. ｜ 作者不用手從水裡咬蘋果。
+- It was raining. ｜ 下雨了。
+- The writer was crying. ｜ 作者在哭。
+- Ruby threw water at the writer. ｜ 露比向作者潑水。
+x we had to pick up apples from a bowl of water without using our hands.
+d halloween=n. 萬聖節; western=adj. 西方的; costumes=n. 服裝（複數）; costume=n. 服裝; trick=n. 惡作劇; treat=n. 款待；Trick or treat 不給糖就搗蛋; dressed=v. 穿著；dress up as 打扮成; vampire=n. 吸血鬼; witch=n. 女巫; pumpkin=n. 南瓜; jack-o'-lanterns=n. 南瓜燈籠（複數）; else's=adj. 其他人的
+
+@ g7-150 | A Card for Teacher's Day | 教師節卡片
+> Teacher's Day in Taiwan is on September 28. It is also Confucius's birthday. Confucius was a great teacher {in} ancient China.
+> This year, our class made a big card for our homeroom teacher, Ms. Chang. Every student wrote a short message {on} it. Some students wrote "Thank you for being so patient." Others wrote "You make math {interesting}!"
+> I wrote, "Thank you for believing in me." Last semester, I was very bad at math, and I almost {gave} up. Ms. Chang stayed after school and helped me every Tuesday. Now I am much better at it.
+> When we gave Ms. Chang the card, she read every message. Then she smiled, but there were tears in her eyes. She said it was the {best} gift she had ever received.
+= 台灣的教師節在九月二十八日。
+= 它也是孔子的生日。
+= 孔子是中國古代一位偉大的老師。
+= 今年，我們班為我們的導師張老師做了一張大卡片。
+= 每位學生都在上面寫了一段短短的話。
+= 有些學生寫「謝謝您這麼有耐心」。
+= 其他人寫「您讓數學變得很有趣！」
+= 我寫：「謝謝您相信我。」
+= 上學期，我的數學非常差，我差點就放棄了。
+= 張老師每星期二放學後都留下來幫我。
+= 現在我的數學好多了。
+= 我們把卡片交給張老師時，她讀了每一段話。
+= 然後她笑了，但眼裡有淚水。
+= 她說這是她收過最好的禮物。
+c in / on / at / for # 在古代中國：in ancient China。
+c on / in / at / by # 寫在卡片上：on it。
+c interesting / interested / interest / interests # make + 受詞 + 形容詞；事物「令人感興趣」用 -ing。
+c gave / give / given / giving # 過去式：gave up 放棄。
+c best / better / good / well # the best + 名詞：最好的。
+q Whose birthday is on Teacher's Day? ｜ 教師節是誰的生日？
++ Confucius's. ｜ 孔子的。
+- Ms. Chang's. ｜ 張老師的。
+- The writer's. ｜ 作者的。
+- The principal's. ｜ 校長的。
+x It is also Confucius's birthday.
+q How did Ms. Chang help the writer? ｜ 張老師怎麼幫助作者？
++ She helped with math after school. ｜ 放學後幫作者補數學。
+- She gave the writer a new book. ｜ 她給作者一本新書。
+- She called the writer's parents. ｜ 她打電話給作者的父母。
+- She let the writer skip tests. ｜ 她讓作者不用考試。
+x Ms. Chang stayed after school and helped me every Tuesday.
+q How did Ms. Chang feel when she read the card? ｜ 張老師讀卡片時覺得怎麼樣？
++ Moved and happy. ｜ 感動又開心。
+- Angry. ｜ 生氣。
+- Bored. ｜ 無聊。
+- Worried. ｜ 擔心。
+x she smiled, but there were tears in her eyes.
+d confucius's=n. 孔子的; confucius=n. 孔子; ancient=adj. 古代的; message=n. 訊息；留言; believing=v. 相信（believe）; semester=n. 學期; tears=n. 眼淚（複數）; received=v. 收到（receive 的過去式）
