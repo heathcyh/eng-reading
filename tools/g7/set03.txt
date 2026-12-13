@@ -1,427 +1,373 @@
-// 國一短文 set03：食物與購物
+// 國一短文（簡單版）set03：食物與購物
 
 @ g7-121 | Night Market Fun | 逛夜市
-> Taiwan is famous for its night markets. Last Saturday night, my cousin Mia came from the U.S., and I took her to Shilin Night Market. It was very crowded, but Mia {loved} it.
-> First, we tried stinky tofu. Mia didn't want to eat it {because} of the smell. But after one bite, she said it tasted good! Then we had big fried chicken, oyster omelets, and bubble tea.
-> After eating, we played some games. Mia won a small toy bear. We walked around for three hours. At eleven o'clock, we {were} full and tired. Mia said, "I want to come back {again}!" I think night markets are the best place to {show} visitors Taiwanese food.
-= 台灣以夜市聞名。
-= 上星期六晚上，我的表妹米亞從美國來，我帶她去士林夜市。
-= 那裡非常擁擠，但米亞超喜歡。
-= 首先，我們試吃臭豆腐。
-= 米亞因為那個味道不想吃。
-= 但吃了一口後，她說很好吃！
-= 然後我們吃了大雞排、蚵仔煎，還喝了珍珠奶茶。
-= 吃完後，我們玩了一些遊戲。
-= 米亞贏了一隻小玩具熊。
-= 我們逛了三個小時。
-= 十一點時，我們又飽又累。
-= 米亞說：「我想再來一次！」
-= 我認為夜市是向訪客介紹台灣美食最好的地方。
-c loved / love / loves / loving # 過去的事：loved。
-c because / so / but / and # because of + 名詞：因為…。
-c were / was / are / did # 主詞 we，過去式 were + 形容詞 full。
-c again / ago / yet / never # come back again：再來一次。
-c show / shows / showing / showed # to + 原形動詞：to show。
-q Who is Mia? ｜ 米亞是誰？
-+ The writer's cousin. ｜ 作者的表親。
-- The writer's sister. ｜ 作者的姊妹。
-- A classmate. ｜ 同學。
-- A teacher from the U.S. ｜ 一位美國老師。
-x my cousin Mia came from the U.S.
-q Why didn't Mia want to eat stinky tofu at first? ｜ 米亞一開始為什麼不想吃臭豆腐？
-+ Because of the smell. ｜ 因為那個味道。
-- Because it was too hot. ｜ 因為太燙。
-- Because it was expensive. ｜ 因為很貴。
-- Because she was full. ｜ 因為她飽了。
-x because of the smell.
-q How long did they walk around the night market? ｜ 他們在夜市逛了多久？
-+ Three hours. ｜ 三個小時。
-- One hour. ｜ 一個小時。
-- Eleven hours. ｜ 十一個小時。
-- Thirty minutes. ｜ 三十分鐘。
-x We walked around for three hours.
-d famous=adj. 有名的; cousin=n. 堂（表）兄弟姊妹; stinky=adj. 臭的; tofu=n. 豆腐; smell=n. 氣味; bite=n. 一口; oyster=n. 牡蠣；oyster omelet 蚵仔煎; omelets=n. 煎蛋捲（複數）; visitors=n. 訪客（複數）; taiwanese=adj. 台灣的
+> My cousin Mia is from the U.S. Last Saturday, I took her to a night market. There were many {people} there.
+> First, we tried stinky tofu. Mia didn't like the {smell}, but she liked the taste. Then we ate fried chicken and drank bubble {tea}.
+> We also played games. Mia won a toy bear. She was very {happy}. She wants to come back again.
+= 我的表妹米亞來自美國。
+= 上星期六，我帶她去夜市。
+= 那裡有很多人。
+= 首先，我們吃了臭豆腐。
+= 米亞不喜歡那個味道，但她喜歡吃起來的味道。
+= 然後我們吃炸雞，喝珍珠奶茶。
+= 我們也玩了遊戲。
+= 米亞贏了一隻玩具熊。
+= 她非常開心。
+= 她想再來一次。
+c people / water / snow / homework # 夜市裡有很多「人」。
+c smell / color / size / name # 臭豆腐的「味道（氣味）」。
+c tea / rice / soup / bread # 珍珠奶「茶」。
+c happy / sad / angry / sick # 贏了玩具熊，很「開心」。
+q Where is Mia from? ｜ 米亞來自哪裡？
++ The U.S. ｜ 美國。
+- Japan. ｜ 日本。
+- Canada. ｜ 加拿大。
+- Taiwan. ｜ 台灣。
+x My cousin Mia is from the U.S.
+q What did Mia think of stinky tofu? ｜ 米亞覺得臭豆腐怎麼樣？
++ She liked the taste. ｜ 她喜歡它的味道（口味）。
+- She didn't eat it. ｜ 她沒吃。
+- She hated it. ｜ 她討厭它。
+- She liked the smell. ｜ 她喜歡它的氣味。
+x Mia didn't like the smell, but she liked the taste.
+q What did Mia win? ｜ 米亞贏了什麼？
++ A toy bear. ｜ 一隻玩具熊。
+- Bubble tea. ｜ 珍珠奶茶。
+- Fried chicken. ｜ 炸雞。
+- A toy car. ｜ 一台玩具車。
+x Mia won a toy bear.
+d cousin=n. 堂（表）兄弟姊妹; stinky=adj. 臭的; tofu=n. 豆腐; taste=n. 味道; bubble=n. 泡泡；bubble tea 珍珠奶茶; bear=n. 熊; won=v. 贏（win 的過去式）
 
 @ g7-122 | Bubble Tea | 珍珠奶茶
-> Bubble tea comes from Taiwan. Now people all {over} the world drink it. You can find bubble tea shops in Tokyo, London, and New York.
-> Bubble tea is milk tea with small black balls in it. The balls are {made} from a kind of starch. They are soft and chewy. You drink bubble tea {with} a big straw, so the balls can go into your mouth.
-> When you order, you can choose how much sugar and ice you want. Many young people like it very sweet. {However}, too much sugar is bad for your health. Doctors say we should not drink bubble tea every day. Maybe once a week is OK. My mom always tells me to choose "{half} sugar."
+> Bubble tea comes from Taiwan. Now people all over the {world} drink it.
+> Bubble tea is milk tea with black balls in it. The balls are soft. You drink it with a big {straw}.
+> Many young people like it very {sweet}. But too much sugar is bad for you. Don't drink it every day. My mom always tells me to get "half {sugar}."
 = 珍珠奶茶來自台灣。
-= 現在全世界的人都在喝。
-= 你可以在東京、倫敦和紐約找到珍奶店。
-= 珍珠奶茶是加了小黑球的奶茶。
-= 那些球是用一種澱粉做的。
-= 它們又軟又有嚼勁。
-= 你用一根粗吸管喝珍奶，這樣珍珠才能進到你的嘴裡。
-= 點餐時，你可以選擇要多少糖和冰。
+= 現在全世界的人都喝它。
+= 珍珠奶茶是裡面有黑色球球的奶茶。
+= 那些球很軟。
+= 你用一根粗吸管喝它。
 = 很多年輕人喜歡很甜。
-= 然而，太多糖對健康不好。
-= 醫生說我們不應該每天喝珍珠奶茶。
-= 也許一星期一次是可以的。
-= 我媽媽總是叫我選「半糖」。
-c over / in / on / around # all over the world：全世界。
-c made / make / making / makes # be made from…：由…製成（被動）。
-c with / by / in / for # 用吸管喝：with a straw。
-c However / Because / So / And # 前面說喜歡甜，後面說糖太多不好：轉折 However。
-c half / full / no / more # 媽媽為了健康，叫我選半糖。
+= 但太多糖對你不好。
+= 不要每天喝。
+= 我媽媽總是叫我點「半糖」。
+c world / room / box / bag # all over the world：全世界。
+c straw / spoon / knife / fork # 用粗「吸管」喝珍奶。
+c sweet / salty / hot / sour # 年輕人喜歡很「甜」。
+c sugar / salt / ice / water # 半「糖」：half sugar。
 q Where does bubble tea come from? ｜ 珍珠奶茶來自哪裡？
 + Taiwan. ｜ 台灣。
 - Japan. ｜ 日本。
-- England. ｜ 英國。
 - The U.S. ｜ 美國。
+- England. ｜ 英國。
 x Bubble tea comes from Taiwan.
-q Why do people use a big straw? ｜ 人們為什麼用粗吸管？
-+ So the balls can go into the mouth. ｜ 這樣珍珠才能進到嘴裡。
-- Because the tea is hot. ｜ 因為茶很燙。
-- Because it looks cute. ｜ 因為看起來很可愛。
-- So the ice can't come out. ｜ 這樣冰塊才不會出來。
-x You drink bubble tea with a big straw, so the balls can go into your mouth.
-q What do doctors say about bubble tea? ｜ 醫生怎麼說珍珠奶茶？
-+ Don't drink it every day. ｜ 不要每天喝。
-- Drink it every day. ｜ 每天都要喝。
-- Children can't drink it. ｜ 小孩不能喝。
-- It is good for your health. ｜ 它對健康很好。
-x Doctors say we should not drink bubble tea every day.
-d bubble=n. 泡泡；bubble tea 珍珠奶茶; starch=n. 澱粉; chewy=adj. 有嚼勁的; straw=n. 吸管; mouth=n. 嘴巴; sugar=n. 糖; ice=n. 冰; sweet=adj. 甜的; health=n. 健康
+q What is bad for you? ｜ 什麼對你不好？
++ Too much sugar. ｜ 太多糖。
+- The straw. ｜ 吸管。
+- Milk. ｜ 牛奶。
+- The soft balls. ｜ 軟軟的球。
+x But too much sugar is bad for you.
+q What does Mom tell the writer to get? ｜ 媽媽叫作者點什麼？
++ Half sugar. ｜ 半糖。
+- No ice. ｜ 去冰。
+- Full sugar. ｜ 全糖。
+- Big size. ｜ 大杯。
+x My mom always tells me to get "half sugar."
+d straw=n. 吸管; sugar=n. 糖; sweet=adj. 甜的; world=n. 世界
 
-@ g7-123 | The Book Sale | 二手書義賣
-> BIG BOOK SALE!
+@ g7-123 | The Book Sale | 書展義賣
+> BOOK SALE
 > Date: Saturday, May 10
-> Time: 9:00 to 4:00
 > Place: School Library
-> Do you have old books at home? Bring them to the library {before} May 8. We will sell them at the book sale. Storybooks, comic books, and English books are all {welcome}.
-> All books are only 20 dollars each. You can also buy three books {for} 50 dollars! All the money will go to the school for new computers in the library.
-> Students who help at the sale {will} get a free bookmark. Please sign up with Ms. Wu if you want {to} help.
-= 二手書大拍賣！
+> Do you have old books? Please {bring} them to the library. We will sell them at the book sale.
+> Every book is only 20 {dollars}. The money will buy new computers for the {library}.
+> Students who help at the sale will get a free {bookmark}.
+= 書展義賣
 = 日期：五月十日星期六
-= 時間：九點到四點
 = 地點：學校圖書館
-= 你家裡有舊書嗎？
-= 請在五月八日前把它們帶到圖書館。
-= 我們會在拍賣會上賣掉它們。
-= 故事書、漫畫書和英文書都很歡迎。
-= 所有的書每本只要二十元。
-= 你也可以用五十元買三本書！
-= 所有的錢都會給學校，用來買圖書館的新電腦。
-= 在拍賣會幫忙的學生可以得到一個免費書籤。
-= 如果你想幫忙，請向吳老師報名。
-c before / after / on / since # 「五月八日以前」把書帶來，才能在十日賣。
-c welcome / welcomes / welcoming / welcomed # be welcome：受歡迎的（形容詞）。
-c for / with / by / at # buy … for + 價錢：用…錢買。
-c will / are / do / did # 未來會得到：will get。
-c to / for / and / of # want to + 原形動詞。
-q When is the book sale? ｜ 書展義賣是什麼時候？
-+ On May 10. ｜ 五月十日。
-- On May 8. ｜ 五月八日。
-- On May 20. ｜ 五月二十日。
-- On May 4. ｜ 五月四日。
+= 你有舊書嗎？
+= 請把它們帶到圖書館。
+= 我們會在書展義賣會上賣掉它們。
+= 每本書只要二十元。
+= 這些錢會幫圖書館買新電腦。
+= 在義賣會幫忙的學生可以得到一個免費書籤。
+c bring / eat / drink / break # 把舊書「帶」來圖書館。
+c dollars / books / days / pages # 每本書二十「元」。
+c library / kitchen / park / zoo # 買新電腦給「圖書館」。
+c bookmark / cake / bike / phone # 幫忙的學生得到免費「書籤」。
+q When is the book sale? ｜ 書展義賣是哪一天？
++ May 10. ｜ 五月十日。
+- May 20. ｜ 五月二十日。
+- March 10. ｜ 三月十日。
+- May 1. ｜ 五月一日。
 x Date: Saturday, May 10
-q How much do three books cost? ｜ 三本書多少錢？
-+ 50 dollars. ｜ 五十元。
-- 20 dollars. ｜ 二十元。
-- 60 dollars. ｜ 六十元。
-- 30 dollars. ｜ 三十元。
-x You can also buy three books for 50 dollars!
-q What will the money be used for? ｜ 這些錢會用來做什麼？
-+ New computers in the library. ｜ 圖書館的新電腦。
-- New books for students. ｜ 給學生的新書。
-- A school trip. ｜ 校外教學。
-- Free bookmarks. ｜ 免費的書籤。
-x All the money will go to the school for new computers in the library.
-d sale=n. 拍賣；特賣; date=n. 日期; storybooks=n. 故事書（複數）; bookmark=n. 書籤; sign=v. 簽名；sign up 報名; computers=n. 電腦（複數）
+q How much is one book? ｜ 一本書多少錢？
++ 20 dollars. ｜ 二十元。
+- 10 dollars. ｜ 十元。
+- 50 dollars. ｜ 五十元。
+- 100 dollars. ｜ 一百元。
+x Every book is only 20 dollars.
+q What will helpers get? ｜ 幫忙的人會得到什麼？
++ A free bookmark. ｜ 一個免費書籤。
+- A free book. ｜ 一本免費的書。
+- A computer. ｜ 一台電腦。
+- Some money. ｜ 一些錢。
+x Students who help at the sale will get a free bookmark.
+d sale=n. 拍賣；特賣; date=n. 日期; bookmark=n. 書籤; computers=n. 電腦（複數）
 
-@ g7-124 | Shopping for Shoes | 買鞋子
-> My old sneakers were too small, so Mom took me to the department store {to} buy new ones.
-> The shoe store had many kinds of shoes. I liked a pair of white sneakers with blue stripes. I tried them on, but they were {too} big. The clerk brought me a smaller pair. They fit {well}.
-> Then I looked at the price. They were 3,500 dollars! "That's too expensive," Mom said. She found another pair. They were black and {cheaper}, only 1,800 dollars. They weren't as cool as the white ones, but they were comfortable. In the end, I took the black pair. Mom said, "If you take good care of {them}, I'll buy you the white ones next time."
-= 我的舊運動鞋太小了，所以媽媽帶我去百貨公司買新的。
-= 鞋店有很多種鞋子。
-= 我喜歡一雙有藍色條紋的白色運動鞋。
-= 我試穿了，但太大了。
-= 店員拿了一雙比較小的給我。
-= 它們很合腳。
-= 然後我看了價錢。
-= 要三千五百元！
-= 「太貴了。」媽媽說。
-= 她找到另一雙。
-= 它們是黑色的，比較便宜，只要一千八百元。
-= 它們沒有白色那雙酷，但很舒服。
-= 最後，我買了黑色那雙。
-= 媽媽說：「如果你好好愛惜它們，下次我就買白色那雙給你。」
-c to / for / and / with # to + 原形動詞表目的：去買。
-c too / very / so / enough # 太大了：too big。
-c well / good / nice / fine # 修飾動詞 fit 用副詞 well（很合腳）。
-c cheaper / cheap / cheapest / expensive # 和前一雙比較：比較便宜 cheaper。
-c them / it / they / their # 代替 the black pair 的鞋子（複數）當受詞：them。
-q Why did the writer need new shoes? ｜ 作者為什麼需要新鞋？
-+ The old ones were too small. ｜ 舊的太小了。
-- The old ones were broken. ｜ 舊的壞了。
-- The old ones were lost. ｜ 舊的弄丟了。
-- The old ones were dirty. ｜ 舊的很髒。
-x My old sneakers were too small.
-q How much were the black shoes? ｜ 黑色的鞋子多少錢？
-+ 1,800 dollars. ｜ 一千八百元。
-- 3,500 dollars. ｜ 三千五百元。
+@ g7-124 | New Shoes | 新鞋子
+> My old shoes are too {small}. Mom takes me to the store to buy new ones.
+> I like a pair of white shoes, but they are too {expensive}. They cost 3,500 dollars. Mom finds a pair of black shoes. They are only 1,800 dollars. I try them on. They are {comfortable}.
+> I buy the black shoes. I am {happy} with them.
+= 我的舊鞋太小了。
+= 媽媽帶我去店裡買新的。
+= 我喜歡一雙白色的鞋子，但它們太貴了。
+= 它們要三千五百元。
+= 媽媽找到一雙黑色的鞋子。
+= 它們只要一千八百元。
+= 我試穿了。
+= 它們很舒服。
+= 我買了黑色的鞋子。
+= 我很滿意。
+c small / big / new / clean # 腳長大了，舊鞋太「小」。
+c expensive / cheap / small / dirty # 三千五百元，太「貴」了。
+c comfortable / angry / hungry / sad # 試穿後覺得很「舒服」。
+c happy / sad / sorry / afraid # 買到舒服的鞋，很「滿意」。
+q Why does the writer need new shoes? ｜ 作者為什麼需要新鞋？
++ The old shoes are too small. ｜ 舊鞋太小了。
+- The old shoes are lost. ｜ 舊鞋不見了。
+- The old shoes are dirty. ｜ 舊鞋很髒。
+- The old shoes are too big. ｜ 舊鞋太大了。
+x My old shoes are too small.
+q How much are the white shoes? ｜ 白色的鞋子多少錢？
++ 3,500 dollars. ｜ 三千五百元。
+- 1,800 dollars. ｜ 一千八百元。
+- 500 dollars. ｜ 五百元。
 - 1,500 dollars. ｜ 一千五百元。
-- 800 dollars. ｜ 八百元。
-x They were black and cheaper, only 1,800 dollars.
-q What can we learn about the black shoes? ｜ 關於黑色鞋子，我們可以知道什麼？
-+ They were comfortable. ｜ 它們很舒服。
-- They were cooler than the white ones. ｜ 它們比白色的酷。
-- They had blue stripes. ｜ 它們有藍色條紋。
-- They were too big. ｜ 它們太大了。
-x They weren't as cool as the white ones, but they were comfortable.
-d sneakers=n. 運動鞋（複數）; department=n. 部門；department store 百貨公司; stripes=n. 條紋（複數）; clerk=n. 店員; fit=v. 合身; price=n. 價格; comfortable=adj. 舒服的; expensive=adj. 昂貴的
+x They cost 3,500 dollars.
+q Which shoes does the writer buy? ｜ 作者買了哪雙鞋？
++ The black shoes. ｜ 黑色的鞋子。
+- The white shoes. ｜ 白色的鞋子。
+- Both pairs. ｜ 兩雙都買。
+- No shoes. ｜ 沒有買。
+x I buy the black shoes.
+d expensive=adj. 昂貴的; comfortable=adj. 舒服的; store=n. 商店
 
-@ g7-125 | A Healthy Lunch Box | 健康的便當
-> Every morning, my mom gets up early to make my lunch box. She thinks food from home is {healthier} than fast food.
-> A good lunch box has many colors. There is white rice, green vegetables, orange carrots, and a piece of fish or chicken. Sometimes Mom also puts in some fruit, like {apples} or grapes. She doesn't use much oil or salt.
-> Some of my classmates eat fried chicken or hamburgers for lunch. They {sometimes} laugh at my lunch box and call it "rabbit food." But I don't care. I {feel} full and strong all afternoon, and I don't get sleepy in class. My lunch box is not just healthy. It is also full {of} my mom's love.
-= 每天早上，我媽媽都早起幫我做便當。
-= 她認為家裡的食物比速食健康。
-= 好的便當有很多顏色。
-= 有白飯、綠色蔬菜、橘色紅蘿蔔，還有一塊魚或雞肉。
-= 有時候媽媽也會放一些水果，像是蘋果或葡萄。
-= 她不會用很多油或鹽。
-= 我有些同學午餐吃炸雞或漢堡。
-= 他們有時候會笑我的便當，叫它「兔子的食物」。
+@ g7-125 | My Lunch Box | 我的便當
+> My mom makes my lunch box every morning. She says home food is {healthy}.
+> In my lunch box, there is rice, fish, and green {vegetables}. Sometimes there are apples, too.
+> Some classmates eat hamburgers for lunch. They {laugh} at my lunch box. But I don't care. My lunch box is good, and it is full of my mom's {love}.
+= 我媽媽每天早上幫我做便當。
+= 她說家裡的食物很健康。
+= 我的便當裡有飯、魚和綠色蔬菜。
+= 有時候也有蘋果。
+= 有些同學午餐吃漢堡。
+= 他們笑我的便當。
 = 但我不在乎。
-= 我一整個下午都覺得飽足又有力氣，上課也不會想睡。
-= 我的便當不只健康。
-= 它也充滿了媽媽的愛。
-c healthier / healthy / healthiest / health # 有 than，用比較級 healthier。
-c apples / apple / an apple / apple's # 像是「蘋果或葡萄」，可數用複數 apples。
-c sometimes / never / ever / yet # 「有時候」會笑我的便當。
-c feel / feels / felt / feeling # 主詞 I，現在式 feel + 形容詞 full。
-c of / with / in / to # be full of…：充滿…。
-q Why does the writer's mom make a lunch box? ｜ 作者的媽媽為什麼做便當？
-+ She thinks home food is healthier. ｜ 她認為家裡的食物比較健康。
-- Fast food is too expensive. ｜ 速食太貴。
-- The writer can't eat fish. ｜ 作者不能吃魚。
-- The school has no lunch. ｜ 學校沒有午餐。
-x She thinks food from home is healthier than fast food.
-q What do some classmates call the lunch box? ｜ 有些同學叫這個便當什麼？
-+ Rabbit food. ｜ 兔子的食物。
-- Fast food. ｜ 速食。
-- Mom's food. ｜ 媽媽的食物。
-- Rainbow food. ｜ 彩虹食物。
-x call it "rabbit food."
-q How does the writer feel in the afternoon? ｜ 作者下午覺得怎麼樣？
-+ Full and strong. ｜ 飽足又有力氣。
-- Hungry. ｜ 很餓。
-- Sleepy. ｜ 很想睡。
-- Sad. ｜ 難過。
-x I feel full and strong all afternoon.
-d healthy=adj. 健康的; grapes=n. 葡萄（複數）; hamburgers=n. 漢堡（複數）; strong=adj. 強壯的；有力氣的; care=v. 在乎
+= 我的便當很好，而且充滿了媽媽的愛。
+c healthy / heavy / noisy / sleepy # 家裡的食物很「健康」。
+c vegetables / shoes / pencils / chairs # 綠色的「蔬菜」。
+c laugh / sing / cook / swim # 同學「笑」我的便當。
+c love / water / money / homework # 充滿媽媽的「愛」。
+q Who makes the lunch box? ｜ 誰做便當？
++ The writer's mom. ｜ 作者的媽媽。
+- The writer's dad. ｜ 作者的爸爸。
+- The writer. ｜ 作者自己。
+- A cook at school. ｜ 學校廚師。
+x My mom makes my lunch box every morning.
+q What is NOT in the lunch box? ｜ 便當裡「沒有」什麼？
++ Hamburgers. ｜ 漢堡。
+- Rice. ｜ 飯。
+- Fish. ｜ 魚。
+- Vegetables. ｜ 蔬菜。
+x 便當有 rice, fish, vegetables；吃漢堡的是同學。
+q How does the writer feel when classmates laugh? ｜ 同學笑的時候作者覺得怎樣？
++ The writer doesn't care. ｜ 作者不在乎。
+- The writer cries. ｜ 作者哭了。
+- The writer gets angry. ｜ 作者生氣了。
+- The writer eats hamburgers. ｜ 作者改吃漢堡。
+x But I don't care.
+d healthy=adj. 健康的; hamburgers=n. 漢堡（複數）; care=v. 在乎
 
 @ g7-126 | The New Bakery | 新開的麵包店
-> A new bakery opened on Green Street last week. Every morning, the {smell} of fresh bread fills the whole street.
-> The baker, Mr. Ho, learned to make bread in France. His bakery sells many kinds of bread and cakes. The {most} popular item is his milk bread. It is soft and sweet, and it is still warm when you buy it {in} the morning.
-> On the first day, Mr. Ho gave free bread to the first fifty customers. My sister and I got there at six thirty, and there were already thirty people {in} line! We got two pieces of milk bread. They were {so} good that we went back the next day and bought three more.
-= 上星期，綠街開了一家新的麵包店。
-= 每天早上，新鮮麵包的香味充滿整條街。
-= 麵包師傅何先生在法國學做麵包。
-= 他的麵包店賣很多種麵包和蛋糕。
-= 最受歡迎的商品是他的牛奶麵包。
-= 它又軟又甜，早上買的時候還是溫的。
-= 第一天，何先生送免費麵包給前五十位客人。
-= 我妹妹和我六點半到那裡，已經有三十個人在排隊了！
-= 我們拿到兩個牛奶麵包。
-= 它們好吃到我們隔天又回去多買了三個。
-c smell / sound / color / taste # 「香味」充滿整條街，用 smell。
-c most / more / much / many # the most popular：最受歡迎的。
-c in / on / at / by # in the morning：在早上。
-c in / on / at / of # in line：在排隊。
-c so / too / very / such # so … that …：如此…以致於…。
-q Where did Mr. Ho learn to make bread? ｜ 何先生在哪裡學做麵包？
-+ In France. ｜ 在法國。
-- In Taiwan. ｜ 在台灣。
-- In Japan. ｜ 在日本。
-- On Green Street. ｜ 在綠街。
-x The baker, Mr. Ho, learned to make bread in France.
+> A new bakery opened on my street. Every morning, the street {smells} like fresh bread.
+> The baker is Mr. Ho. His milk bread is very {soft}. Many people buy it.
+> On the first day, Mr. Ho gave free bread to fifty people. My sister and I {got} there early. We got two pieces of bread. They were very {good}.
+= 我住的街上開了一家新麵包店。
+= 每天早上，整條街都聞起來像新鮮的麵包。
+= 麵包師傅是何先生。
+= 他的牛奶麵包非常軟。
+= 很多人買它。
+= 第一天，何先生送五十個人免費麵包。
+= 我妹妹和我很早就到了那裡。
+= 我們拿到兩個麵包。
+= 它們非常好吃。
+c smells / sounds / looks / runs # 聞起來像麵包：smell like。
+c soft / hard / old / dirty # 牛奶麵包很「軟」。
+c got / ate / sang / slept # get there：到達那裡；過去式 got。
+c good / bad / cold / sad # 麵包很「好吃」。
+q Who is Mr. Ho? ｜ 何先生是誰？
++ The baker. ｜ 麵包師傅。
+- A teacher. ｜ 老師。
+- A doctor. ｜ 醫生。
+- The writer's dad. ｜ 作者的爸爸。
+x The baker is Mr. Ho.
 q What did Mr. Ho do on the first day? ｜ 何先生第一天做了什麼？
-+ He gave free bread to fifty customers. ｜ 他送五十位客人免費麵包。
-- He sold all bread for half price. ｜ 他所有麵包半價。
-- He closed early. ｜ 他提早打烊。
-- He taught people to make bread. ｜ 他教人做麵包。
-x Mr. Ho gave free bread to the first fifty customers.
-q How many pieces of milk bread did the sisters buy the next day? ｜ 隔天姊妹倆買了幾個牛奶麵包？
-+ Three. ｜ 三個。
-- Two. ｜ 兩個。
++ He gave free bread. ｜ 他送免費麵包。
+- He closed the shop. ｜ 他關店。
+- He made a cake. ｜ 他做蛋糕。
+- He sold milk. ｜ 他賣牛奶。
+x Mr. Ho gave free bread to fifty people.
+q How many pieces did the sisters get? ｜ 姊妹拿到幾個麵包？
++ Two. ｜ 兩個。
+- Fifty. ｜ 五十個。
 - Five. ｜ 五個。
-- Thirty. ｜ 三十個。
-x we went back the next day and bought three more.
-d bakery=n. 麵包店; fresh=adj. 新鮮的; bread=n. 麵包; baker=n. 麵包師傅; france=n. 法國; item=n. 品項；商品; customers=n. 顧客（複數）; line=n. 線；隊伍；in line 排隊
+- One. ｜ 一個。
+x We got two pieces of bread.
+d bakery=n. 麵包店; baker=n. 麵包師傅; fresh=adj. 新鮮的; bread=n. 麵包; pieces=n. 塊；個（複數）
 
-@ g7-127 | Making Sandwiches | 做三明治
-> Do you want to make a quick and easy breakfast? Try a ham and egg sandwich! It takes only ten minutes.
-> You need two pieces of bread, one egg, one piece of ham, some lettuce, and a little butter. First, {cook} the egg in a pan. Then heat the ham for one minute. Next, put some butter on the bread.
-> Now put the lettuce, the egg, and the ham {on} one piece of bread. Put the other piece on top. Cut the sandwich {into} two triangles. That's it! You can also add cheese or tomato if you {like}. Be careful when you use the stove {and} the knife. Ask an adult for help if you need it.
-= 你想做一份快速又簡單的早餐嗎？
-= 試試火腿蛋三明治吧！
-= 只要十分鐘。
-= 你需要兩片麵包、一顆蛋、一片火腿、一些生菜和一點奶油。
-= 首先，在平底鍋裡煎蛋。
-= 然後把火腿加熱一分鐘。
-= 接著，在麵包上塗一些奶油。
-= 現在把生菜、蛋和火腿放在一片麵包上。
+@ g7-127 | Making a Sandwich | 做三明治
+> Do you want an easy breakfast? Make a ham and egg sandwich!
+> First, cook an {egg}. Then put butter on two pieces of bread. Next, put the egg, ham, and lettuce on the {bread}. Put the other piece on top. Now {cut} it in half.
+> It takes only ten minutes. Be {careful} with the knife!
+= 你想要一份簡單的早餐嗎？
+= 做一個火腿蛋三明治吧！
+= 首先，煮一顆蛋。
+= 然後在兩片麵包上塗奶油。
+= 接著，把蛋、火腿和生菜放在麵包上。
 = 把另一片放在上面。
-= 把三明治切成兩個三角形。
-= 這樣就完成了！
-= 如果你喜歡，也可以加起司或番茄。
-= 使用爐子和刀子時要小心。
-= 需要的話，請大人幫忙。
-c cook / cooks / cooked / cooking # 食譜用祈使句，原形動詞 cook。
-c on / in / under / at # 放在麵包「上」：on。
-c into / to / onto / for # cut … into…：切成…。
-c like / likes / liked / liking # 主詞 you，現在式 like。
-c and / or / but / so # 爐子「和」刀子：and。
-q How long does it take to make the sandwich? ｜ 做這個三明治要多久？
-+ Ten minutes. ｜ 十分鐘。
-- One minute. ｜ 一分鐘。
-- Two minutes. ｜ 兩分鐘。
-- An hour. ｜ 一小時。
-x It takes only ten minutes.
-q What do you do right after you cook the egg? ｜ 煎完蛋之後馬上做什麼？
-+ Heat the ham. ｜ 加熱火腿。
+= 現在把它切成兩半。
+= 只要十分鐘。
+= 用刀子要小心！
+c egg / book / shoe / pen # 火腿「蛋」三明治，先煮蛋。
+c bread / bed / floor / chair # 把材料放在「麵包」上。
+c cut / drink / sing / read # 把三明治「切」成兩半。
+c careful / hungry / sleepy / funny # 用刀子要「小心」。
+q What do you do first? ｜ 首先要做什麼？
++ Cook an egg. ｜ 煮一顆蛋。
 - Cut the bread. ｜ 切麵包。
-- Add cheese. ｜ 加起司。
-- Wash the lettuce. ｜ 洗生菜。
-x First, cook the egg… Then heat the ham.
-q Which is NOT needed for this sandwich? ｜ 這個三明治「不」需要什麼？
-+ Rice. ｜ 米飯。
-- Ham. ｜ 火腿。
-- Butter. ｜ 奶油。
-- Lettuce. ｜ 生菜。
-x 材料是 bread, egg, ham, lettuce, butter，沒有 rice。
-d lettuce=n. 萵苣；生菜; triangles=n. 三角形（複數）; stove=n. 爐子; knife=n. 刀子; adult=n. 成人; cheese=n. 起司
+- Put on butter. ｜ 塗奶油。
+- Wash the knife. ｜ 洗刀子。
+x First, cook an egg.
+q How long does it take? ｜ 要多久？
++ Ten minutes. ｜ 十分鐘。
+- Two minutes. ｜ 兩分鐘。
+- One hour. ｜ 一小時。
+- Thirty minutes. ｜ 三十分鐘。
+x It takes only ten minutes.
+q What should you be careful with? ｜ 要小心什麼？
++ The knife. ｜ 刀子。
+- The egg. ｜ 蛋。
+- The bread. ｜ 麵包。
+- The lettuce. ｜ 生菜。
+x Be careful with the knife!
+d lettuce=n. 萵苣；生菜; butter=n. 奶油; knife=n. 刀子
 
-@ g7-128 | At the Convenience Store | 在便利商店
-> There are many convenience stores in Taiwan. Some are open twenty-four hours a day. You can find one {on} almost every street corner.
-> People don't just buy snacks and drinks there. They can also pay their bills, send packages, and buy train tickets. Some stores even {have} tables and chairs, so you can sit down and eat.
-> My favorite thing to buy there is a tea egg. It is cheap and warm. In winter, I also like the hot oden. When foreign visitors come to Taiwan, they {are} often surprised by our convenience stores. My friend from Germany said, "In my country, stores close early. Here you can buy food at three in the morning!" Convenience stores make our lives much {easier}. But I think we should not buy too {many} plastic bags there.
+@ g7-128 | The Convenience Store | 便利商店
+> There are many convenience stores in Taiwan. Many are {open} twenty-four hours a day.
+> You can buy snacks and drinks there. You can also pay {bills} and send packages.
+> My favorite food there is a tea egg. It is hot and {cheap}. My friend from Germany thinks our stores are {great}. In his country, stores close early.
 = 台灣有很多便利商店。
-= 有些一天二十四小時營業。
-= 你幾乎在每個街角都能找到一家。
-= 人們不只在那裡買零食和飲料。
-= 他們還可以繳帳單、寄包裹和買火車票。
-= 有些店甚至有桌椅，所以你可以坐下來吃東西。
-= 我在那裡最喜歡買的東西是茶葉蛋。
-= 它便宜又溫熱。
-= 冬天時，我也喜歡熱熱的關東煮。
-= 外國訪客來台灣時，常常對我們的便利商店感到驚訝。
-= 我一位德國朋友說：「在我的國家，店都很早關門。
-= 在這裡凌晨三點也能買到食物！」
-= 便利商店讓我們的生活方便多了。
-= 但我認為我們不應該在那裡買太多塑膠袋。
-c on / in / at / under # on the street corner：在街角。
-c have / has / having / had # 主詞 Some stores 複數，現在式 have。
-c are / do / is / have # be surprised by…：對…感到驚訝。
-c easier / easy / easiest / more easy # much + 比較級：easier。
-c many / much / a / any # bags 是可數複數：too many。
-q What can people NOT do at convenience stores, according to the article? ｜ 根據本文，在便利商店「不能」做什麼？
-+ See a doctor. ｜ 看醫生。
-- Pay bills. ｜ 繳帳單。
-- Send packages. ｜ 寄包裹。
-- Buy train tickets. ｜ 買火車票。
-x 文中提到 pay bills, send packages, buy train tickets，沒有看醫生。
-q What is the writer's favorite thing to buy? ｜ 作者最喜歡買什麼？
+= 很多是一天二十四小時營業。
+= 你可以在那裡買零食和飲料。
+= 你也可以繳帳單和寄包裹。
+= 我在那裡最喜歡的食物是茶葉蛋。
+= 它熱熱的又便宜。
+= 我的德國朋友覺得我們的商店很棒。
+= 在他的國家，商店很早關門。
+c open / closed / cold / sad # 二十四小時「營業」。
+c bills / books / balls / beds # 繳「帳單」：pay bills。
+c cheap / expensive / heavy / slow # 茶葉蛋熱又「便宜」。
+c great / bad / boring / dirty # 德國朋友覺得很「棒」。
+q How long are many stores open? ｜ 很多商店營業多久？
++ Twenty-four hours a day. ｜ 一天二十四小時。
+- Ten hours a day. ｜ 一天十小時。
+- Only at night. ｜ 只有晚上。
+- Only on weekends. ｜ 只有週末。
+x Many are open twenty-four hours a day.
+q What is the writer's favorite food there? ｜ 作者在那裡最喜歡什麼食物？
 + A tea egg. ｜ 茶葉蛋。
-- Oden. ｜ 關東煮。
 - A sandwich. ｜ 三明治。
-- Bubble tea. ｜ 珍珠奶茶。
-x My favorite thing to buy there is a tea egg.
-q Why was the friend from Germany surprised? ｜ 德國朋友為什麼很驚訝？
-+ He could buy food very late at night. ｜ 他半夜也能買到食物。
-- The food was very expensive. ｜ 食物很貴。
-- The stores were very big. ｜ 店非常大。
-- Nobody worked in the store. ｜ 店裡沒人工作。
-x Here you can buy food at three in the morning!
-d convenience=n. 便利；convenience store 便利商店; snacks=n. 零食（複數）; bills=n. 帳單（複數）; packages=n. 包裹（複數）; tickets=n. 票（複數）; oden=n. 關東煮; foreign=adj. 外國的; germany=n. 德國; plastic=adj. 塑膠的; lives=n. 生活（life 的複數）
+- Ice cream. ｜ 冰淇淋。
+- Noodles. ｜ 麵。
+x My favorite food there is a tea egg.
+q Where is the writer's friend from? ｜ 作者的朋友來自哪裡？
++ Germany. ｜ 德國。
+- Japan. ｜ 日本。
+- Canada. ｜ 加拿大。
+- France. ｜ 法國。
+x My friend from Germany thinks our stores are great.
+d convenience=n. 便利；convenience store 便利商店; snacks=n. 零食（複數）; bills=n. 帳單（複數）; packages=n. 包裹（複數）; germany=n. 德國; twenty-four=n. 二十四
 
-@ g7-129 | Fruit Season in Taiwan | 台灣的水果季
-> Taiwan is a fruit kingdom. Because the weather is warm, we can enjoy different fruits {in} every season.
-> In spring, there are strawberries. Many families go to farms in Miaoli to pick {them}. In summer, we have mangoes, watermelons, and lychees. Mangoes are my favorite. I like to eat {them} with shaved ice.
-> In fall, there are pomelos. People eat them during the Moon Festival. Some children even put the pomelo skin on their heads {like} a hat! In winter, oranges are sweet and juicy. My grandpa grows oranges, and he sends us a big box {every} year.
-> Fruit is delicious and healthy. Doctors say we should eat some fruit every day.
-= 台灣是水果王國。
-= 因為天氣溫暖，我們每個季節都能享用不同的水果。
+@ g7-129 | Fruit in Taiwan | 台灣的水果
+> Taiwan has many kinds of fruit. In spring, there are {strawberries}. In summer, there are mangoes and watermelons. I love mangoes. They are sweet and {yellow}.
+> In fall, people eat pomelos. In winter, oranges are very {juicy}. My grandpa grows oranges. He sends us a big box every {year}.
+= 台灣有很多種水果。
 = 春天有草莓。
-= 很多家庭去苗栗的農場採草莓。
-= 夏天我們有芒果、西瓜和荔枝。
-= 芒果是我的最愛。
-= 我喜歡把它們加在剉冰上吃。
-= 秋天有柚子。
-= 人們在中秋節吃柚子。
-= 有些孩子甚至把柚子皮戴在頭上當帽子！
-= 冬天時，橘子又甜又多汁。
-= 我爺爺種橘子，每年都寄一大箱給我們。
-= 水果美味又健康。
-= 醫生說我們應該每天吃一些水果。
-c in / on / at / for # in every season：在每個季節。
-c them / it / they / their # 代替 strawberries（複數）當受詞：them。
-c them / it / theirs / they # 代替 mangoes 當受詞：them。
-c like / as / for / with # 像帽子一樣：like a hat。
-c every / all / many / some # every + 單數名詞 year：每年。
-q Where do families go to pick strawberries? ｜ 家人們去哪裡採草莓？
-+ Farms in Miaoli. ｜ 苗栗的農場。
-- Farms in Taipei. ｜ 台北的農場。
-- Grandpa's house. ｜ 爺爺家。
-- The night market. ｜ 夜市。
-x Many families go to farms in Miaoli to pick them.
-q Which fruit do people eat during the Moon Festival? ｜ 中秋節人們吃什麼水果？
-+ Pomelos. ｜ 柚子。
+= 夏天有芒果和西瓜。
+= 我很愛芒果。
+= 它們又甜又黃。
+= 秋天，人們吃柚子。
+= 冬天，橘子非常多汁。
+= 我爺爺種橘子。
+= 他每年寄一大箱給我們。
+c strawberries / cars / clouds / rulers # 春天的水果：草莓。
+c yellow / blue / black / purple # 芒果是「黃色」的。
+c juicy / noisy / windy / lazy # 冬天的橘子很「多汁」。
+c year / hour / minute / second # 每「年」寄一大箱。
+q When are there strawberries? ｜ 什麼時候有草莓？
++ In spring. ｜ 春天。
+- In summer. ｜ 夏天。
+- In fall. ｜ 秋天。
+- In winter. ｜ 冬天。
+x In spring, there are strawberries.
+q What fruit does the writer love? ｜ 作者很愛什麼水果？
++ Mangoes. ｜ 芒果。
+- Oranges. ｜ 橘子。
+- Pomelos. ｜ 柚子。
+- Apples. ｜ 蘋果。
+x I love mangoes.
+q What does Grandpa grow? ｜ 爺爺種什麼？
++ Oranges. ｜ 橘子。
 - Mangoes. ｜ 芒果。
 - Strawberries. ｜ 草莓。
 - Watermelons. ｜ 西瓜。
-x In fall, there are pomelos. People eat them during the Moon Festival.
-q What does the writer's grandpa do? ｜ 作者的爺爺做什麼？
-+ He grows oranges. ｜ 他種橘子。
-- He sells mangoes. ｜ 他賣芒果。
-- He makes shaved ice. ｜ 他做剉冰。
-- He is a doctor. ｜ 他是醫生。
 x My grandpa grows oranges.
-d kingdom=n. 王國; season=n. 季節; strawberries=n. 草莓（複數）; farms=n. 農場（複數）; mangoes=n. 芒果（複數）; watermelons=n. 西瓜（複數）; lychees=n. 荔枝（複數）; shaved=adj. 刨的；shaved ice 剉冰; pomelos=n. 柚子（複數）; pomelo=n. 柚子; juicy=adj. 多汁的; miaoli=n. 苗栗
+d strawberries=n. 草莓（複數）; mangoes=n. 芒果（複數）; watermelons=n. 西瓜（複數）; pomelos=n. 柚子（複數）; juicy=adj. 多汁的; grows=v. 種植（grow）
 
-@ g7-130 | Dinner at a Hot Pot Restaurant | 吃火鍋
-> On cold winter nights, my family likes to eat hot pot. Last Friday, we went to a hot pot restaurant {near} our home.
-> At the restaurant, each person had {his or her} own small pot. We chose different soups. Dad chose a spicy soup, but I chose a tomato soup because I can't eat spicy food.
-> Then we picked meat, seafood, and vegetables from the fridge. I took a lot of fish balls and corn. Mom told me to eat more vegetables, {so} I took some cabbage, too. We cooked everything in our pots. It was fun to cook our own food.
-> After dinner, we had ice cream {for} dessert. The hot pot was delicious, but I ate {too} much. I could hardly walk home!
-= 寒冷的冬天晚上，我們家喜歡吃火鍋。
-= 上星期五，我們去了家附近的一家火鍋店。
-= 在餐廳裡，每個人都有自己的小鍋子。
-= 我們選了不同的湯頭。
-= 爸爸選了麻辣湯，但我選了番茄湯，因為我不能吃辣。
-= 然後我們從冰箱挑了肉、海鮮和蔬菜。
-= 我拿了很多魚丸和玉米。
-= 媽媽叫我多吃青菜，所以我也拿了一些高麗菜。
-= 我們把所有東西放在自己的鍋子裡煮。
-= 自己煮食物很好玩。
-= 晚餐後，我們吃冰淇淋當甜點。
-= 火鍋很好吃，但我吃太多了。
-= 我幾乎走不回家！
-c near / far / between / across # 家附近的餐廳：near our home。
-c his or her / their / its / our # each person 單數，所有格用 his or her。
-c so / but / or / because # 媽媽叫我多吃菜，「所以」我拿了高麗菜。
-c for / to / as / with # have … for dessert：吃…當甜點。
-c too / very / so / such # too much：太多。
-q Why did the writer choose tomato soup? ｜ 作者為什麼選番茄湯？
+@ g7-130 | Hot Pot Night | 吃火鍋
+> It is cold tonight. My family goes to a hot pot {restaurant}.
+> Each person has a small pot. Dad likes spicy soup. I can't eat spicy food, so I choose tomato {soup}. I put fish balls, corn, and cabbage in my pot.
+> After dinner, we eat ice cream. I eat too {much}. My stomach is very {full}!
+= 今天晚上很冷。
+= 我們家去一家火鍋店。
+= 每個人有一個小鍋子。
+= 爸爸喜歡辣湯。
+= 我不能吃辣，所以我選番茄湯。
+= 我把魚丸、玉米和高麗菜放進我的鍋子。
+= 晚餐後，我們吃冰淇淋。
+= 我吃太多了。
+= 我的肚子好飽！
+c restaurant / school / library / hospital # 去火鍋「餐廳」。
+c soup / shoe / sock / song # 番茄「湯」。
+c much / many / few / little # too much：太多。
+c full / empty / cold / hungry # 吃太多，肚子很「飽」。
+q Why does the writer choose tomato soup? ｜ 作者為什麼選番茄湯？
 + The writer can't eat spicy food. ｜ 作者不能吃辣。
-- Mom told the writer to. ｜ 媽媽叫作者選的。
-- It was cheaper. ｜ 它比較便宜。
-- Dad chose it, too. ｜ 爸爸也選它。
-x I chose a tomato soup because I can't eat spicy food.
-q Why did the writer take some cabbage? ｜ 作者為什麼拿了一些高麗菜？
-+ Mom said to eat more vegetables. ｜ 媽媽說要多吃青菜。
-- The writer loves cabbage. ｜ 作者很愛高麗菜。
-- There were no fish balls. ｜ 沒有魚丸了。
-- Dad wanted some. ｜ 爸爸想吃。
-x Mom told me to eat more vegetables, so I took some cabbage, too.
-q What did they have for dessert? ｜ 他們吃什麼甜點？
+- It is cheap. ｜ 它很便宜。
+- Dad chose it. ｜ 爸爸選的。
+- It is cold. ｜ 它是冷的。
+x I can't eat spicy food, so I choose tomato soup.
+q What does Dad like? ｜ 爸爸喜歡什麼？
++ Spicy soup. ｜ 辣湯。
+- Tomato soup. ｜ 番茄湯。
+- Ice cream. ｜ 冰淇淋。
+- Corn. ｜ 玉米。
+x Dad likes spicy soup.
+q What do they eat after dinner? ｜ 晚餐後他們吃什麼？
 + Ice cream. ｜ 冰淇淋。
-- Cake. ｜ 蛋糕。
 - Fruit. ｜ 水果。
-- Pudding. ｜ 布丁。
-x we had ice cream for dessert.
-d pot=n. 鍋子；hot pot 火鍋; spicy=adj. 辣的; seafood=n. 海鮮; corn=n. 玉米; dessert=n. 甜點; hardly=adv. 幾乎不; restaurant=n. 餐廳
+- Cake. ｜ 蛋糕。
+- Popcorn. ｜ 爆米花。
+x After dinner, we eat ice cream.
+d pot=n. 鍋子；hot pot 火鍋; spicy=adj. 辣的; corn=n. 玉米; stomach=n. 胃；肚子; restaurant=n. 餐廳

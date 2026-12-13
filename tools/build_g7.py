@@ -109,12 +109,17 @@ def main():
             line = line.strip()
             if "=" in line and not line.startswith("//"):
                 k, v = line.split("=", 1); c["dict"].setdefault(k.strip().lower(), v.strip())
-    keep = [x for x in c["passages"] if x["id"] not in ids]
+    # 國一 g7-101～g7-200 以 tools/g7/set*.txt 為準：不在檔案裡的舊篇一併移除
+    keep = [x for x in c["passages"] if x["id"] not in ids and not re.fullmatch(r"g7-(1\d\d|200)", x["id"])]
+    new = []
     for p in ps:
         o = {"id": p["id"], "level": 7, "title": p["title"], "zh": p["zh"], "text": "\n".join(p["paras"]),
              "cloze": p["cloze"], "qs": p["qs"], "tr": p["tr"]}
         if p["dict"]: o["dict"] = p["dict"]
-        keep.append(o)
+        new.append(o)
+    # 簡單版新文章排在國一舊文章前面，題組先出簡單的
+    at = next((i for i, x in enumerate(keep) if x.get("level") == 7), len(keep))
+    keep = keep[:at] + new + keep[at:]
     c["passages"] = keep
     c["version"] = c.get("version", 0) + (0 if "--nobump" in sys.argv else 1)
     c["updated"] = datetime.date.today().isoformat()

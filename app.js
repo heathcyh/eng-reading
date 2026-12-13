@@ -326,7 +326,7 @@ $("#sVoc").onclick=()=>{ if(!sheetCtx) return; const w=sheetCtx.word;
 function closeSheet(){$("#scrim").classList.remove("on");$("#sheet").classList.remove("on");document.querySelectorAll(".w.sel").forEach(x=>x.classList.remove("sel"))}
 $("#scrim").onclick=closeSheet;
 $("#sSay").onclick=()=>sheetCtx&&sayOnce(sheetCtx.word,0.8);
-$("#sSlow").onclick=()=>sheetCtx&&sayOnce(sheetCtx.word,0.45);
+$("#sSlow").onclick=()=>sheetCtx&&sayOnce(sheetCtx.word,0.4);
 $("#sSent").onclick=()=>sheetCtx&&sayOnce(sheetCtx.sent,rate);
 $("#sTr").onclick=()=>{$("#str").classList.add("on");$("#sTr").style.display="none";};
 
@@ -413,8 +413,8 @@ function home(){
   <p>${ED==="es"?"小四到小六共三級，從生活短文開始。":"國一到國三共三級，依會考程度設計。"}每篇可整篇聽讀、點單字看翻譯與發音，並完成文意理解與克漏字賺積點。</p></section>
   <div class="levels">${EDN.lv.map(l=>`<button class="lv ${l===S.level?"on":""}" data-l="${l}"><b>${LV[l].n}</b><small>${LV[l].d}</small></button>`).join("")}</div>
   <div class="etools"><button class="etb" id="eVoc">📒 單字表 <b>${vlist().length}</b></button><button class="etb" id="eTm">⏱ 今天 <b>${mmss(tdt)}</b></button></div>
-  ${setBar(es.done,set.length,es.fresh>0,es.fresh?`這一級還有 ${es.fresh} 篇新文章可以換${rnd>1?`（第 ${rnd} 輪）`:""}`:(allDone?"這一級的文章全部做完了！按下方「🔁 重置」出新的題組":"這一級的文章都輪過了，把本組做完就能重置")).replace("本組進度","本組完成")}
-  ${es.fresh===0?`<div class="rstbar"><div><b>🔁 重置，開始第 ${rnd+1} 輪</b><small>${allDone?`${LV[S.level].n} ${pool.length} 篇全部做完。重置後清除作答紀錄、重新洗牌出題組，選項順序也會改變；新一輪答對照常得點。`:`還有 ${pool.length-pool.filter(eDone).length} 篇沒做完（理解＋克漏字），全部做完才能重置。`}</small></div><button class="updu ${allDone?"hot":""}" id="eRst" ${allDone?"":"disabled"}>🔁 重置</button></div>`:""}
+  <div class="setbar"><div class="st"><b>本組完成 ${es.done}/${set.length}</b><small>${es.fresh?`還有 ${es.fresh} 篇可以換${rnd>1?`（第 ${rnd} 輪）`:""}；沒做完也可以直接換`:"其他文章都輪過了，可按下方「🔁 重置」重新出題"}</small></div><button class="updu ${es.done===set.length?"hot":""}" id="updU" ${es.fresh?"":"disabled"}>🔄 更新題組</button></div>
+  <div class="rstbar"><div><b>🔁 重置，開始第 ${rnd+1} 輪</b><small>不用全部做完也能按（按兩次確認）。會清除${LV[S.level].n}的作答紀錄、重新洗牌出新題組，選項順序也會改變；新一輪答對照常得點。</small></div><button class="updu ${allDone||!es.fresh?"hot":""}" id="eRst">🔁 重置</button></div>
   <div class="lookbar"><button class="tg ${S.eall?"on":""}" id="eAll">📚 顯示全部 ${pool.length} 篇：${S.eall?"開":"關"}</button><span class="hint">關閉時只顯示本組 ${set.length} 篇；做完（理解＋克漏字）就能換新文章。</span></div>
   <div class="plist">${list.map((p,i)=>{const s=stats(p);return `
     <button class="pcard" data-id="${p.id}">
@@ -444,12 +444,12 @@ function eset(l){S.eset=S.eset||{}; const pool=ePool(l).map(p=>p.id);
   const fresh=pool.filter(id=>!S.done[id]&&!set.includes(id)); while(set.length<ESET&&fresh.length) set.push(fresh.shift());
   set.sort((a,b)=>pool.indexOf(a)-pool.indexOf(b)); S.eset[l]=set; return set;}
 function estats(l){const set=eset(l), pool=PASSAGES.filter(p=>p.level===l);
-  return {done:set.filter(id=>eDone(pool.find(p=>p.id===id))).length, fresh:pool.filter(p=>!S.done[p.id]&&!set.includes(p.id)).length};}
-function eUpdate(l){const set=eset(l), pool=ePool(l), fresh=pool.filter(p=>!S.done[p.id]&&!set.includes(p.id)).map(p=>p.id);
-  const done=set.filter(id=>eDone(pool.find(p=>p.id===id)));
-  if(!done.length){toast("先把一篇的理解題和克漏字做完，再按更新",2200);return false;}
-  if(!fresh.length){toast(eAllDone(l)?"這一級全部做完了！按「🔁 重置」開始新一輪":"新文章都輪過了，把本組做完就能重置",2600);return false;}
-  let n=0; S.eset[l]=set.map(id=>{ if(done.includes(id)&&fresh.length){n++;return fresh.shift();} return id; });
+  return {done:set.filter(id=>eDone(pool.find(p=>p.id===id))).length, fresh:pool.filter(p=>!eDone(p)&&!set.includes(p.id)).length};}
+function eUpdate(l){const set=eset(l), pool=ePool(l);
+  const fresh=pool.filter(p=>!S.done[p.id]&&!set.includes(p.id)).map(p=>p.id).concat(pool.filter(p=>S.done[p.id]&&!eDone(p)&&!set.includes(p.id)).map(p=>p.id));
+  if(!fresh.length){toast("其他文章都輪過了！按「🔁 重置」開始新一輪",2600);return false;}
+  const done=set.filter(id=>eDone(pool.find(p=>p.id===id))), swap=done.length?done:set.slice();
+  let n=0; S.eset[l]=set.map(id=>{ if(swap.includes(id)&&fresh.length){n++;return fresh.shift();} return id; });
   save(); toast(`已更新：換上 ${n} 篇新文章`,2000); return true;}
 function openPassage(id,t){
   stopReading(); closeSheet();
@@ -489,7 +489,7 @@ function renderRead(){
     <div class="player">
       <button class="play" id="playBtn">▶ 播放全文</button>
       <button class="stopb" id="stopBtn">⏹</button>
-      <div class="speeds">${[0.6,0.75,0.85,1].map(r=>`<button class="spd ${r===rate?"on":""}" data-r="${r}">${r}x</button>`).join("")}</div>
+      <div class="speeds">${[0.4,0.5,0.6,0.75,0.85,1].map(r=>`<button class="spd ${r===rate?"on":""}" data-r="${r}">${r}x</button>`).join("")}</div>
       <div class="toggles"><button class="tg" id="hideTg">🙈 隱藏文字（純聽力）</button><button class="tg ${S.showTr?"on":""}" id="trTg">🈶 逐句翻譯</button></div>
       <div class="prog" id="prog"><i></i></div>
     </div>
@@ -740,7 +740,7 @@ function renderCard(){
 function ePool(l){const pool=PASSAGES.filter(p=>p.level===l), o=(S.eorder||{})[l]; if(!o) return pool;
   const pos=new Map(o.map((id,i)=>[id,i])); return pool.slice().sort((a,b)=>(pos.has(a.id)?pos.get(a.id):1e9)-(pos.has(b.id)?pos.get(b.id):1e9));}
 function eAllDone(l){const pool=PASSAGES.filter(p=>p.level===l); return pool.length>0&&pool.every(eDone);}
-function eReset(l){ if(!eAllDone(l)){toast("這一級的文章全部做完後才能重置",2200);return;}
+function eReset(l){
   S.eround=S.eround||{}; S.eround[l]=(S.eround[l]||0)+1;
   const pool=PASSAGES.filter(p=>p.level===l);
   S.ehist=S.ehist||[]; S.ehist.push({t:Date.now(),l,n:pool.length,round:S.eround[l]});
