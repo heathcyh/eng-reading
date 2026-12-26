@@ -1,0 +1,422 @@
+// 翰林版 國中英語 第一冊（七上）段考複習
+// @ id | 群組 | 編號 | 標題 | 範圍說明 | *（★ 三段範圍）
+// # 重點標題 / - 重點 / T 表格標題 / | 表格列 / Q 題目 ‖ 正解 ‖ 錯 ‖ 錯 ‖ 錯 ‖ 解析 / C 問 ‖ 答
+
+@ u5 | 第三次段考（U5–U6） | U5 | Unit 5 What's the Date? | 節日・月份・日期・序數・When is…?・-ful 形容詞 | *
+# 問日期：What's the date (today)?
+- **What's the date today?** → **It's December 25(th).**（It's + 月份 + 日期）
+- 問星期幾要用 **What day is it today?** → **It's Friday.**（別和 date 搞混！）
+- 日期唸法：December 25 唸成 **December twenty-fifth**；寫法 **Dec. 25th**。
+# 問節日在什麼時候：When is …?
+- **When is Christmas?** → **It's on December 25.**（有「日」用 **on**）
+- **When is Mother's Day?** → **It's in May.**（只有「月」用 **in**）
+- **When is your birthday?** → **It's on March 3rd.** / **My birthday is in March.**
+- 介系詞口訣：**in** + 月份／季節／年；**on** + 日期／星期幾；**at** + 幾點。
+# 序數 first, second, third…
+- 1st **first**、2nd **second**、3rd **third**、5th **fifth**、8th **eighth**、9th **ninth**、12th **twelfth**、20th **twentieth**、21st **twenty-first**、30th **thirtieth**。
+- 縮寫看最後一個字：1 → **st**、2 → **nd**、3 → **rd**，其他 → **th**（但 11th、12th、13th 都是 th）。
+- 序數前面通常加 **the**：the first day、the second month。
+# 形容詞字尾 -ful（充滿…的）
+- wonder → **wonderful**、color → **colorful**、beauty → **beautiful**（y 改 i）、use → **useful**、help → **helpful**、care → **careful**、thank → **thankful**、pain → **painful**。
+- 節慶單字：Thanksgiving（感恩節，11 月第四個星期四）、Christmas（聖誕節）、Christmas Eve（平安夜）、Chinese New Year、Moon Festival、Dragon Boat Festival、Mother's Day、Father's Day、Teacher's Day、Halloween。
+T 十二個月份（第一個字母一定大寫）
+| 月份 | 英文 | 縮寫
+| 1 月 | January | Jan.
+| 2 月 | February | Feb.
+| 3 月 | March | Mar.
+| 4 月 | April | Apr.
+| 5 月 | May | May
+| 6 月 | June | Jun.
+| 7 月 | July | Jul.
+| 8 月 | August | Aug.
+| 9 月 | September | Sep.
+| 10 月 | October | Oct.
+| 11 月 | November | Nov.
+| 12 月 | December | Dec.
+Q 「三月」的英文是哪一個？ ‖ March ‖ May ‖ Monday ‖ Match ‖ March 三月；May 五月；Monday 星期一。
+Q 「十一月」的英文是哪一個？ ‖ November ‖ October ‖ December ‖ September ‖ November 十一月；October 十月；December 十二月；September 九月。
+Q 「八月」的英文是哪一個？ ‖ August ‖ April ‖ October ‖ June ‖ August 八月；April 四月。
+Q 哪一個月份拼字正確？ ‖ February ‖ Febuary ‖ Feburary ‖ Februery ‖ 二月 February，中間有 r-u-a-r-y，常漏掉第一個 r。
+Q 哪一個星期拼字正確？ ‖ Wednesday ‖ Wensday ‖ Wednesay ‖ Wendsday ‖ 星期三 Wednesday，d 不發音但要寫。
+Q 「第一」的序數是？ ‖ first ‖ one ‖ firstly ‖ oneth ‖ 1st = first。
+Q 「第三」的序數是？ ‖ third ‖ three ‖ threeth ‖ thrid ‖ 3rd = third。
+Q 「第五」的序數是？ ‖ fifth ‖ fiveth ‖ five ‖ fivth ‖ 5th = fifth（ve 改 f 再加 th）。
+Q 「第十二」的序數是？ ‖ twelfth ‖ twelveth ‖ twelve ‖ twelvth ‖ 12th = twelfth（ve 改 f 再加 th）。
+Q 「第二十一」的序數是？ ‖ twenty-first ‖ twenty-one ‖ twentieth-first ‖ twenty-oneth ‖ 21st = twenty-first，只有最後一個數字變序數。
+Q 22 的序數縮寫是？ ‖ 22nd ‖ 22th ‖ 22st ‖ 22rd ‖ 最後一個數字是 2 → nd。
+Q 13 的序數縮寫是？ ‖ 13th ‖ 13rd ‖ 13st ‖ 13nd ‖ 11、12、13 例外，都用 th。
+Q A: What's the ___ today? B: It's October 10th. ‖ date ‖ day ‖ time ‖ month ‖ 回答是「幾月幾日」，問 date。
+Q A: What ___ is it today? B: It's Tuesday. ‖ day ‖ date ‖ time ‖ month ‖ 回答是「星期幾」，問 What day is it today?
+Q A: What's the date today? B: ___ ‖ It's June 1st. ‖ It's Monday. ‖ It's sunny. ‖ It's seven o'clock. ‖ 問日期就回答月份＋日期。
+Q A: When is Christmas? B: It's ___ December 25. ‖ on ‖ in ‖ at ‖ of ‖ 有「日」用 on。
+Q A: When is Mother's Day? B: It's ___ May. ‖ in ‖ on ‖ at ‖ to ‖ 只有月份用 in。
+Q My birthday is ___ the eighth of July. ‖ on ‖ in ‖ at ‖ for ‖ the eighth of July 是日期 → on。
+Q We have a long vacation ___ summer. ‖ in ‖ on ‖ at ‖ to ‖ 季節用 in。
+Q A: ___ is Teacher's Day? B: It's on September 28. ‖ When ‖ What ‖ Who ‖ Where ‖ 回答是時間（日期），問 When。
+Q A: When is your birthday? B: ___ ‖ It's on April 5th. ‖ It's in the park. ‖ I'm twelve. ‖ It's five o'clock. ‖ 問生日在什麼時候 → 回答日期。
+Q Thanksgiving is on the fourth ___ in November. ‖ Thursday ‖ Thursdays ‖ third ‖ month ‖ 感恩節在十一月的第四個星期四。
+Q January is the ___ month of the year. ‖ first ‖ one ‖ second ‖ last ‖ 一月是一年的第一個月。
+Q December is the ___ month of the year. ‖ twelfth ‖ twelve ‖ tenth ‖ first ‖ 十二月是第十二個月：twelfth。
+Q Today is May 3rd. Tomorrow is May ___. ‖ 4th ‖ 2nd ‖ 3rd ‖ 5th ‖ 明天是 4 號。
+Q Children get candy on Halloween. It is on ___. ‖ October 31 ‖ December 25 ‖ January 1 ‖ May 1 ‖ 萬聖節是 10 月 31 日。
+Q The flowers are red, yellow, and purple. They are very ___. ‖ colorful ‖ careful ‖ useful ‖ painful ‖ 很多顏色 → colorful 色彩繽紛的。
+Q Be ___ ! The floor is wet. ‖ careful ‖ colorful ‖ thankful ‖ wonderful ‖ 地板濕 → 要小心 careful。
+Q This dictionary is very ___. It helps me learn new words. ‖ useful ‖ painful ‖ careful ‖ colorful ‖ 有用的 useful。
+Q We are ___ for our family on Thanksgiving. ‖ thankful ‖ painful ‖ colorful ‖ careful ‖ 感恩節 → 心存感激 thankful。
+Q beauty 加上 -ful 變成？ ‖ beautiful ‖ beautyful ‖ beautful ‖ beautifull ‖ 子音 + y 結尾：y 改 i 再加 ful；ful 只有一個 l。
+Q 哪一個字拼錯了？ ‖ wonderfull ‖ wonderful ‖ helpful ‖ useful ‖ 字尾 -ful 只有一個 l。
+Q The party was great. We had a ___ time. ‖ wonderful ‖ painful ‖ careful ‖ thankful ‖ 很棒的時光：wonderful。
+Q People eat turkey on ___. ‖ Thanksgiving ‖ Halloween ‖ Teacher's Day ‖ the Moon Festival ‖ 感恩節吃火雞。
+Q People eat mooncakes on ___. ‖ the Moon Festival ‖ Christmas ‖ Thanksgiving ‖ Halloween ‖ 中秋節吃月餅。
+Q December 24 is Christmas ___. ‖ Eve ‖ Day ‖ Night ‖ Tree ‖ 平安夜 Christmas Eve。
+Q 「Dec. 25th」應該怎麼唸？ ‖ December twenty-fifth ‖ December twenty-five ‖ December two-five ‖ twenty-five December ‖ 日期要唸序數：twenty-fifth。
+Q 哪一個句子正確？ ‖ My birthday is in March. ‖ My birthday is on March. ‖ My birthday is at March. ‖ My birthday in March. ‖ 只有月份用 in，句子還要有 be 動詞 is。
+Q 哪一個句子正確？ ‖ Christmas is on December 25. ‖ Christmas is in December 25. ‖ Christmas on December 25. ‖ Christmas is at December 25. ‖ 有日期用 on，且要有 is。
+Q 閱讀：Amy's birthday is on the second Sunday of May. That is Mother's Day, too. 問：When is Amy's birthday? ‖ In May. ‖ In March. ‖ In June. ‖ In April. ‖ 第二個星期日在五月，所以是 In May。
+Q 閱讀：Today is November 30. Tom's birthday is tomorrow. 問：What's the date of Tom's birthday? ‖ December 1st ‖ November 29th ‖ November 31st ‖ December 30th ‖ 11 月只有 30 天，明天是 12 月 1 日。
+C 「日期」和「星期幾」的問法各是什麼？ ‖ 日期：What's the date today? 星期幾：What day is it today?
+C When is …? 回答時月份和日期各用什麼介系詞？ ‖ 只有月份用 in（in May）；有日期用 on（on May 5）。
+C 一到六月的英文？ ‖ January、February、March、April、May、June
+C 七到十二月的英文？ ‖ July、August、September、October、November、December
+C first、second、third 的縮寫？ ‖ 1st、2nd、3rd（其他多半是 th，11th、12th、13th 也用 th）
+C 第五、第八、第九、第十二的序數？ ‖ fifth、eighth、ninth、twelfth
+C 第二十、第三十的序數？ ‖ twentieth、thirtieth（ty 改 tie 再加 th）
+C -ful 形容詞：美麗的、有用的、小心的、樂於助人的？ ‖ beautiful、useful、careful、helpful
+C 感恩節在什麼時候？ ‖ 十一月的第四個星期四（the fourth Thursday in November）
+C 「平安夜」和「聖誕節」的英文？ ‖ Christmas Eve（12/24）、Christmas（12/25）
+
+@ u6 | 第三次段考（U5–U6） | U6 | Unit 6 There Are Some Elephants Over There | 非洲動物・There is/are・Are there any…?・How many…?・位置介系詞 | *
+# There is / There are（某處有…）
+- **There is** + 單數名詞 / 不可數名詞：There is **a lion** in the zoo. There is **some water** in the pool.
+- **There are** + 複數名詞：There are **some elephants** over there.
+- 兩樣以上東西看**最靠近的第一個名詞**：There **is** a pen and two books on the desk. / There **are** two books and a pen on the desk.
+- 否定：There **isn't** a zebra here. / There **aren't any** monkeys here.（否定句用 **any**）
+# 問句：Is there…? / Are there any…?
+- **Is there** a giraffe in the zoo? → Yes, **there is**. / No, **there isn't**.
+- **Are there any** hippos in the river? → Yes, **there are**. / No, **there aren't**.
+- 肯定句用 **some**，否定句和問句用 **any**。
+# 問數量：How many…are there?
+- **How many** + **複數名詞** + **are there** + 地點？ → How many **lions** are there in the picture? → There are **three**.
+- 注意：How many 後面的名詞一定是複數。
+# 位置介系詞
+- in（在…裡）、on（在…上）、under（在…下）、near（在…附近）、next to（在…旁邊）、behind（在…後面）、in front of（在…前面）、between A and B（在 A 和 B 之間）、over there（在那裡）。
+T 非洲動物單字
+| 中文 | 英文 | 複數
+| 大象 | elephant | elephants
+| 長頸鹿 | giraffe | giraffes
+| 斑馬 | zebra | zebras
+| 獅子 | lion | lions
+| 河馬 | hippo | hippos
+| 猴子 | monkey | monkeys
+| 犀牛 | rhino | rhinos
+| 鱷魚 | crocodile | crocodiles
+| 老虎 | tiger | tigers
+| 鳥 | bird | birds
+Q 「長頸鹿」的英文是？ ‖ giraffe ‖ zebra ‖ hippo ‖ monkey ‖ 長頸鹿 giraffe；斑馬 zebra；河馬 hippo。
+Q 「斑馬」的英文是？ ‖ zebra ‖ giraffe ‖ lion ‖ tiger ‖ zebra 斑馬。
+Q 「河馬」的英文是？ ‖ hippo ‖ rhino ‖ horse ‖ hippos ‖ hippo 河馬（hippopotamus 的簡稱）。
+Q 「大象」的英文是？ ‖ elephant ‖ elegant ‖ eleven ‖ element ‖ elephant 大象。
+Q 「鱷魚」的英文是？ ‖ crocodile ‖ crocodle ‖ rhino ‖ monkey ‖ crocodile 鱷魚。
+Q There ___ a lion in the zoo. ‖ is ‖ are ‖ am ‖ be ‖ a lion 單數 → There is。
+Q There ___ some elephants over there. ‖ are ‖ is ‖ am ‖ be ‖ elephants 複數 → There are。
+Q There ___ some water in the river. ‖ is ‖ are ‖ am ‖ have ‖ water 不可數 → There is。
+Q There ___ two monkeys and a bird in the tree. ‖ are ‖ is ‖ am ‖ has ‖ 看最近的第一個名詞 two monkeys（複數）→ are。
+Q There ___ a bird and two monkeys in the tree. ‖ is ‖ are ‖ am ‖ have ‖ 第一個名詞 a bird（單數）→ is。
+Q There aren't ___ zebras in the picture. ‖ any ‖ some ‖ a ‖ an ‖ 否定句用 any。
+Q Are there ___ hippos in the river? ‖ any ‖ some ‖ a ‖ much ‖ 問句用 any。
+Q There are ___ giraffes near the trees. ‖ some ‖ any ‖ a ‖ an ‖ 肯定句用 some。
+Q A: Is there a crocodile in the lake? B: Yes, ___. ‖ there is ‖ it is ‖ there are ‖ it isn't ‖ Is there…? 用 there is / there isn't 回答。
+Q A: Are there any lions in the zoo? B: No, ___. ‖ there aren't ‖ there isn't ‖ they aren't ‖ it isn't ‖ Are there…? 用 there are / there aren't 回答。
+Q A: ___ elephants are there? B: There are five. ‖ How many ‖ How much ‖ How old ‖ What ‖ 問數量（可數）用 How many。
+Q How many ___ are there in the picture? ‖ zebras ‖ zebra ‖ a zebra ‖ zebra's ‖ How many 後面接複數名詞。
+Q A: How many birds are there in the tree? B: ___ ‖ There are three. ‖ It is three. ‖ They are birds. ‖ Yes, there are. ‖ 回答數量：There are + 數字。
+Q 哪一個句子正確？ ‖ There are four giraffes over there. ‖ There is four giraffes over there. ‖ There are four giraffe over there. ‖ There have four giraffes over there. ‖ 複數名詞 giraffes 配 are；中文的「有」不要用 have。
+Q 哪一個句子正確？ ‖ There isn't a tiger here. ‖ There aren't a tiger here. ‖ There isn't any tiger here. ‖ There not a tiger here. ‖ a tiger 單數 → There isn't a tiger。
+Q 把句子改成否定句：There are some monkeys in the tree. ‖ There aren't any monkeys in the tree. ‖ There aren't some monkeys in the tree. ‖ There isn't any monkeys in the tree. ‖ There are not some monkeys in the tree. ‖ 否定：are → aren't，some → any。
+Q 把句子改成問句：There is a hippo in the water. ‖ Is there a hippo in the water? ‖ There is a hippo in the water? ‖ Are there a hippo in the water? ‖ Is there any hippo in the water? ‖ 把 is 移到 there 前面。
+Q The cat is ___ the box. 你在盒子裡面看到貓。 ‖ in ‖ on ‖ under ‖ behind ‖ 在…裡面 in。
+Q The ball is ___ the table. 球在桌子底下。 ‖ under ‖ on ‖ in ‖ near ‖ 在…下面 under。
+Q The bank is ___ the school and the park. ‖ between ‖ next ‖ behind ‖ in front ‖ between A and B：在 A 和 B 之間。
+Q The bus stop is in ___ of the store. ‖ front ‖ next ‖ behind ‖ between ‖ in front of：在…前面。
+Q The zebra is next ___ the giraffe. ‖ to ‖ of ‖ in ‖ at ‖ next to：在…旁邊。
+Q Look! There are some lions over ___. ‖ there ‖ their ‖ they ‖ the ‖ over there：在那裡。their 是「他們的」。
+Q There ___ any milk in the bottle. ‖ isn't ‖ aren't ‖ don't ‖ doesn't ‖ milk 不可數 → isn't。
+Q Elephants have long ___. ‖ noses ‖ necks ‖ tails ‖ legs ‖ 大象的特色是長鼻子。
+Q Giraffes have long ___. ‖ necks ‖ noses ‖ ears ‖ teeth ‖ 長頸鹿的特色是長脖子。
+Q Zebras are black and ___. ‖ white ‖ red ‖ green ‖ blue ‖ 斑馬是黑白條紋。
+Q 「Many animals live in Africa.」Africa 是指？ ‖ 非洲 ‖ 美洲 ‖ 亞洲 ‖ 歐洲 ‖ Africa 非洲；America 美洲；Asia 亞洲。
+Q 閱讀：There are three lions and two zebras in the picture. There aren't any elephants. 問：How many animals are there in the picture? ‖ Five. ‖ Three. ‖ Two. ‖ Six. ‖ 3 隻獅子 + 2 隻斑馬 = 5。
+Q 閱讀：There are three lions and two zebras in the picture. There aren't any elephants. 問：Are there any elephants? ‖ No, there aren't. ‖ Yes, there are. ‖ No, there isn't. ‖ Yes, there is. ‖ 文中說沒有大象，用 No, there aren't.
+Q A: Where are the monkeys? B: ___ ‖ They're in the tree. ‖ There are three. ‖ Yes, they are. ‖ It's a monkey. ‖ 問 Where 要回答地點。
+Q 哪一句的意思是「河裡有一些河馬」？ ‖ There are some hippos in the river. ‖ The river has some hippo. ‖ Some hippos is in the river. ‖ There is some hippos in the river. ‖ 中文「某處有…」用 There is/are；hippos 複數用 are。
+Q We should be kind ___ animals. ‖ to ‖ at ‖ of ‖ on ‖ be kind to…：對…友善。
+Q People and animals can live ___. ‖ together ‖ alone ‖ again ‖ ago ‖ live together：一起生活（共存）。
+C There is 和 There are 怎麼選？ ‖ 看第一個名詞：單數或不可數 → There is；複數 → There are。
+C There is/are 的否定句和問句用 some 還是 any？ ‖ 肯定句 some；否定句、問句 any。
+C Is there…? 的簡答？ ‖ Yes, there is. / No, there isn't.
+C Are there any…? 的簡答？ ‖ Yes, there are. / No, there aren't.
+C 問「有幾隻…」的句型？ ‖ How many + 複數名詞 + are there + 地點？ → There are + 數字.
+C 大象、長頸鹿、斑馬、河馬的英文？ ‖ elephant、giraffe、zebra、hippo
+C 獅子、老虎、猴子、鱷魚的英文？ ‖ lion、tiger、monkey、crocodile
+C 在…前面、在…後面、在…旁邊、在…之間？ ‖ in front of、behind、next to、between…and…
+C 「在那裡」英文？ ‖ over there
+
+@ u1 | 一、二段範圍複習（Starter–U4） | U1 | Unit 1 Who's That Handsome Boy? | 自我介紹・家人・職業・年紀・Who…?・be 動詞・-er 職業名詞
+# be 動詞（am / is / are）
+- **I am**（I'm）、**you are**（you're）、**he / she / it is**（he's / she's / it's）、**we / you / they are**。
+- 否定：加 **not** → I'm not、isn't、aren't。問句：be 動詞移到句首 → **Is he a doctor?** → Yes, he is. / No, he isn't.
+# 問身分：Who…?
+- **Who is that handsome boy?** → **He is my brother, Tom.**
+- **Who are they?** → **They are my grandparents.**
+- 問職業：**What does your father do?** / **Is your mother a nurse?** → Yes, she is.
+# 問年紀：How old…?
+- **How old are you?** → **I'm twelve (years old).**
+- **How old is your sister?** → **She's ten.**
+# 職業名詞：動詞 + er / r
+- teach → **teacher**、sing → **singer**、farm → **farmer**、play → **player**、write → **writer**、drive → **driver**、dance → **dancer**、report → **reporter**。
+- 其他職業：doctor、nurse、cook、police officer、student、engineer、artist。
+T 家人稱謂
+| 中文 | 英文
+| 祖父母 | grandparents（grandfather / grandmother）
+| 父母 | parents（father / mother）
+| 叔伯舅、姑姨嬸 | uncle、aunt
+| 堂表兄弟姊妹 | cousin
+| 兄弟、姊妹 | brother、sister
+| 兒子、女兒 | son、daughter
+Q 「英俊的」的英文是？ ‖ handsome ‖ pretty ‖ tall ‖ heavy ‖ handsome 英俊的（形容男生）。
+Q 「記者」的英文是？ ‖ reporter ‖ farmer ‖ singer ‖ driver ‖ report 報導 → reporter 記者。
+Q 「警察」的英文是？ ‖ police officer ‖ post officer ‖ doctor ‖ nurse ‖ police officer 警察。
+Q teach 變成職業名詞是？ ‖ teacher ‖ teachor ‖ teachman ‖ teachs ‖ teach + er = teacher。
+Q write 變成職業名詞是？ ‖ writer ‖ writter ‖ writor ‖ writeer ‖ 字尾是 e 只加 r：writer。
+Q drive 變成職業名詞是？ ‖ driver ‖ driveer ‖ drivor ‖ drivers ‖ drive + r = driver。
+Q 哪一個不是「動詞 + er」的職業名詞？ ‖ doctor ‖ singer ‖ farmer ‖ player ‖ doctor 字尾是 -or，不是 sing、farm、play 這種動詞加 er。
+Q My uncle works on a farm. He is a ___. ‖ farmer ‖ singer ‖ writer ‖ nurse ‖ 在農場工作 → 農夫 farmer。
+Q I ___ a student. ‖ am ‖ is ‖ are ‖ be ‖ I 配 am。
+Q My parents ___ teachers. ‖ are ‖ is ‖ am ‖ be ‖ parents 複數配 are。
+Q She ___ my aunt. ‖ is ‖ are ‖ am ‖ be ‖ She 配 is。
+Q A: ___ is that girl? B: She's my cousin, Amy. ‖ Who ‖ What ‖ How ‖ Where ‖ 回答是「人是誰」，問 Who。
+Q A: Who are they? B: ___ ‖ They're my grandparents. ‖ They're seventy. ‖ Yes, they are. ‖ They're in the park. ‖ 問 Who 要回答身分。
+Q A: Is your father a doctor? B: No, ___. He's a cook. ‖ he isn't ‖ he is ‖ she isn't ‖ he doesn't ‖ Is your father…? 用 he is / he isn't 回答。
+Q A: Are you a reporter? B: Yes, ___. ‖ I am ‖ you are ‖ I'm ‖ I do ‖ 簡答的肯定句不能縮寫，所以 Yes, I am.（不能說 Yes, I'm.）
+Q A: How ___ is your brother? B: He's fifteen. ‖ old ‖ many ‖ much ‖ tall ‖ 問年紀 How old。
+Q A: How old are you? B: ___ ‖ I'm thirteen years old. ‖ I'm fine, thank you. ‖ I'm a student. ‖ I'm Tom. ‖ 問年紀回答幾歲。
+Q 我爸爸的姊妹是我的？ ‖ aunt ‖ uncle ‖ cousin ‖ niece ‖ 爸爸的姊妹 = 姑姑 aunt。
+Q 我阿姨的兒子是我的？ ‖ cousin ‖ brother ‖ uncle ‖ nephew ‖ 阿姨的孩子是表兄弟姊妹 cousin。
+Q 我爸爸和媽媽合起來叫？ ‖ parents ‖ grandparents ‖ cousins ‖ uncles ‖ parents 父母。
+Q 哪一個句子正確？ ‖ He isn't a singer. ‖ He not is a singer. ‖ He aren't a singer. ‖ He don't a singer. ‖ 否定句在 be 動詞後加 not：is not = isn't。
+Q 哪一個句子正確？ ‖ Is she your sister? ‖ She is your sister? ‖ Are she your sister? ‖ Does she your sister? ‖ be 動詞問句：Is 移到句首。
+Q 「Tom and I」要配哪個 be 動詞？ ‖ are ‖ am ‖ is ‖ be ‖ Tom and I = we，配 are。
+Q 閱讀：This is Ben. He is fourteen. His mother is a nurse, and his father is a bus driver. 問：What does Ben's father do? ‖ He is a bus driver. ‖ He is a nurse. ‖ He is fourteen. ‖ He is a student. ‖ his father is a bus driver。
+Q My sister is very ___. She is only three. ‖ young ‖ old ‖ tall ‖ handsome ‖ 才三歲 → 很年輕（小）young。
+C I / you / he / she / they 各配哪個 be 動詞？ ‖ I am；you are；he / she / it is；we / you / they are
+C 問「那是誰」和回答？ ‖ Who is that? → He / She is my…
+C 問年紀和回答？ ‖ How old are you? → I'm twelve (years old).
+C teacher、singer、farmer、writer 的原動詞？ ‖ teach、sing、farm、write
+C 叔叔、阿姨、表（堂）兄弟姊妹？ ‖ uncle、aunt、cousin
+C 祖父母、父母？ ‖ grandparents、parents
+C 記者、警察、廚師、護理師？ ‖ reporter、police officer、cook、nurse
+
+@ u2 | 一、二段範圍複習（Starter–U4） | U2 | Unit 2 Where Are My Pencils? | 房間家具・文具・this/that/these/those・Where…?・名詞複數・介系詞
+# this / that / these / those
+- 近的單數 **this**、遠的單數 **that**；近的複數 **these**、遠的複數 **those**。
+- **What is this?** → **It's a ruler.** / **What are these?** → **They're scissors.**
+- Is this your pen? → Yes, **it** is. / Are those your books? → No, **they** aren't.
+# 問位置：Where is / are…?
+- **Where is my pen?** → **It's on the desk.**
+- **Where are my pencils?** → **They're in the pencil case.**
+# 名詞複數規則
+- 一般加 **s**：book → books、pen → pens。
+- 字尾 s、x、sh、ch 加 **es**：box → **boxes**、watch → **watches**、dish → **dishes**、bus → **buses**。
+- 子音 + y：y 改 i 加 es：baby → **babies**、library → **libraries**；母音 + y 直接加 s：toy → **toys**。
+- 字尾 f / fe：改 v 加 es：knife → **knives**、leaf → **leaves**。
+- 不規則：man → **men**、woman → **women**、child → **children**、foot → **feet**、tooth → **teeth**、mouse → **mice**。
+- 一定用複數：**scissors、glasses、pants、shoes**（數量用 a pair of）。
+T 房間與家具
+| 中文 | 英文
+| 臥室、廚房 | bedroom、kitchen
+| 客廳、浴室 | living room、bathroom
+| 沙發、桌子、椅子 | sofa、table、chair
+| 書桌、床、檯燈 | desk、bed、lamp
+| 書架、衣櫃 | bookshelf、closet
+| 文具 | pencil、eraser、ruler、notebook、scissors、pencil case
+Q 「橡皮擦」的英文是？ ‖ eraser ‖ ruler ‖ marker ‖ pencil ‖ eraser 橡皮擦；ruler 尺。
+Q 「剪刀」的英文是？ ‖ scissors ‖ scissor ‖ sisters ‖ knives ‖ 剪刀永遠用複數 scissors。
+Q 「客廳」的英文是？ ‖ living room ‖ bedroom ‖ bathroom ‖ classroom ‖ living room 客廳。
+Q 「書架」的英文是？ ‖ bookshelf ‖ bookstore ‖ bookmark ‖ notebook ‖ bookshelf 書架；bookstore 書店。
+Q A: What's ___? (手上拿著一枝筆) B: It's a pen. ‖ this ‖ these ‖ those ‖ they ‖ 近的、單數 → this。
+Q A: What are ___? (指著遠處的鞋子) B: They're my shoes. ‖ those ‖ that ‖ this ‖ it ‖ 遠的、複數 → those。
+Q ___ are my books. (就在你手邊) ‖ These ‖ This ‖ That ‖ It ‖ 近的、複數 → These。
+Q A: Is that your bag? B: Yes, ___ is. ‖ it ‖ that ‖ this ‖ they ‖ 回答時 this / that 用 it 代替。
+Q A: Are these your pencils? B: No, ___ aren't. ‖ they ‖ these ‖ it ‖ those ‖ 回答時 these / those 用 they 代替。
+Q A: Where ___ my glasses? B: They're on the sofa. ‖ are ‖ is ‖ am ‖ be ‖ glasses（眼鏡）是複數 → are。
+Q A: Where is the cat? B: ___ ‖ It's under the bed. ‖ They're under the bed. ‖ It's a cat. ‖ Yes, it is. ‖ 問 Where → 回答位置，cat 單數用 It's。
+Q box 的複數是？ ‖ boxes ‖ boxs ‖ boxies ‖ boxen ‖ 字尾 x 加 es。
+Q knife 的複數是？ ‖ knives ‖ knifes ‖ knifs ‖ knivies ‖ 字尾 fe 改 v 加 es。
+Q child 的複數是？ ‖ children ‖ childs ‖ childes ‖ childrens ‖ 不規則：child → children。
+Q library 的複數是？ ‖ libraries ‖ librarys ‖ libraryes ‖ librares ‖ 子音 + y：y 改 i 加 es。
+Q toy 的複數是？ ‖ toys ‖ toies ‖ toyes ‖ toy ‖ 母音 + y 直接加 s。
+Q tooth 的複數是？ ‖ teeth ‖ tooths ‖ toothes ‖ teeths ‖ 不規則：tooth → teeth。
+Q There are two ___ on the desk. ‖ watches ‖ watchs ‖ watch ‖ watchies ‖ 字尾 ch 加 es。
+Q The lamp is ___ the desk. 檯燈在書桌上。 ‖ on ‖ in ‖ under ‖ between ‖ 在…上面 on。
+Q My bag is ___ the chair. 書包在椅子後面。 ‖ behind ‖ in front of ‖ on ‖ in ‖ behind 在…後面。
+Q 哪一個句子正確？ ‖ These are my erasers. ‖ These is my erasers. ‖ This are my erasers. ‖ These are my eraser. ‖ These 配 are，後面名詞也要複數。
+Q 哪一個句子正確？ ‖ Where are my socks? ‖ Where is my socks? ‖ Where my socks are? ‖ Where are my sock? ‖ socks 複數配 are，問句 be 動詞放主詞前。
+Q 閱讀：Ken's room is small. There is a bed, a desk, and a lamp. His books are on the bookshelf, and his bag is under the desk. 問：Where is Ken's bag? ‖ Under the desk. ‖ On the bookshelf. ‖ On the bed. ‖ Next to the lamp. ‖ his bag is under the desk。
+Q We cook in the ___. ‖ kitchen ‖ bedroom ‖ bathroom ‖ living room ‖ 在廚房煮飯。
+Q I need a ___ to draw a straight line. ‖ ruler ‖ eraser ‖ pencil case ‖ sofa ‖ 畫直線要用尺 ruler。
+C this、that、these、those 怎麼分？ ‖ 近單數 this；遠單數 that；近複數 these；遠複數 those
+C 回答 Is this…? / Are these…? 要用什麼代名詞？ ‖ 單數用 it；複數用 they
+C 字尾 s、x、sh、ch 的複數怎麼加？ ‖ 加 es：boxes、watches、dishes、buses
+C 子音 + y 的複數？ ‖ y 改 i 加 es：babies、libraries
+C child、man、foot、tooth、mouse 的複數？ ‖ children、men、feet、teeth、mice
+C 永遠用複數的東西？ ‖ scissors、glasses、pants、shoes（a pair of …）
+C 臥室、廚房、客廳、浴室？ ‖ bedroom、kitchen、living room、bathroom
+
+@ u3 | 一、二段範圍複習（Starter–U4） | U3 | Unit 3 Open the Magic Door | 標誌與規則・實驗室安全・祈使句・Let's・Can…?・受格代名詞
+# 祈使句（命令、請求）
+- 用**原形動詞**開頭：**Open** the door. / **Be** quiet.
+- 否定：**Don't** + 原形動詞：**Don't run** in the hall. / **Don't be** late.
+- 禮貌一點加 **please**：**Please** sit down. / Sit down, **please**.（逗號）
+- 標誌常用：**No** + V-ing / 名詞：No smoking.（禁止吸菸）No parking. No food or drinks.
+# 提議：Let's / Let's not
+- **Let's** + 原形動詞：**Let's go** to the library.（我們去…吧）
+- **Let's not** + 原形動詞：**Let's not** play here.
+- 回答：**OK. / Sure. / Good idea.** 或 **Sorry, I can't.**
+# 能力與請求：Can…?
+- **Can you swim?** → Yes, I **can**. / No, I **can't**.（can 後面接原形動詞）
+- 請求：**Can I** use your pen? → **Sure. Here you are.**
+- 主詞是第三人稱也不加 s：He **can play** the piano.（不是 cans / plays）
+# 受格代名詞（放在動詞或介系詞後面）
+- I → **me**、you → **you**、he → **him**、she → **her**、it → **it**、we → **us**、they → **them**。
+- Please help **me**. / I like **them**. / Look at **her**.
+T 主格與受格
+| 主格 | 受格 | 所有格
+| I | me | my
+| you | you | your
+| he | him | his
+| she | her | her
+| it | it | its
+| we | us | our
+| they | them | their
+Q ___ the window, please. It's hot. ‖ Open ‖ Opens ‖ Opening ‖ To open ‖ 祈使句用原形動詞開頭。
+Q ___ run in the classroom. ‖ Don't ‖ Not ‖ No ‖ Doesn't ‖ 否定祈使句：Don't + 原形動詞。
+Q ___ quiet in the library. ‖ Be ‖ Is ‖ Are ‖ Being ‖ 形容詞 quiet 前面要用 Be。
+Q Don't ___ late for school. ‖ be ‖ is ‖ are ‖ being ‖ Don't 後面接原形 be。
+Q 標誌上寫「No smoking.」意思是？ ‖ 禁止吸菸 ‖ 禁止停車 ‖ 禁止飲食 ‖ 禁止拍照 ‖ smoke 吸菸 → No smoking。
+Q 在實驗室裡，哪一句是正確的規定？ ‖ Don't eat or drink in the lab. ‖ Run in the lab. ‖ Touch everything in the lab. ‖ Eat your lunch in the lab. ‖ 實驗室禁止飲食。
+Q A: Let's ___ basketball. B: Good idea! ‖ play ‖ plays ‖ playing ‖ to play ‖ Let's + 原形動詞。
+Q Let's ___ go to the park. It's raining. ‖ not ‖ don't ‖ no ‖ isn't ‖ Let's not + 原形動詞：我們不要…。
+Q A: Let's go to the movies. B: ___ I have to study. ‖ Sorry, I can't. ‖ Good idea. ‖ Sure. ‖ Yes, let's. ‖ 後面說要讀書 → 拒絕。
+Q A: Can you ___ a bike? B: Yes, I can. ‖ ride ‖ rides ‖ riding ‖ rode ‖ can 後接原形動詞。
+Q My brother can ___ very fast. ‖ swim ‖ swims ‖ swimming ‖ to swim ‖ can 後面永遠是原形，不加 s。
+Q A: Can I use your eraser? B: ___ ‖ Sure. Here you are. ‖ Yes, I can. ‖ No, you aren't. ‖ It's an eraser. ‖ 借東西時回答 Sure. Here you are.
+Q A: Can your sister play the piano? B: No, ___. ‖ she can't ‖ she isn't ‖ she doesn't ‖ he can't ‖ Can…? 用 can / can't 回答。
+Q Please help ___. I can't open the box. ‖ me ‖ I ‖ my ‖ mine ‖ 動詞 help 後面用受格 me。
+Q Look at ___. They are dancing. ‖ them ‖ they ‖ their ‖ theirs ‖ 介系詞 at 後面用受格 them。
+Q I like Mr. Wang. I often talk to ___. ‖ him ‖ he ‖ his ‖ her ‖ Mr. Wang 是男生，受格 him。
+Q This is Amy. Do you know ___? ‖ her ‖ she ‖ hers ‖ him ‖ Amy 是女生，受格 her。
+Q Tom and I are friends. Our teacher likes ___. ‖ us ‖ we ‖ our ‖ them ‖ Tom and I = we，受格 us。
+Q 哪一個句子正確？ ‖ Please don't touch it. ‖ Please not touch it. ‖ Please don't touches it. ‖ Please no touch it. ‖ 否定祈使句：don't + 原形。
+Q 哪一個句子正確？ ‖ He can sing well. ‖ He cans sing well. ‖ He can sings well. ‖ He can singing well. ‖ can 不加 s，後接原形 sing。
+Q 哪一個句子正確？ ‖ Let's go home. ‖ Let's goes home. ‖ Let's going home. ‖ Let us goes home. ‖ Let's + 原形動詞。
+Q 「Turn off the lights.」意思是？ ‖ 把燈關掉 ‖ 把燈打開 ‖ 把燈換掉 ‖ 把燈弄亮 ‖ turn off 關掉；turn on 打開。
+Q 閱讀：Library Rules: Be quiet. Don't eat in the library. You can borrow three books. 問：What can you do in the library? ‖ Borrow books. ‖ Eat snacks. ‖ Talk loudly. ‖ Play games. ‖ You can borrow three books.
+Q A: The door is open. It's cold. B: OK. I'll ___ it. ‖ close ‖ open ‖ eat ‖ wash ‖ 很冷 → 把門關上 close。
+Q 「Wash your hands before you eat.」是哪一種句子？ ‖ 祈使句 ‖ 疑問句 ‖ 否定句 ‖ There is 句型 ‖ 原形動詞 Wash 開頭，是祈使句。
+C 祈使句怎麼寫？否定呢？ ‖ 原形動詞開頭；否定用 Don't + 原形動詞。
+C 形容詞的祈使句怎麼寫？ ‖ Be + 形容詞：Be quiet. / Don't be late.
+C 「我們去…吧」「我們不要…吧」？ ‖ Let's + 原形動詞；Let's not + 原形動詞
+C can 後面接什麼？第三人稱要加 s 嗎？ ‖ 接原形動詞；can 和後面的動詞都不加 s。
+C 借東西時「當然，給你」怎麼說？ ‖ Sure. Here you are.
+C I、he、she、we、they 的受格？ ‖ me、him、her、us、them
+C 「禁止吸菸」「禁止停車」的標誌？ ‖ No smoking. / No parking.
+
+@ u4 | 一、二段範圍複習（Starter–U4） | U4 | Unit 4 What Time Is the Concert? | 音樂與偶像・時間・星期・現在進行式・複合名詞
+# 問時間
+- **What time is it?** → **It's seven (o'clock).** / **It's seven thirty.**（7:30）/ **It's ten fifteen.**（10:15）
+- **What time is the concert?** → **It's at eight.**（活動在幾點：at + 時間）
+- a.m. 上午、p.m. 下午；half past seven = 7:30；a quarter past eight = 8:15。
+# 現在進行式：be 動詞 + V-ing（正在…）
+- I **am reading**. / She **is singing**. / They **are dancing**.
+- 問句：**What are you doing?** → **I'm doing my homework.** / **Is he sleeping?** → Yes, he is.
+- 常配合 **now、Look!、Listen!**。
+# V-ing 的變化
+- 一般加 ing：read → **reading**、play → **playing**。
+- 字尾不發音的 e：去 e 加 ing：make → **making**、dance → **dancing**、write → **writing**。
+- 短母音 + 單一子音：重複字尾再加 ing：run → **running**、swim → **swimming**、sit → **sitting**、get → **getting**。
+- ie 改 y 加 ing：lie → **lying**、die → **dying**。
+# 複合名詞
+- 兩個字合成一個字：class + room → **classroom**、basket + ball → **basketball**、birth + day → **birthday**、home + work → **homework**、book + store → **bookstore**、sun + flower → **sunflower**。
+T 星期（第一個字母大寫）
+| 中文 | 英文 | 縮寫
+| 星期一 | Monday | Mon.
+| 星期二 | Tuesday | Tue.
+| 星期三 | Wednesday | Wed.
+| 星期四 | Thursday | Thu.
+| 星期五 | Friday | Fri.
+| 星期六 | Saturday | Sat.
+| 星期日 | Sunday | Sun.
+Q 「演唱會」的英文是？ ‖ concert ‖ contest ‖ cartoon ‖ corner ‖ concert 演唱會、音樂會。
+Q 「星期四」的英文是？ ‖ Thursday ‖ Tuesday ‖ Thirsday ‖ Saturday ‖ Thursday 星期四；Tuesday 星期二。
+Q 「星期六」的英文是？ ‖ Saturday ‖ Sunday ‖ Satday ‖ Thursday ‖ Saturday 星期六。
+Q A: What time is it? B: ___ ‖ It's nine thirty. ‖ It's Monday. ‖ It's May 5. ‖ It's at the park. ‖ 問時間回答幾點。
+Q A: What time is the movie? B: It's ___ seven. ‖ at ‖ on ‖ in ‖ of ‖ 活動在幾點：at + 時間。
+Q 7:45 怎麼說？ ‖ seven forty-five ‖ seven fourteen ‖ forty-five seven ‖ seven forty-fifth ‖ 時間直接唸數字：seven forty-five。
+Q 8:30 也可以說成？ ‖ half past eight ‖ half past nine ‖ a quarter past eight ‖ eight half ‖ 30 分 = half past。
+Q Look! The baby ___ sleeping. ‖ is ‖ are ‖ am ‖ be ‖ 現在進行式：The baby 配 is。
+Q They ___ playing basketball now. ‖ are ‖ is ‖ am ‖ do ‖ They 配 are。
+Q Listen! Amy is ___ a song. ‖ singing ‖ sing ‖ sings ‖ sang ‖ be 動詞 + V-ing。
+Q make 的 V-ing 是？ ‖ making ‖ makeing ‖ makking ‖ maked ‖ 字尾 e 去 e 加 ing。
+Q run 的 V-ing 是？ ‖ running ‖ runing ‖ runeing ‖ runs ‖ 短母音 + 單子音：重複 n 再加 ing。
+Q swim 的 V-ing 是？ ‖ swimming ‖ swiming ‖ swimeing ‖ swimms ‖ 重複 m 再加 ing。
+Q write 的 V-ing 是？ ‖ writing ‖ writting ‖ writeing ‖ writes ‖ 去 e 加 ing，t 不重複。
+Q play 的 V-ing 是？ ‖ playing ‖ plaing ‖ playying ‖ plaiing ‖ 一般動詞直接加 ing。
+Q A: What are you doing? B: ___ ‖ I'm watching TV. ‖ I watch TV. ‖ Yes, I am. ‖ It's ten o'clock. ‖ 問正在做什麼，用現在進行式回答。
+Q A: Is your mom cooking? B: Yes, ___. ‖ she is ‖ she does ‖ she cooks ‖ he is ‖ Is…? 用 is / isn't 回答。
+Q A: What is your brother doing? B: He ___ his homework. ‖ is doing ‖ doing ‖ are doing ‖ do ‖ He is + V-ing。
+Q 哪一個句子正確？ ‖ We are dancing now. ‖ We dancing now. ‖ We are dance now. ‖ We is dancing now. ‖ 現在進行式需要 be 動詞 + V-ing。
+Q 哪一個句子正確？ ‖ Are they swimming? ‖ They are swimming? ‖ Do they swimming? ‖ Are they swim? ‖ 問句：be 動詞移到句首，動詞維持 V-ing。
+Q class + room 合成的複合名詞是？ ‖ classroom ‖ roomclass ‖ classes room ‖ classrooms ‖ classroom 教室。
+Q 哪一個不是複合名詞？ ‖ teacher ‖ basketball ‖ homework ‖ birthday ‖ teacher 是 teach + er，不是兩個名詞合成。
+Q The concert is on Friday ___. 星期五晚上。 ‖ evening ‖ morning ‖ noon ‖ afternoon ‖ 晚上 evening。
+Q 閱讀：The concert starts at 7:30 p.m. on Saturday. Tickets are 500 dollars. 問：When is the concert? ‖ On Saturday evening. ‖ On Saturday morning. ‖ On Sunday evening. ‖ On Friday evening. ‖ p.m. 是下午／晚上，7:30 p.m. 是晚上。
+Q The day after Tuesday is ___. ‖ Wednesday ‖ Monday ‖ Thursday ‖ Sunday ‖ 星期二的隔天是星期三。
+C 問現在幾點和回答？ ‖ What time is it? → It's seven thirty.
+C 問活動在幾點和回答？ ‖ What time is the concert? → It's at eight.
+C 現在進行式的公式？ ‖ be 動詞（am / is / are）+ V-ing
+C make、dance、write 的 V-ing？ ‖ making、dancing、writing（去 e 加 ing）
+C run、swim、sit、get 的 V-ing？ ‖ running、swimming、sitting、getting（重複字尾）
+C 「你正在做什麼？」？ ‖ What are you doing?
+C 星期一到星期日？ ‖ Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday
+C 教室、籃球、生日、作業、書店的複合名詞？ ‖ classroom、basketball、birthday、homework、bookstore
+
+@ st | 一、二段範圍複習（Starter–U4） | ST | Starter Unit 複習國小 | 字母・打招呼・自我介紹・be 動詞・寫句子的規則
+# 打招呼與自我介紹
+- Good morning.（早安）/ Good afternoon.（午安）/ Good evening.（晚安，見面時）/ Good night.（晚安，睡前或道別）
+- **What's your name?** → **My name is Kevin.** / **I'm Kevin.**
+- **How are you?** → **I'm fine, thank you. And you?**
+- **Nice to meet you.** → **Nice to meet you, too.**
+# 寫英文句子的規則
+- 句子**第一個字母大寫**；**I**（我）永遠大寫；人名、地名、星期、月份第一個字母大寫。
+- 句尾要有標點：直述句用句點 **.**、問句用問號 **?**、驚嘆用 **!**。
+- 單字之間要空格，逗號後也空一格。
+Q 早上見到老師要說？ ‖ Good morning. ‖ Good night. ‖ Goodbye. ‖ Good evening. ‖ 早上見面說 Good morning。
+Q 睡覺前跟家人說？ ‖ Good night. ‖ Good morning. ‖ Good afternoon. ‖ Nice to meet you. ‖ 睡前說 Good night。
+Q A: What's your name? B: ___ ‖ My name is Lily. ‖ I'm fine. ‖ I'm twelve. ‖ Nice to meet you. ‖ 問名字回答名字。
+Q A: How are you? B: ___ ‖ I'm fine, thank you. ‖ I'm Tom. ‖ I'm twelve. ‖ I'm a student. ‖ How are you? 問近況。
+Q A: Nice to meet you. B: ___ ‖ Nice to meet you, too. ‖ Yes, I am. ‖ Thank you. Bye. ‖ I'm fine. ‖ 初次見面：Nice to meet you, too.
+Q 哪一句寫法完全正確？ ‖ My name is Kevin. ‖ my name is kevin. ‖ My name is kevin ‖ my name is Kevin. ‖ 句首大寫、人名大寫、句尾句點。
+Q 哪一句寫法完全正確？ ‖ Are you a student? ‖ are you a student? ‖ Are you a student. ‖ Are you a Student? ‖ 問句用問號；student 不用大寫。
+Q 哪一個字一定要大寫？ ‖ Monday ‖ apple ‖ school ‖ teacher ‖ 星期的第一個字母一定大寫。
+Q 「I」在句子中間要寫成？ ‖ I（永遠大寫） ‖ i ‖ 看情況 ‖ me ‖ 代名詞 I 不論在哪裡都大寫。
+Q 字母 B 的小寫是？ ‖ b ‖ d ‖ p ‖ q ‖ B 的小寫 b，常和 d 搞混。
+Q 「What's」是哪兩個字的縮寫？ ‖ What is ‖ What are ‖ What has to ‖ What was ‖ What's = What is。
+Q 「I'm」是哪兩個字的縮寫？ ‖ I am ‖ I is ‖ I are ‖ I have ‖ I'm = I am。
+Q You ___ my good friend. ‖ are ‖ is ‖ am ‖ be ‖ you 配 are。
+Q He ___ my classmate. ‖ is ‖ are ‖ am ‖ be ‖ he 配 is。
+Q 和朋友道別時說？ ‖ See you. ‖ Good morning. ‖ How are you? ‖ What's your name? ‖ 道別：See you. / Goodbye.
+C 早安、午安、晚安（見面）、晚安（睡前）？ ‖ Good morning、Good afternoon、Good evening、Good night
+C 問名字和回答？ ‖ What's your name? → My name is … / I'm …
+C 初次見面怎麼說、怎麼回？ ‖ Nice to meet you. → Nice to meet you, too.
+C 英文句子哪些地方要大寫？ ‖ 句首第一個字母、I、人名、地名、星期、月份。
+C What's、I'm、It's 是哪兩個字的縮寫？ ‖ What is、I am、It is

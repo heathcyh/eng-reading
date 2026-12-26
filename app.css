@@ -405,3 +405,6 @@ body.padon .wrap{padding-top:calc(var(--padh) + 8px)}
 .vcard.done b{font-size:24px}
 .vcbtns{display:flex;gap:8px}.vcbtns button{flex:1;padding:12px;border-radius:12px;font-weight:800;background:var(--brand-soft);color:var(--brand)}
 .vcbtns .yes{background:var(--ok);color:#fff}.vcbtns .no{background:var(--bad-soft);color:var(--bad)}
+.qsay{font-style:normal;font-size:15px;margin-left:6px;padding:2px 4px;opacity:.6;cursor:pointer;flex:none}
+.qsay:active{opacity:1}
+.opt[data-done]{cursor:default}

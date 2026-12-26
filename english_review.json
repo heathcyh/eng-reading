@@ -1,0 +1,2767 @@
+{
+ "version": 1,
+ "updated": "2026-12-26",
+ "title": "英文段考複習（翰林版）",
+ "desc": "依翰林版國中英語第一冊（七上）進度：每課有文法重點、單字表、選擇題和問答卡。",
+ "note": "題目依翰林七上各課的主題與文法句型編寫（非課本原文）；可勾選單元做模擬考，答錯的題目會進錯題本。",
+ "starLabel": "第三次段考",
+ "exam2": "第三次段考範圍：Unit 5 What's the Date?、Unit 6 There Are Some Elephants Over There。",
+ "units": [
+  {
+   "id": "u5",
+   "sub": "第三次段考（U5–U6）",
+   "no": "U5",
+   "star": true,
+   "title": "Unit 5 What's the Date?",
+   "range": "節日・月份・日期・序數・When is…?・-ful 形容詞",
+   "key": [
+    {
+     "h": "問日期：What's the date (today)?",
+     "pts": [
+      "**What's the date today?** → **It's December 25(th).**（It's + 月份 + 日期）",
+      "問星期幾要用 **What day is it today?** → **It's Friday.**（別和 date 搞混！）",
+      "日期唸法：December 25 唸成 **December twenty-fifth**；寫法 **Dec. 25th**。"
+     ]
+    },
+    {
+     "h": "問節日在什麼時候：When is …?",
+     "pts": [
+      "**When is Christmas?** → **It's on December 25.**（有「日」用 **on**）",
+      "**When is Mother's Day?** → **It's in May.**（只有「月」用 **in**）",
+      "**When is your birthday?** → **It's on March 3rd.** / **My birthday is in March.**",
+      "介系詞口訣：**in** + 月份／季節／年；**on** + 日期／星期幾；**at** + 幾點。"
+     ]
+    },
+    {
+     "h": "序數 first, second, third…",
+     "pts": [
+      "1st **first**、2nd **second**、3rd **third**、5th **fifth**、8th **eighth**、9th **ninth**、12th **twelfth**、20th **twentieth**、21st **twenty-first**、30th **thirtieth**。",
+      "縮寫看最後一個字：1 → **st**、2 → **nd**、3 → **rd**，其他 → **th**（但 11th、12th、13th 都是 th）。",
+      "序數前面通常加 **the**：the first day、the second month。"
+     ]
+    },
+    {
+     "h": "形容詞字尾 -ful（充滿…的）",
+     "pts": [
+      "wonder → **wonderful**、color → **colorful**、beauty → **beautiful**（y 改 i）、use → **useful**、help → **helpful**、care → **careful**、thank → **thankful**、pain → **painful**。",
+      "節慶單字：Thanksgiving（感恩節，11 月第四個星期四）、Christmas（聖誕節）、Christmas Eve（平安夜）、Chinese New Year、Moon Festival、Dragon Boat Festival、Mother's Day、Father's Day、Teacher's Day、Halloween。"
+     ]
+    }
+   ],
+   "table": [
+    {
+     "h": "十二個月份（第一個字母一定大寫）",
+     "rows": [
+      [
+       "月份",
+       "英文",
+       "縮寫"
+      ],
+      [
+       "1 月",
+       "January",
+       "Jan."
+      ],
+      [
+       "2 月",
+       "February",
+       "Feb."
+      ],
+      [
+       "3 月",
+       "March",
+       "Mar."
+      ],
+      [
+       "4 月",
+       "April",
+       "Apr."
+      ],
+      [
+       "5 月",
+       "May",
+       "May"
+      ],
+      [
+       "6 月",
+       "June",
+       "Jun."
+      ],
+      [
+       "7 月",
+       "July",
+       "Jul."
+      ],
+      [
+       "8 月",
+       "August",
+       "Aug."
+      ],
+      [
+       "9 月",
+       "September",
+       "Sep."
+      ],
+      [
+       "10 月",
+       "October",
+       "Oct."
+      ],
+      [
+       "11 月",
+       "November",
+       "Nov."
+      ],
+      [
+       "12 月",
+       "December",
+       "Dec."
+      ]
+     ]
+    }
+   ],
+   "qs": [
+    {
+     "q": "「三月」的英文是哪一個？",
+     "opts": [
+      "March",
+      "May",
+      "Monday",
+      "Match"
+     ],
+     "exp": "March 三月；May 五月；Monday 星期一。"
+    },
+    {
+     "q": "「十一月」的英文是哪一個？",
+     "opts": [
+      "November",
+      "October",
+      "December",
+      "September"
+     ],
+     "exp": "November 十一月；October 十月；December 十二月；September 九月。"
+    },
+    {
+     "q": "「八月」的英文是哪一個？",
+     "opts": [
+      "August",
+      "April",
+      "October",
+      "June"
+     ],
+     "exp": "August 八月；April 四月。"
+    },
+    {
+     "q": "哪一個月份拼字正確？",
+     "opts": [
+      "February",
+      "Febuary",
+      "Feburary",
+      "Februery"
+     ],
+     "exp": "二月 February，中間有 r-u-a-r-y，常漏掉第一個 r。"
+    },
+    {
+     "q": "哪一個星期拼字正確？",
+     "opts": [
+      "Wednesday",
+      "Wensday",
+      "Wednesay",
+      "Wendsday"
+     ],
+     "exp": "星期三 Wednesday，d 不發音但要寫。"
+    },
+    {
+     "q": "「第一」的序數是？",
+     "opts": [
+      "first",
+      "one",
+      "firstly",
+      "oneth"
+     ],
+     "exp": "1st = first。"
+    },
+    {
+     "q": "「第三」的序數是？",
+     "opts": [
+      "third",
+      "three",
+      "threeth",
+      "thrid"
+     ],
+     "exp": "3rd = third。"
+    },
+    {
+     "q": "「第五」的序數是？",
+     "opts": [
+      "fifth",
+      "fiveth",
+      "five",
+      "fivth"
+     ],
+     "exp": "5th = fifth（ve 改 f 再加 th）。"
+    },
+    {
+     "q": "「第十二」的序數是？",
+     "opts": [
+      "twelfth",
+      "twelveth",
+      "twelve",
+      "twelvth"
+     ],
+     "exp": "12th = twelfth（ve 改 f 再加 th）。"
+    },
+    {
+     "q": "「第二十一」的序數是？",
+     "opts": [
+      "twenty-first",
+      "twenty-one",
+      "twentieth-first",
+      "twenty-oneth"
+     ],
+     "exp": "21st = twenty-first，只有最後一個數字變序數。"
+    },
+    {
+     "q": "22 的序數縮寫是？",
+     "opts": [
+      "22nd",
+      "22th",
+      "22st",
+      "22rd"
+     ],
+     "exp": "最後一個數字是 2 → nd。"
+    },
+    {
+     "q": "13 的序數縮寫是？",
+     "opts": [
+      "13th",
+      "13rd",
+      "13st",
+      "13nd"
+     ],
+     "exp": "11、12、13 例外，都用 th。"
+    },
+    {
+     "q": "A: What's the ___ today? B: It's October 10th.",
+     "opts": [
+      "date",
+      "day",
+      "time",
+      "month"
+     ],
+     "exp": "回答是「幾月幾日」，問 date。"
+    },
+    {
+     "q": "A: What ___ is it today? B: It's Tuesday.",
+     "opts": [
+      "day",
+      "date",
+      "time",
+      "month"
+     ],
+     "exp": "回答是「星期幾」，問 What day is it today?"
+    },
+    {
+     "q": "A: What's the date today? B: ___",
+     "opts": [
+      "It's June 1st.",
+      "It's Monday.",
+      "It's sunny.",
+      "It's seven o'clock."
+     ],
+     "exp": "問日期就回答月份＋日期。"
+    },
+    {
+     "q": "A: When is Christmas? B: It's ___ December 25.",
+     "opts": [
+      "on",
+      "in",
+      "at",
+      "of"
+     ],
+     "exp": "有「日」用 on。"
+    },
+    {
+     "q": "A: When is Mother's Day? B: It's ___ May.",
+     "opts": [
+      "in",
+      "on",
+      "at",
+      "to"
+     ],
+     "exp": "只有月份用 in。"
+    },
+    {
+     "q": "My birthday is ___ the eighth of July.",
+     "opts": [
+      "on",
+      "in",
+      "at",
+      "for"
+     ],
+     "exp": "the eighth of July 是日期 → on。"
+    },
+    {
+     "q": "We have a long vacation ___ summer.",
+     "opts": [
+      "in",
+      "on",
+      "at",
+      "to"
+     ],
+     "exp": "季節用 in。"
+    },
+    {
+     "q": "A: ___ is Teacher's Day? B: It's on September 28.",
+     "opts": [
+      "When",
+      "What",
+      "Who",
+      "Where"
+     ],
+     "exp": "回答是時間（日期），問 When。"
+    },
+    {
+     "q": "A: When is your birthday? B: ___",
+     "opts": [
+      "It's on April 5th.",
+      "It's in the park.",
+      "I'm twelve.",
+      "It's five o'clock."
+     ],
+     "exp": "問生日在什麼時候 → 回答日期。"
+    },
+    {
+     "q": "Thanksgiving is on the fourth ___ in November.",
+     "opts": [
+      "Thursday",
+      "Thursdays",
+      "third",
+      "month"
+     ],
+     "exp": "感恩節在十一月的第四個星期四。"
+    },
+    {
+     "q": "January is the ___ month of the year.",
+     "opts": [
+      "first",
+      "one",
+      "second",
+      "last"
+     ],
+     "exp": "一月是一年的第一個月。"
+    },
+    {
+     "q": "December is the ___ month of the year.",
+     "opts": [
+      "twelfth",
+      "twelve",
+      "tenth",
+      "first"
+     ],
+     "exp": "十二月是第十二個月：twelfth。"
+    },
+    {
+     "q": "Today is May 3rd. Tomorrow is May ___.",
+     "opts": [
+      "4th",
+      "2nd",
+      "3rd",
+      "5th"
+     ],
+     "exp": "明天是 4 號。"
+    },
+    {
+     "q": "Children get candy on Halloween. It is on ___.",
+     "opts": [
+      "October 31",
+      "December 25",
+      "January 1",
+      "May 1"
+     ],
+     "exp": "萬聖節是 10 月 31 日。"
+    },
+    {
+     "q": "The flowers are red, yellow, and purple. They are very ___.",
+     "opts": [
+      "colorful",
+      "careful",
+      "useful",
+      "painful"
+     ],
+     "exp": "很多顏色 → colorful 色彩繽紛的。"
+    },
+    {
+     "q": "Be ___ ! The floor is wet.",
+     "opts": [
+      "careful",
+      "colorful",
+      "thankful",
+      "wonderful"
+     ],
+     "exp": "地板濕 → 要小心 careful。"
+    },
+    {
+     "q": "This dictionary is very ___. It helps me learn new words.",
+     "opts": [
+      "useful",
+      "painful",
+      "careful",
+      "colorful"
+     ],
+     "exp": "有用的 useful。"
+    },
+    {
+     "q": "We are ___ for our family on Thanksgiving.",
+     "opts": [
+      "thankful",
+      "painful",
+      "colorful",
+      "careful"
+     ],
+     "exp": "感恩節 → 心存感激 thankful。"
+    },
+    {
+     "q": "beauty 加上 -ful 變成？",
+     "opts": [
+      "beautiful",
+      "beautyful",
+      "beautful",
+      "beautifull"
+     ],
+     "exp": "子音 + y 結尾：y 改 i 再加 ful；ful 只有一個 l。"
+    },
+    {
+     "q": "哪一個字拼錯了？",
+     "opts": [
+      "wonderfull",
+      "wonderful",
+      "helpful",
+      "useful"
+     ],
+     "exp": "字尾 -ful 只有一個 l。"
+    },
+    {
+     "q": "The party was great. We had a ___ time.",
+     "opts": [
+      "wonderful",
+      "painful",
+      "careful",
+      "thankful"
+     ],
+     "exp": "很棒的時光：wonderful。"
+    },
+    {
+     "q": "People eat turkey on ___.",
+     "opts": [
+      "Thanksgiving",
+      "Halloween",
+      "Teacher's Day",
+      "the Moon Festival"
+     ],
+     "exp": "感恩節吃火雞。"
+    },
+    {
+     "q": "People eat mooncakes on ___.",
+     "opts": [
+      "the Moon Festival",
+      "Christmas",
+      "Thanksgiving",
+      "Halloween"
+     ],
+     "exp": "中秋節吃月餅。"
+    },
+    {
+     "q": "December 24 is Christmas ___.",
+     "opts": [
+      "Eve",
+      "Day",
+      "Night",
+      "Tree"
+     ],
+     "exp": "平安夜 Christmas Eve。"
+    },
+    {
+     "q": "「Dec. 25th」應該怎麼唸？",
+     "opts": [
+      "December twenty-fifth",
+      "December twenty-five",
+      "December two-five",
+      "twenty-five December"
+     ],
+     "exp": "日期要唸序數：twenty-fifth。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "My birthday is in March.",
+      "My birthday is on March.",
+      "My birthday is at March.",
+      "My birthday in March."
+     ],
+     "exp": "只有月份用 in，句子還要有 be 動詞 is。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "Christmas is on December 25.",
+      "Christmas is in December 25.",
+      "Christmas on December 25.",
+      "Christmas is at December 25."
+     ],
+     "exp": "有日期用 on，且要有 is。"
+    },
+    {
+     "q": "閱讀：Amy's birthday is on the second Sunday of May. That is Mother's Day, too. 問：When is Amy's birthday?",
+     "opts": [
+      "In May.",
+      "In March.",
+      "In June.",
+      "In April."
+     ],
+     "exp": "第二個星期日在五月，所以是 In May。"
+    },
+    {
+     "q": "閱讀：Today is November 30. Tom's birthday is tomorrow. 問：What's the date of Tom's birthday?",
+     "opts": [
+      "December 1st",
+      "November 29th",
+      "November 31st",
+      "December 30th"
+     ],
+     "exp": "11 月只有 30 天，明天是 12 月 1 日。"
+    }
+   ],
+   "cards": [
+    {
+     "q": "「日期」和「星期幾」的問法各是什麼？",
+     "a": "日期：What's the date today? 星期幾：What day is it today?"
+    },
+    {
+     "q": "When is …? 回答時月份和日期各用什麼介系詞？",
+     "a": "只有月份用 in（in May）；有日期用 on（on May 5）。"
+    },
+    {
+     "q": "一到六月的英文？",
+     "a": "January、February、March、April、May、June"
+    },
+    {
+     "q": "七到十二月的英文？",
+     "a": "July、August、September、October、November、December"
+    },
+    {
+     "q": "first、second、third 的縮寫？",
+     "a": "1st、2nd、3rd（其他多半是 th，11th、12th、13th 也用 th）"
+    },
+    {
+     "q": "第五、第八、第九、第十二的序數？",
+     "a": "fifth、eighth、ninth、twelfth"
+    },
+    {
+     "q": "第二十、第三十的序數？",
+     "a": "twentieth、thirtieth（ty 改 tie 再加 th）"
+    },
+    {
+     "q": "-ful 形容詞：美麗的、有用的、小心的、樂於助人的？",
+     "a": "beautiful、useful、careful、helpful"
+    },
+    {
+     "q": "感恩節在什麼時候？",
+     "a": "十一月的第四個星期四（the fourth Thursday in November）"
+    },
+    {
+     "q": "「平安夜」和「聖誕節」的英文？",
+     "a": "Christmas Eve（12/24）、Christmas（12/25）"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "sub": "第三次段考（U5–U6）",
+   "no": "U6",
+   "star": true,
+   "title": "Unit 6 There Are Some Elephants Over There",
+   "range": "非洲動物・There is/are・Are there any…?・How many…?・位置介系詞",
+   "key": [
+    {
+     "h": "There is / There are（某處有…）",
+     "pts": [
+      "**There is** + 單數名詞 / 不可數名詞：There is **a lion** in the zoo. There is **some water** in the pool.",
+      "**There are** + 複數名詞：There are **some elephants** over there.",
+      "兩樣以上東西看**最靠近的第一個名詞**：There **is** a pen and two books on the desk. / There **are** two books and a pen on the desk.",
+      "否定：There **isn't** a zebra here. / There **aren't any** monkeys here.（否定句用 **any**）"
+     ]
+    },
+    {
+     "h": "問句：Is there…? / Are there any…?",
+     "pts": [
+      "**Is there** a giraffe in the zoo? → Yes, **there is**. / No, **there isn't**.",
+      "**Are there any** hippos in the river? → Yes, **there are**. / No, **there aren't**.",
+      "肯定句用 **some**，否定句和問句用 **any**。"
+     ]
+    },
+    {
+     "h": "問數量：How many…are there?",
+     "pts": [
+      "**How many** + **複數名詞** + **are there** + 地點？ → How many **lions** are there in the picture? → There are **three**.",
+      "注意：How many 後面的名詞一定是複數。"
+     ]
+    },
+    {
+     "h": "位置介系詞",
+     "pts": [
+      "in（在…裡）、on（在…上）、under（在…下）、near（在…附近）、next to（在…旁邊）、behind（在…後面）、in front of（在…前面）、between A and B（在 A 和 B 之間）、over there（在那裡）。"
+     ]
+    }
+   ],
+   "table": [
+    {
+     "h": "非洲動物單字",
+     "rows": [
+      [
+       "中文",
+       "英文",
+       "複數"
+      ],
+      [
+       "大象",
+       "elephant",
+       "elephants"
+      ],
+      [
+       "長頸鹿",
+       "giraffe",
+       "giraffes"
+      ],
+      [
+       "斑馬",
+       "zebra",
+       "zebras"
+      ],
+      [
+       "獅子",
+       "lion",
+       "lions"
+      ],
+      [
+       "河馬",
+       "hippo",
+       "hippos"
+      ],
+      [
+       "猴子",
+       "monkey",
+       "monkeys"
+      ],
+      [
+       "犀牛",
+       "rhino",
+       "rhinos"
+      ],
+      [
+       "鱷魚",
+       "crocodile",
+       "crocodiles"
+      ],
+      [
+       "老虎",
+       "tiger",
+       "tigers"
+      ],
+      [
+       "鳥",
+       "bird",
+       "birds"
+      ]
+     ]
+    }
+   ],
+   "qs": [
+    {
+     "q": "「長頸鹿」的英文是？",
+     "opts": [
+      "giraffe",
+      "zebra",
+      "hippo",
+      "monkey"
+     ],
+     "exp": "長頸鹿 giraffe；斑馬 zebra；河馬 hippo。"
+    },
+    {
+     "q": "「斑馬」的英文是？",
+     "opts": [
+      "zebra",
+      "giraffe",
+      "lion",
+      "tiger"
+     ],
+     "exp": "zebra 斑馬。"
+    },
+    {
+     "q": "「河馬」的英文是？",
+     "opts": [
+      "hippo",
+      "rhino",
+      "horse",
+      "hippos"
+     ],
+     "exp": "hippo 河馬（hippopotamus 的簡稱）。"
+    },
+    {
+     "q": "「大象」的英文是？",
+     "opts": [
+      "elephant",
+      "elegant",
+      "eleven",
+      "element"
+     ],
+     "exp": "elephant 大象。"
+    },
+    {
+     "q": "「鱷魚」的英文是？",
+     "opts": [
+      "crocodile",
+      "crocodle",
+      "rhino",
+      "monkey"
+     ],
+     "exp": "crocodile 鱷魚。"
+    },
+    {
+     "q": "There ___ a lion in the zoo.",
+     "opts": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "exp": "a lion 單數 → There is。"
+    },
+    {
+     "q": "There ___ some elephants over there.",
+     "opts": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "exp": "elephants 複數 → There are。"
+    },
+    {
+     "q": "There ___ some water in the river.",
+     "opts": [
+      "is",
+      "are",
+      "am",
+      "have"
+     ],
+     "exp": "water 不可數 → There is。"
+    },
+    {
+     "q": "There ___ two monkeys and a bird in the tree.",
+     "opts": [
+      "are",
+      "is",
+      "am",
+      "has"
+     ],
+     "exp": "看最近的第一個名詞 two monkeys（複數）→ are。"
+    },
+    {
+     "q": "There ___ a bird and two monkeys in the tree.",
+     "opts": [
+      "is",
+      "are",
+      "am",
+      "have"
+     ],
+     "exp": "第一個名詞 a bird（單數）→ is。"
+    },
+    {
+     "q": "There aren't ___ zebras in the picture.",
+     "opts": [
+      "any",
+      "some",
+      "a",
+      "an"
+     ],
+     "exp": "否定句用 any。"
+    },
+    {
+     "q": "Are there ___ hippos in the river?",
+     "opts": [
+      "any",
+      "some",
+      "a",
+      "much"
+     ],
+     "exp": "問句用 any。"
+    },
+    {
+     "q": "There are ___ giraffes near the trees.",
+     "opts": [
+      "some",
+      "any",
+      "a",
+      "an"
+     ],
+     "exp": "肯定句用 some。"
+    },
+    {
+     "q": "A: Is there a crocodile in the lake? B: Yes, ___.",
+     "opts": [
+      "there is",
+      "it is",
+      "there are",
+      "it isn't"
+     ],
+     "exp": "Is there…? 用 there is / there isn't 回答。"
+    },
+    {
+     "q": "A: Are there any lions in the zoo? B: No, ___.",
+     "opts": [
+      "there aren't",
+      "there isn't",
+      "they aren't",
+      "it isn't"
+     ],
+     "exp": "Are there…? 用 there are / there aren't 回答。"
+    },
+    {
+     "q": "A: ___ elephants are there? B: There are five.",
+     "opts": [
+      "How many",
+      "How much",
+      "How old",
+      "What"
+     ],
+     "exp": "問數量（可數）用 How many。"
+    },
+    {
+     "q": "How many ___ are there in the picture?",
+     "opts": [
+      "zebras",
+      "zebra",
+      "a zebra",
+      "zebra's"
+     ],
+     "exp": "How many 後面接複數名詞。"
+    },
+    {
+     "q": "A: How many birds are there in the tree? B: ___",
+     "opts": [
+      "There are three.",
+      "It is three.",
+      "They are birds.",
+      "Yes, there are."
+     ],
+     "exp": "回答數量：There are + 數字。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "There are four giraffes over there.",
+      "There is four giraffes over there.",
+      "There are four giraffe over there.",
+      "There have four giraffes over there."
+     ],
+     "exp": "複數名詞 giraffes 配 are；中文的「有」不要用 have。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "There isn't a tiger here.",
+      "There aren't a tiger here.",
+      "There isn't any tiger here.",
+      "There not a tiger here."
+     ],
+     "exp": "a tiger 單數 → There isn't a tiger。"
+    },
+    {
+     "q": "把句子改成否定句：There are some monkeys in the tree.",
+     "opts": [
+      "There aren't any monkeys in the tree.",
+      "There aren't some monkeys in the tree.",
+      "There isn't any monkeys in the tree.",
+      "There are not some monkeys in the tree."
+     ],
+     "exp": "否定：are → aren't，some → any。"
+    },
+    {
+     "q": "把句子改成問句：There is a hippo in the water.",
+     "opts": [
+      "Is there a hippo in the water?",
+      "There is a hippo in the water?",
+      "Are there a hippo in the water?",
+      "Is there any hippo in the water?"
+     ],
+     "exp": "把 is 移到 there 前面。"
+    },
+    {
+     "q": "The cat is ___ the box. 你在盒子裡面看到貓。",
+     "opts": [
+      "in",
+      "on",
+      "under",
+      "behind"
+     ],
+     "exp": "在…裡面 in。"
+    },
+    {
+     "q": "The ball is ___ the table. 球在桌子底下。",
+     "opts": [
+      "under",
+      "on",
+      "in",
+      "near"
+     ],
+     "exp": "在…下面 under。"
+    },
+    {
+     "q": "The bank is ___ the school and the park.",
+     "opts": [
+      "between",
+      "next",
+      "behind",
+      "in front"
+     ],
+     "exp": "between A and B：在 A 和 B 之間。"
+    },
+    {
+     "q": "The bus stop is in ___ of the store.",
+     "opts": [
+      "front",
+      "next",
+      "behind",
+      "between"
+     ],
+     "exp": "in front of：在…前面。"
+    },
+    {
+     "q": "The zebra is next ___ the giraffe.",
+     "opts": [
+      "to",
+      "of",
+      "in",
+      "at"
+     ],
+     "exp": "next to：在…旁邊。"
+    },
+    {
+     "q": "Look! There are some lions over ___.",
+     "opts": [
+      "there",
+      "their",
+      "they",
+      "the"
+     ],
+     "exp": "over there：在那裡。their 是「他們的」。"
+    },
+    {
+     "q": "There ___ any milk in the bottle.",
+     "opts": [
+      "isn't",
+      "aren't",
+      "don't",
+      "doesn't"
+     ],
+     "exp": "milk 不可數 → isn't。"
+    },
+    {
+     "q": "Elephants have long ___.",
+     "opts": [
+      "noses",
+      "necks",
+      "tails",
+      "legs"
+     ],
+     "exp": "大象的特色是長鼻子。"
+    },
+    {
+     "q": "Giraffes have long ___.",
+     "opts": [
+      "necks",
+      "noses",
+      "ears",
+      "teeth"
+     ],
+     "exp": "長頸鹿的特色是長脖子。"
+    },
+    {
+     "q": "Zebras are black and ___.",
+     "opts": [
+      "white",
+      "red",
+      "green",
+      "blue"
+     ],
+     "exp": "斑馬是黑白條紋。"
+    },
+    {
+     "q": "「Many animals live in Africa.」Africa 是指？",
+     "opts": [
+      "非洲",
+      "美洲",
+      "亞洲",
+      "歐洲"
+     ],
+     "exp": "Africa 非洲；America 美洲；Asia 亞洲。"
+    },
+    {
+     "q": "閱讀：There are three lions and two zebras in the picture. There aren't any elephants. 問：How many animals are there in the picture?",
+     "opts": [
+      "Five.",
+      "Three.",
+      "Two.",
+      "Six."
+     ],
+     "exp": "3 隻獅子 + 2 隻斑馬 = 5。"
+    },
+    {
+     "q": "閱讀：There are three lions and two zebras in the picture. There aren't any elephants. 問：Are there any elephants?",
+     "opts": [
+      "No, there aren't.",
+      "Yes, there are.",
+      "No, there isn't.",
+      "Yes, there is."
+     ],
+     "exp": "文中說沒有大象，用 No, there aren't."
+    },
+    {
+     "q": "A: Where are the monkeys? B: ___",
+     "opts": [
+      "They're in the tree.",
+      "There are three.",
+      "Yes, they are.",
+      "It's a monkey."
+     ],
+     "exp": "問 Where 要回答地點。"
+    },
+    {
+     "q": "哪一句的意思是「河裡有一些河馬」？",
+     "opts": [
+      "There are some hippos in the river.",
+      "The river has some hippo.",
+      "Some hippos is in the river.",
+      "There is some hippos in the river."
+     ],
+     "exp": "中文「某處有…」用 There is/are；hippos 複數用 are。"
+    },
+    {
+     "q": "We should be kind ___ animals.",
+     "opts": [
+      "to",
+      "at",
+      "of",
+      "on"
+     ],
+     "exp": "be kind to…：對…友善。"
+    },
+    {
+     "q": "People and animals can live ___.",
+     "opts": [
+      "together",
+      "alone",
+      "again",
+      "ago"
+     ],
+     "exp": "live together：一起生活（共存）。"
+    }
+   ],
+   "cards": [
+    {
+     "q": "There is 和 There are 怎麼選？",
+     "a": "看第一個名詞：單數或不可數 → There is；複數 → There are。"
+    },
+    {
+     "q": "There is/are 的否定句和問句用 some 還是 any？",
+     "a": "肯定句 some；否定句、問句 any。"
+    },
+    {
+     "q": "Is there…? 的簡答？",
+     "a": "Yes, there is. / No, there isn't."
+    },
+    {
+     "q": "Are there any…? 的簡答？",
+     "a": "Yes, there are. / No, there aren't."
+    },
+    {
+     "q": "問「有幾隻…」的句型？",
+     "a": "How many + 複數名詞 + are there + 地點？ → There are + 數字."
+    },
+    {
+     "q": "大象、長頸鹿、斑馬、河馬的英文？",
+     "a": "elephant、giraffe、zebra、hippo"
+    },
+    {
+     "q": "獅子、老虎、猴子、鱷魚的英文？",
+     "a": "lion、tiger、monkey、crocodile"
+    },
+    {
+     "q": "在…前面、在…後面、在…旁邊、在…之間？",
+     "a": "in front of、behind、next to、between…and…"
+    },
+    {
+     "q": "「在那裡」英文？",
+     "a": "over there"
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "sub": "一、二段範圍複習（Starter–U4）",
+   "no": "U1",
+   "star": false,
+   "title": "Unit 1 Who's That Handsome Boy?",
+   "range": "自我介紹・家人・職業・年紀・Who…?・be 動詞・-er 職業名詞",
+   "key": [
+    {
+     "h": "be 動詞（am / is / are）",
+     "pts": [
+      "**I am**（I'm）、**you are**（you're）、**he / she / it is**（he's / she's / it's）、**we / you / they are**。",
+      "否定：加 **not** → I'm not、isn't、aren't。問句：be 動詞移到句首 → **Is he a doctor?** → Yes, he is. / No, he isn't."
+     ]
+    },
+    {
+     "h": "問身分：Who…?",
+     "pts": [
+      "**Who is that handsome boy?** → **He is my brother, Tom.**",
+      "**Who are they?** → **They are my grandparents.**",
+      "問職業：**What does your father do?** / **Is your mother a nurse?** → Yes, she is."
+     ]
+    },
+    {
+     "h": "問年紀：How old…?",
+     "pts": [
+      "**How old are you?** → **I'm twelve (years old).**",
+      "**How old is your sister?** → **She's ten.**"
+     ]
+    },
+    {
+     "h": "職業名詞：動詞 + er / r",
+     "pts": [
+      "teach → **teacher**、sing → **singer**、farm → **farmer**、play → **player**、write → **writer**、drive → **driver**、dance → **dancer**、report → **reporter**。",
+      "其他職業：doctor、nurse、cook、police officer、student、engineer、artist。"
+     ]
+    }
+   ],
+   "table": [
+    {
+     "h": "家人稱謂",
+     "rows": [
+      [
+       "中文",
+       "英文"
+      ],
+      [
+       "祖父母",
+       "grandparents（grandfather / grandmother）"
+      ],
+      [
+       "父母",
+       "parents（father / mother）"
+      ],
+      [
+       "叔伯舅、姑姨嬸",
+       "uncle、aunt"
+      ],
+      [
+       "堂表兄弟姊妹",
+       "cousin"
+      ],
+      [
+       "兄弟、姊妹",
+       "brother、sister"
+      ],
+      [
+       "兒子、女兒",
+       "son、daughter"
+      ]
+     ]
+    }
+   ],
+   "qs": [
+    {
+     "q": "「英俊的」的英文是？",
+     "opts": [
+      "handsome",
+      "pretty",
+      "tall",
+      "heavy"
+     ],
+     "exp": "handsome 英俊的（形容男生）。"
+    },
+    {
+     "q": "「記者」的英文是？",
+     "opts": [
+      "reporter",
+      "farmer",
+      "singer",
+      "driver"
+     ],
+     "exp": "report 報導 → reporter 記者。"
+    },
+    {
+     "q": "「警察」的英文是？",
+     "opts": [
+      "police officer",
+      "post officer",
+      "doctor",
+      "nurse"
+     ],
+     "exp": "police officer 警察。"
+    },
+    {
+     "q": "teach 變成職業名詞是？",
+     "opts": [
+      "teacher",
+      "teachor",
+      "teachman",
+      "teachs"
+     ],
+     "exp": "teach + er = teacher。"
+    },
+    {
+     "q": "write 變成職業名詞是？",
+     "opts": [
+      "writer",
+      "writter",
+      "writor",
+      "writeer"
+     ],
+     "exp": "字尾是 e 只加 r：writer。"
+    },
+    {
+     "q": "drive 變成職業名詞是？",
+     "opts": [
+      "driver",
+      "driveer",
+      "drivor",
+      "drivers"
+     ],
+     "exp": "drive + r = driver。"
+    },
+    {
+     "q": "哪一個不是「動詞 + er」的職業名詞？",
+     "opts": [
+      "doctor",
+      "singer",
+      "farmer",
+      "player"
+     ],
+     "exp": "doctor 字尾是 -or，不是 sing、farm、play 這種動詞加 er。"
+    },
+    {
+     "q": "My uncle works on a farm. He is a ___.",
+     "opts": [
+      "farmer",
+      "singer",
+      "writer",
+      "nurse"
+     ],
+     "exp": "在農場工作 → 農夫 farmer。"
+    },
+    {
+     "q": "I ___ a student.",
+     "opts": [
+      "am",
+      "is",
+      "are",
+      "be"
+     ],
+     "exp": "I 配 am。"
+    },
+    {
+     "q": "My parents ___ teachers.",
+     "opts": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "exp": "parents 複數配 are。"
+    },
+    {
+     "q": "She ___ my aunt.",
+     "opts": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "exp": "She 配 is。"
+    },
+    {
+     "q": "A: ___ is that girl? B: She's my cousin, Amy.",
+     "opts": [
+      "Who",
+      "What",
+      "How",
+      "Where"
+     ],
+     "exp": "回答是「人是誰」，問 Who。"
+    },
+    {
+     "q": "A: Who are they? B: ___",
+     "opts": [
+      "They're my grandparents.",
+      "They're seventy.",
+      "Yes, they are.",
+      "They're in the park."
+     ],
+     "exp": "問 Who 要回答身分。"
+    },
+    {
+     "q": "A: Is your father a doctor? B: No, ___. He's a cook.",
+     "opts": [
+      "he isn't",
+      "he is",
+      "she isn't",
+      "he doesn't"
+     ],
+     "exp": "Is your father…? 用 he is / he isn't 回答。"
+    },
+    {
+     "q": "A: Are you a reporter? B: Yes, ___.",
+     "opts": [
+      "I am",
+      "you are",
+      "I'm",
+      "I do"
+     ],
+     "exp": "簡答的肯定句不能縮寫，所以 Yes, I am.（不能說 Yes, I'm.）"
+    },
+    {
+     "q": "A: How ___ is your brother? B: He's fifteen.",
+     "opts": [
+      "old",
+      "many",
+      "much",
+      "tall"
+     ],
+     "exp": "問年紀 How old。"
+    },
+    {
+     "q": "A: How old are you? B: ___",
+     "opts": [
+      "I'm thirteen years old.",
+      "I'm fine, thank you.",
+      "I'm a student.",
+      "I'm Tom."
+     ],
+     "exp": "問年紀回答幾歲。"
+    },
+    {
+     "q": "我爸爸的姊妹是我的？",
+     "opts": [
+      "aunt",
+      "uncle",
+      "cousin",
+      "niece"
+     ],
+     "exp": "爸爸的姊妹 = 姑姑 aunt。"
+    },
+    {
+     "q": "我阿姨的兒子是我的？",
+     "opts": [
+      "cousin",
+      "brother",
+      "uncle",
+      "nephew"
+     ],
+     "exp": "阿姨的孩子是表兄弟姊妹 cousin。"
+    },
+    {
+     "q": "我爸爸和媽媽合起來叫？",
+     "opts": [
+      "parents",
+      "grandparents",
+      "cousins",
+      "uncles"
+     ],
+     "exp": "parents 父母。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "He isn't a singer.",
+      "He not is a singer.",
+      "He aren't a singer.",
+      "He don't a singer."
+     ],
+     "exp": "否定句在 be 動詞後加 not：is not = isn't。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "Is she your sister?",
+      "She is your sister?",
+      "Are she your sister?",
+      "Does she your sister?"
+     ],
+     "exp": "be 動詞問句：Is 移到句首。"
+    },
+    {
+     "q": "「Tom and I」要配哪個 be 動詞？",
+     "opts": [
+      "are",
+      "am",
+      "is",
+      "be"
+     ],
+     "exp": "Tom and I = we，配 are。"
+    },
+    {
+     "q": "閱讀：This is Ben. He is fourteen. His mother is a nurse, and his father is a bus driver. 問：What does Ben's father do?",
+     "opts": [
+      "He is a bus driver.",
+      "He is a nurse.",
+      "He is fourteen.",
+      "He is a student."
+     ],
+     "exp": "his father is a bus driver。"
+    },
+    {
+     "q": "My sister is very ___. She is only three.",
+     "opts": [
+      "young",
+      "old",
+      "tall",
+      "handsome"
+     ],
+     "exp": "才三歲 → 很年輕（小）young。"
+    }
+   ],
+   "cards": [
+    {
+     "q": "I / you / he / she / they 各配哪個 be 動詞？",
+     "a": "I am；you are；he / she / it is；we / you / they are"
+    },
+    {
+     "q": "問「那是誰」和回答？",
+     "a": "Who is that? → He / She is my…"
+    },
+    {
+     "q": "問年紀和回答？",
+     "a": "How old are you? → I'm twelve (years old)."
+    },
+    {
+     "q": "teacher、singer、farmer、writer 的原動詞？",
+     "a": "teach、sing、farm、write"
+    },
+    {
+     "q": "叔叔、阿姨、表（堂）兄弟姊妹？",
+     "a": "uncle、aunt、cousin"
+    },
+    {
+     "q": "祖父母、父母？",
+     "a": "grandparents、parents"
+    },
+    {
+     "q": "記者、警察、廚師、護理師？",
+     "a": "reporter、police officer、cook、nurse"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "sub": "一、二段範圍複習（Starter–U4）",
+   "no": "U2",
+   "star": false,
+   "title": "Unit 2 Where Are My Pencils?",
+   "range": "房間家具・文具・this/that/these/those・Where…?・名詞複數・介系詞",
+   "key": [
+    {
+     "h": "this / that / these / those",
+     "pts": [
+      "近的單數 **this**、遠的單數 **that**；近的複數 **these**、遠的複數 **those**。",
+      "**What is this?** → **It's a ruler.** / **What are these?** → **They're scissors.**",
+      "Is this your pen? → Yes, **it** is. / Are those your books? → No, **they** aren't."
+     ]
+    },
+    {
+     "h": "問位置：Where is / are…?",
+     "pts": [
+      "**Where is my pen?** → **It's on the desk.**",
+      "**Where are my pencils?** → **They're in the pencil case.**"
+     ]
+    },
+    {
+     "h": "名詞複數規則",
+     "pts": [
+      "一般加 **s**：book → books、pen → pens。",
+      "字尾 s、x、sh、ch 加 **es**：box → **boxes**、watch → **watches**、dish → **dishes**、bus → **buses**。",
+      "子音 + y：y 改 i 加 es：baby → **babies**、library → **libraries**；母音 + y 直接加 s：toy → **toys**。",
+      "字尾 f / fe：改 v 加 es：knife → **knives**、leaf → **leaves**。",
+      "不規則：man → **men**、woman → **women**、child → **children**、foot → **feet**、tooth → **teeth**、mouse → **mice**。",
+      "一定用複數：**scissors、glasses、pants、shoes**（數量用 a pair of）。"
+     ]
+    }
+   ],
+   "table": [
+    {
+     "h": "房間與家具",
+     "rows": [
+      [
+       "中文",
+       "英文"
+      ],
+      [
+       "臥室、廚房",
+       "bedroom、kitchen"
+      ],
+      [
+       "客廳、浴室",
+       "living room、bathroom"
+      ],
+      [
+       "沙發、桌子、椅子",
+       "sofa、table、chair"
+      ],
+      [
+       "書桌、床、檯燈",
+       "desk、bed、lamp"
+      ],
+      [
+       "書架、衣櫃",
+       "bookshelf、closet"
+      ],
+      [
+       "文具",
+       "pencil、eraser、ruler、notebook、scissors、pencil case"
+      ]
+     ]
+    }
+   ],
+   "qs": [
+    {
+     "q": "「橡皮擦」的英文是？",
+     "opts": [
+      "eraser",
+      "ruler",
+      "marker",
+      "pencil"
+     ],
+     "exp": "eraser 橡皮擦；ruler 尺。"
+    },
+    {
+     "q": "「剪刀」的英文是？",
+     "opts": [
+      "scissors",
+      "scissor",
+      "sisters",
+      "knives"
+     ],
+     "exp": "剪刀永遠用複數 scissors。"
+    },
+    {
+     "q": "「客廳」的英文是？",
+     "opts": [
+      "living room",
+      "bedroom",
+      "bathroom",
+      "classroom"
+     ],
+     "exp": "living room 客廳。"
+    },
+    {
+     "q": "「書架」的英文是？",
+     "opts": [
+      "bookshelf",
+      "bookstore",
+      "bookmark",
+      "notebook"
+     ],
+     "exp": "bookshelf 書架；bookstore 書店。"
+    },
+    {
+     "q": "A: What's ___? (手上拿著一枝筆) B: It's a pen.",
+     "opts": [
+      "this",
+      "these",
+      "those",
+      "they"
+     ],
+     "exp": "近的、單數 → this。"
+    },
+    {
+     "q": "A: What are ___? (指著遠處的鞋子) B: They're my shoes.",
+     "opts": [
+      "those",
+      "that",
+      "this",
+      "it"
+     ],
+     "exp": "遠的、複數 → those。"
+    },
+    {
+     "q": "___ are my books. (就在你手邊)",
+     "opts": [
+      "These",
+      "This",
+      "That",
+      "It"
+     ],
+     "exp": "近的、複數 → These。"
+    },
+    {
+     "q": "A: Is that your bag? B: Yes, ___ is.",
+     "opts": [
+      "it",
+      "that",
+      "this",
+      "they"
+     ],
+     "exp": "回答時 this / that 用 it 代替。"
+    },
+    {
+     "q": "A: Are these your pencils? B: No, ___ aren't.",
+     "opts": [
+      "they",
+      "these",
+      "it",
+      "those"
+     ],
+     "exp": "回答時 these / those 用 they 代替。"
+    },
+    {
+     "q": "A: Where ___ my glasses? B: They're on the sofa.",
+     "opts": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "exp": "glasses（眼鏡）是複數 → are。"
+    },
+    {
+     "q": "A: Where is the cat? B: ___",
+     "opts": [
+      "It's under the bed.",
+      "They're under the bed.",
+      "It's a cat.",
+      "Yes, it is."
+     ],
+     "exp": "問 Where → 回答位置，cat 單數用 It's。"
+    },
+    {
+     "q": "box 的複數是？",
+     "opts": [
+      "boxes",
+      "boxs",
+      "boxies",
+      "boxen"
+     ],
+     "exp": "字尾 x 加 es。"
+    },
+    {
+     "q": "knife 的複數是？",
+     "opts": [
+      "knives",
+      "knifes",
+      "knifs",
+      "knivies"
+     ],
+     "exp": "字尾 fe 改 v 加 es。"
+    },
+    {
+     "q": "child 的複數是？",
+     "opts": [
+      "children",
+      "childs",
+      "childes",
+      "childrens"
+     ],
+     "exp": "不規則：child → children。"
+    },
+    {
+     "q": "library 的複數是？",
+     "opts": [
+      "libraries",
+      "librarys",
+      "libraryes",
+      "librares"
+     ],
+     "exp": "子音 + y：y 改 i 加 es。"
+    },
+    {
+     "q": "toy 的複數是？",
+     "opts": [
+      "toys",
+      "toies",
+      "toyes",
+      "toy"
+     ],
+     "exp": "母音 + y 直接加 s。"
+    },
+    {
+     "q": "tooth 的複數是？",
+     "opts": [
+      "teeth",
+      "tooths",
+      "toothes",
+      "teeths"
+     ],
+     "exp": "不規則：tooth → teeth。"
+    },
+    {
+     "q": "There are two ___ on the desk.",
+     "opts": [
+      "watches",
+      "watchs",
+      "watch",
+      "watchies"
+     ],
+     "exp": "字尾 ch 加 es。"
+    },
+    {
+     "q": "The lamp is ___ the desk. 檯燈在書桌上。",
+     "opts": [
+      "on",
+      "in",
+      "under",
+      "between"
+     ],
+     "exp": "在…上面 on。"
+    },
+    {
+     "q": "My bag is ___ the chair. 書包在椅子後面。",
+     "opts": [
+      "behind",
+      "in front of",
+      "on",
+      "in"
+     ],
+     "exp": "behind 在…後面。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "These are my erasers.",
+      "These is my erasers.",
+      "This are my erasers.",
+      "These are my eraser."
+     ],
+     "exp": "These 配 are，後面名詞也要複數。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "Where are my socks?",
+      "Where is my socks?",
+      "Where my socks are?",
+      "Where are my sock?"
+     ],
+     "exp": "socks 複數配 are，問句 be 動詞放主詞前。"
+    },
+    {
+     "q": "閱讀：Ken's room is small. There is a bed, a desk, and a lamp. His books are on the bookshelf, and his bag is under the desk. 問：Where is Ken's bag?",
+     "opts": [
+      "Under the desk.",
+      "On the bookshelf.",
+      "On the bed.",
+      "Next to the lamp."
+     ],
+     "exp": "his bag is under the desk。"
+    },
+    {
+     "q": "We cook in the ___.",
+     "opts": [
+      "kitchen",
+      "bedroom",
+      "bathroom",
+      "living room"
+     ],
+     "exp": "在廚房煮飯。"
+    },
+    {
+     "q": "I need a ___ to draw a straight line.",
+     "opts": [
+      "ruler",
+      "eraser",
+      "pencil case",
+      "sofa"
+     ],
+     "exp": "畫直線要用尺 ruler。"
+    }
+   ],
+   "cards": [
+    {
+     "q": "this、that、these、those 怎麼分？",
+     "a": "近單數 this；遠單數 that；近複數 these；遠複數 those"
+    },
+    {
+     "q": "回答 Is this…? / Are these…? 要用什麼代名詞？",
+     "a": "單數用 it；複數用 they"
+    },
+    {
+     "q": "字尾 s、x、sh、ch 的複數怎麼加？",
+     "a": "加 es：boxes、watches、dishes、buses"
+    },
+    {
+     "q": "子音 + y 的複數？",
+     "a": "y 改 i 加 es：babies、libraries"
+    },
+    {
+     "q": "child、man、foot、tooth、mouse 的複數？",
+     "a": "children、men、feet、teeth、mice"
+    },
+    {
+     "q": "永遠用複數的東西？",
+     "a": "scissors、glasses、pants、shoes（a pair of …）"
+    },
+    {
+     "q": "臥室、廚房、客廳、浴室？",
+     "a": "bedroom、kitchen、living room、bathroom"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "sub": "一、二段範圍複習（Starter–U4）",
+   "no": "U3",
+   "star": false,
+   "title": "Unit 3 Open the Magic Door",
+   "range": "標誌與規則・實驗室安全・祈使句・Let's・Can…?・受格代名詞",
+   "key": [
+    {
+     "h": "祈使句（命令、請求）",
+     "pts": [
+      "用**原形動詞**開頭：**Open** the door. / **Be** quiet.",
+      "否定：**Don't** + 原形動詞：**Don't run** in the hall. / **Don't be** late.",
+      "禮貌一點加 **please**：**Please** sit down. / Sit down, **please**.（逗號）",
+      "標誌常用：**No** + V-ing / 名詞：No smoking.（禁止吸菸）No parking. No food or drinks."
+     ]
+    },
+    {
+     "h": "提議：Let's / Let's not",
+     "pts": [
+      "**Let's** + 原形動詞：**Let's go** to the library.（我們去…吧）",
+      "**Let's not** + 原形動詞：**Let's not** play here.",
+      "回答：**OK. / Sure. / Good idea.** 或 **Sorry, I can't.**"
+     ]
+    },
+    {
+     "h": "能力與請求：Can…?",
+     "pts": [
+      "**Can you swim?** → Yes, I **can**. / No, I **can't**.（can 後面接原形動詞）",
+      "請求：**Can I** use your pen? → **Sure. Here you are.**",
+      "主詞是第三人稱也不加 s：He **can play** the piano.（不是 cans / plays）"
+     ]
+    },
+    {
+     "h": "受格代名詞（放在動詞或介系詞後面）",
+     "pts": [
+      "I → **me**、you → **you**、he → **him**、she → **her**、it → **it**、we → **us**、they → **them**。",
+      "Please help **me**. / I like **them**. / Look at **her**."
+     ]
+    }
+   ],
+   "table": [
+    {
+     "h": "主格與受格",
+     "rows": [
+      [
+       "主格",
+       "受格",
+       "所有格"
+      ],
+      [
+       "I",
+       "me",
+       "my"
+      ],
+      [
+       "you",
+       "you",
+       "your"
+      ],
+      [
+       "he",
+       "him",
+       "his"
+      ],
+      [
+       "she",
+       "her",
+       "her"
+      ],
+      [
+       "it",
+       "it",
+       "its"
+      ],
+      [
+       "we",
+       "us",
+       "our"
+      ],
+      [
+       "they",
+       "them",
+       "their"
+      ]
+     ]
+    }
+   ],
+   "qs": [
+    {
+     "q": "___ the window, please. It's hot.",
+     "opts": [
+      "Open",
+      "Opens",
+      "Opening",
+      "To open"
+     ],
+     "exp": "祈使句用原形動詞開頭。"
+    },
+    {
+     "q": "___ run in the classroom.",
+     "opts": [
+      "Don't",
+      "Not",
+      "No",
+      "Doesn't"
+     ],
+     "exp": "否定祈使句：Don't + 原形動詞。"
+    },
+    {
+     "q": "___ quiet in the library.",
+     "opts": [
+      "Be",
+      "Is",
+      "Are",
+      "Being"
+     ],
+     "exp": "形容詞 quiet 前面要用 Be。"
+    },
+    {
+     "q": "Don't ___ late for school.",
+     "opts": [
+      "be",
+      "is",
+      "are",
+      "being"
+     ],
+     "exp": "Don't 後面接原形 be。"
+    },
+    {
+     "q": "標誌上寫「No smoking.」意思是？",
+     "opts": [
+      "禁止吸菸",
+      "禁止停車",
+      "禁止飲食",
+      "禁止拍照"
+     ],
+     "exp": "smoke 吸菸 → No smoking。"
+    },
+    {
+     "q": "在實驗室裡，哪一句是正確的規定？",
+     "opts": [
+      "Don't eat or drink in the lab.",
+      "Run in the lab.",
+      "Touch everything in the lab.",
+      "Eat your lunch in the lab."
+     ],
+     "exp": "實驗室禁止飲食。"
+    },
+    {
+     "q": "A: Let's ___ basketball. B: Good idea!",
+     "opts": [
+      "play",
+      "plays",
+      "playing",
+      "to play"
+     ],
+     "exp": "Let's + 原形動詞。"
+    },
+    {
+     "q": "Let's ___ go to the park. It's raining.",
+     "opts": [
+      "not",
+      "don't",
+      "no",
+      "isn't"
+     ],
+     "exp": "Let's not + 原形動詞：我們不要…。"
+    },
+    {
+     "q": "A: Let's go to the movies. B: ___ I have to study.",
+     "opts": [
+      "Sorry, I can't.",
+      "Good idea.",
+      "Sure.",
+      "Yes, let's."
+     ],
+     "exp": "後面說要讀書 → 拒絕。"
+    },
+    {
+     "q": "A: Can you ___ a bike? B: Yes, I can.",
+     "opts": [
+      "ride",
+      "rides",
+      "riding",
+      "rode"
+     ],
+     "exp": "can 後接原形動詞。"
+    },
+    {
+     "q": "My brother can ___ very fast.",
+     "opts": [
+      "swim",
+      "swims",
+      "swimming",
+      "to swim"
+     ],
+     "exp": "can 後面永遠是原形，不加 s。"
+    },
+    {
+     "q": "A: Can I use your eraser? B: ___",
+     "opts": [
+      "Sure. Here you are.",
+      "Yes, I can.",
+      "No, you aren't.",
+      "It's an eraser."
+     ],
+     "exp": "借東西時回答 Sure. Here you are."
+    },
+    {
+     "q": "A: Can your sister play the piano? B: No, ___.",
+     "opts": [
+      "she can't",
+      "she isn't",
+      "she doesn't",
+      "he can't"
+     ],
+     "exp": "Can…? 用 can / can't 回答。"
+    },
+    {
+     "q": "Please help ___. I can't open the box.",
+     "opts": [
+      "me",
+      "I",
+      "my",
+      "mine"
+     ],
+     "exp": "動詞 help 後面用受格 me。"
+    },
+    {
+     "q": "Look at ___. They are dancing.",
+     "opts": [
+      "them",
+      "they",
+      "their",
+      "theirs"
+     ],
+     "exp": "介系詞 at 後面用受格 them。"
+    },
+    {
+     "q": "I like Mr. Wang. I often talk to ___.",
+     "opts": [
+      "him",
+      "he",
+      "his",
+      "her"
+     ],
+     "exp": "Mr. Wang 是男生，受格 him。"
+    },
+    {
+     "q": "This is Amy. Do you know ___?",
+     "opts": [
+      "her",
+      "she",
+      "hers",
+      "him"
+     ],
+     "exp": "Amy 是女生，受格 her。"
+    },
+    {
+     "q": "Tom and I are friends. Our teacher likes ___.",
+     "opts": [
+      "us",
+      "we",
+      "our",
+      "them"
+     ],
+     "exp": "Tom and I = we，受格 us。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "Please don't touch it.",
+      "Please not touch it.",
+      "Please don't touches it.",
+      "Please no touch it."
+     ],
+     "exp": "否定祈使句：don't + 原形。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "He can sing well.",
+      "He cans sing well.",
+      "He can sings well.",
+      "He can singing well."
+     ],
+     "exp": "can 不加 s，後接原形 sing。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "Let's go home.",
+      "Let's goes home.",
+      "Let's going home.",
+      "Let us goes home."
+     ],
+     "exp": "Let's + 原形動詞。"
+    },
+    {
+     "q": "「Turn off the lights.」意思是？",
+     "opts": [
+      "把燈關掉",
+      "把燈打開",
+      "把燈換掉",
+      "把燈弄亮"
+     ],
+     "exp": "turn off 關掉；turn on 打開。"
+    },
+    {
+     "q": "閱讀：Library Rules: Be quiet. Don't eat in the library. You can borrow three books. 問：What can you do in the library?",
+     "opts": [
+      "Borrow books.",
+      "Eat snacks.",
+      "Talk loudly.",
+      "Play games."
+     ],
+     "exp": "You can borrow three books."
+    },
+    {
+     "q": "A: The door is open. It's cold. B: OK. I'll ___ it.",
+     "opts": [
+      "close",
+      "open",
+      "eat",
+      "wash"
+     ],
+     "exp": "很冷 → 把門關上 close。"
+    },
+    {
+     "q": "「Wash your hands before you eat.」是哪一種句子？",
+     "opts": [
+      "祈使句",
+      "疑問句",
+      "否定句",
+      "There is 句型"
+     ],
+     "exp": "原形動詞 Wash 開頭，是祈使句。"
+    }
+   ],
+   "cards": [
+    {
+     "q": "祈使句怎麼寫？否定呢？",
+     "a": "原形動詞開頭；否定用 Don't + 原形動詞。"
+    },
+    {
+     "q": "形容詞的祈使句怎麼寫？",
+     "a": "Be + 形容詞：Be quiet. / Don't be late."
+    },
+    {
+     "q": "「我們去…吧」「我們不要…吧」？",
+     "a": "Let's + 原形動詞；Let's not + 原形動詞"
+    },
+    {
+     "q": "can 後面接什麼？第三人稱要加 s 嗎？",
+     "a": "接原形動詞；can 和後面的動詞都不加 s。"
+    },
+    {
+     "q": "借東西時「當然，給你」怎麼說？",
+     "a": "Sure. Here you are."
+    },
+    {
+     "q": "I、he、she、we、they 的受格？",
+     "a": "me、him、her、us、them"
+    },
+    {
+     "q": "「禁止吸菸」「禁止停車」的標誌？",
+     "a": "No smoking. / No parking."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "sub": "一、二段範圍複習（Starter–U4）",
+   "no": "U4",
+   "star": false,
+   "title": "Unit 4 What Time Is the Concert?",
+   "range": "音樂與偶像・時間・星期・現在進行式・複合名詞",
+   "key": [
+    {
+     "h": "問時間",
+     "pts": [
+      "**What time is it?** → **It's seven (o'clock).** / **It's seven thirty.**（7:30）/ **It's ten fifteen.**（10:15）",
+      "**What time is the concert?** → **It's at eight.**（活動在幾點：at + 時間）",
+      "a.m. 上午、p.m. 下午；half past seven = 7:30；a quarter past eight = 8:15。"
+     ]
+    },
+    {
+     "h": "現在進行式：be 動詞 + V-ing（正在…）",
+     "pts": [
+      "I **am reading**. / She **is singing**. / They **are dancing**.",
+      "問句：**What are you doing?** → **I'm doing my homework.** / **Is he sleeping?** → Yes, he is.",
+      "常配合 **now、Look!、Listen!**。"
+     ]
+    },
+    {
+     "h": "V-ing 的變化",
+     "pts": [
+      "一般加 ing：read → **reading**、play → **playing**。",
+      "字尾不發音的 e：去 e 加 ing：make → **making**、dance → **dancing**、write → **writing**。",
+      "短母音 + 單一子音：重複字尾再加 ing：run → **running**、swim → **swimming**、sit → **sitting**、get → **getting**。",
+      "ie 改 y 加 ing：lie → **lying**、die → **dying**。"
+     ]
+    },
+    {
+     "h": "複合名詞",
+     "pts": [
+      "兩個字合成一個字：class + room → **classroom**、basket + ball → **basketball**、birth + day → **birthday**、home + work → **homework**、book + store → **bookstore**、sun + flower → **sunflower**。"
+     ]
+    }
+   ],
+   "table": [
+    {
+     "h": "星期（第一個字母大寫）",
+     "rows": [
+      [
+       "中文",
+       "英文",
+       "縮寫"
+      ],
+      [
+       "星期一",
+       "Monday",
+       "Mon."
+      ],
+      [
+       "星期二",
+       "Tuesday",
+       "Tue."
+      ],
+      [
+       "星期三",
+       "Wednesday",
+       "Wed."
+      ],
+      [
+       "星期四",
+       "Thursday",
+       "Thu."
+      ],
+      [
+       "星期五",
+       "Friday",
+       "Fri."
+      ],
+      [
+       "星期六",
+       "Saturday",
+       "Sat."
+      ],
+      [
+       "星期日",
+       "Sunday",
+       "Sun."
+      ]
+     ]
+    }
+   ],
+   "qs": [
+    {
+     "q": "「演唱會」的英文是？",
+     "opts": [
+      "concert",
+      "contest",
+      "cartoon",
+      "corner"
+     ],
+     "exp": "concert 演唱會、音樂會。"
+    },
+    {
+     "q": "「星期四」的英文是？",
+     "opts": [
+      "Thursday",
+      "Tuesday",
+      "Thirsday",
+      "Saturday"
+     ],
+     "exp": "Thursday 星期四；Tuesday 星期二。"
+    },
+    {
+     "q": "「星期六」的英文是？",
+     "opts": [
+      "Saturday",
+      "Sunday",
+      "Satday",
+      "Thursday"
+     ],
+     "exp": "Saturday 星期六。"
+    },
+    {
+     "q": "A: What time is it? B: ___",
+     "opts": [
+      "It's nine thirty.",
+      "It's Monday.",
+      "It's May 5.",
+      "It's at the park."
+     ],
+     "exp": "問時間回答幾點。"
+    },
+    {
+     "q": "A: What time is the movie? B: It's ___ seven.",
+     "opts": [
+      "at",
+      "on",
+      "in",
+      "of"
+     ],
+     "exp": "活動在幾點：at + 時間。"
+    },
+    {
+     "q": "7:45 怎麼說？",
+     "opts": [
+      "seven forty-five",
+      "seven fourteen",
+      "forty-five seven",
+      "seven forty-fifth"
+     ],
+     "exp": "時間直接唸數字：seven forty-five。"
+    },
+    {
+     "q": "8:30 也可以說成？",
+     "opts": [
+      "half past eight",
+      "half past nine",
+      "a quarter past eight",
+      "eight half"
+     ],
+     "exp": "30 分 = half past。"
+    },
+    {
+     "q": "Look! The baby ___ sleeping.",
+     "opts": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "exp": "現在進行式：The baby 配 is。"
+    },
+    {
+     "q": "They ___ playing basketball now.",
+     "opts": [
+      "are",
+      "is",
+      "am",
+      "do"
+     ],
+     "exp": "They 配 are。"
+    },
+    {
+     "q": "Listen! Amy is ___ a song.",
+     "opts": [
+      "singing",
+      "sing",
+      "sings",
+      "sang"
+     ],
+     "exp": "be 動詞 + V-ing。"
+    },
+    {
+     "q": "make 的 V-ing 是？",
+     "opts": [
+      "making",
+      "makeing",
+      "makking",
+      "maked"
+     ],
+     "exp": "字尾 e 去 e 加 ing。"
+    },
+    {
+     "q": "run 的 V-ing 是？",
+     "opts": [
+      "running",
+      "runing",
+      "runeing",
+      "runs"
+     ],
+     "exp": "短母音 + 單子音：重複 n 再加 ing。"
+    },
+    {
+     "q": "swim 的 V-ing 是？",
+     "opts": [
+      "swimming",
+      "swiming",
+      "swimeing",
+      "swimms"
+     ],
+     "exp": "重複 m 再加 ing。"
+    },
+    {
+     "q": "write 的 V-ing 是？",
+     "opts": [
+      "writing",
+      "writting",
+      "writeing",
+      "writes"
+     ],
+     "exp": "去 e 加 ing，t 不重複。"
+    },
+    {
+     "q": "play 的 V-ing 是？",
+     "opts": [
+      "playing",
+      "plaing",
+      "playying",
+      "plaiing"
+     ],
+     "exp": "一般動詞直接加 ing。"
+    },
+    {
+     "q": "A: What are you doing? B: ___",
+     "opts": [
+      "I'm watching TV.",
+      "I watch TV.",
+      "Yes, I am.",
+      "It's ten o'clock."
+     ],
+     "exp": "問正在做什麼，用現在進行式回答。"
+    },
+    {
+     "q": "A: Is your mom cooking? B: Yes, ___.",
+     "opts": [
+      "she is",
+      "she does",
+      "she cooks",
+      "he is"
+     ],
+     "exp": "Is…? 用 is / isn't 回答。"
+    },
+    {
+     "q": "A: What is your brother doing? B: He ___ his homework.",
+     "opts": [
+      "is doing",
+      "doing",
+      "are doing",
+      "do"
+     ],
+     "exp": "He is + V-ing。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "We are dancing now.",
+      "We dancing now.",
+      "We are dance now.",
+      "We is dancing now."
+     ],
+     "exp": "現在進行式需要 be 動詞 + V-ing。"
+    },
+    {
+     "q": "哪一個句子正確？",
+     "opts": [
+      "Are they swimming?",
+      "They are swimming?",
+      "Do they swimming?",
+      "Are they swim?"
+     ],
+     "exp": "問句：be 動詞移到句首，動詞維持 V-ing。"
+    },
+    {
+     "q": "class + room 合成的複合名詞是？",
+     "opts": [
+      "classroom",
+      "roomclass",
+      "classes room",
+      "classrooms"
+     ],
+     "exp": "classroom 教室。"
+    },
+    {
+     "q": "哪一個不是複合名詞？",
+     "opts": [
+      "teacher",
+      "basketball",
+      "homework",
+      "birthday"
+     ],
+     "exp": "teacher 是 teach + er，不是兩個名詞合成。"
+    },
+    {
+     "q": "The concert is on Friday ___. 星期五晚上。",
+     "opts": [
+      "evening",
+      "morning",
+      "noon",
+      "afternoon"
+     ],
+     "exp": "晚上 evening。"
+    },
+    {
+     "q": "閱讀：The concert starts at 7:30 p.m. on Saturday. Tickets are 500 dollars. 問：When is the concert?",
+     "opts": [
+      "On Saturday evening.",
+      "On Saturday morning.",
+      "On Sunday evening.",
+      "On Friday evening."
+     ],
+     "exp": "p.m. 是下午／晚上，7:30 p.m. 是晚上。"
+    },
+    {
+     "q": "The day after Tuesday is ___.",
+     "opts": [
+      "Wednesday",
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ],
+     "exp": "星期二的隔天是星期三。"
+    }
+   ],
+   "cards": [
+    {
+     "q": "問現在幾點和回答？",
+     "a": "What time is it? → It's seven thirty."
+    },
+    {
+     "q": "問活動在幾點和回答？",
+     "a": "What time is the concert? → It's at eight."
+    },
+    {
+     "q": "現在進行式的公式？",
+     "a": "be 動詞（am / is / are）+ V-ing"
+    },
+    {
+     "q": "make、dance、write 的 V-ing？",
+     "a": "making、dancing、writing（去 e 加 ing）"
+    },
+    {
+     "q": "run、swim、sit、get 的 V-ing？",
+     "a": "running、swimming、sitting、getting（重複字尾）"
+    },
+    {
+     "q": "「你正在做什麼？」？",
+     "a": "What are you doing?"
+    },
+    {
+     "q": "星期一到星期日？",
+     "a": "Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday"
+    },
+    {
+     "q": "教室、籃球、生日、作業、書店的複合名詞？",
+     "a": "classroom、basketball、birthday、homework、bookstore"
+    }
+   ]
+  },
+  {
+   "id": "st",
+   "sub": "一、二段範圍複習（Starter–U4）",
+   "no": "ST",
+   "star": false,
+   "title": "Starter Unit 複習國小",
+   "range": "字母・打招呼・自我介紹・be 動詞・寫句子的規則",
+   "key": [
+    {
+     "h": "打招呼與自我介紹",
+     "pts": [
+      "Good morning.（早安）/ Good afternoon.（午安）/ Good evening.（晚安，見面時）/ Good night.（晚安，睡前或道別）",
+      "**What's your name?** → **My name is Kevin.** / **I'm Kevin.**",
+      "**How are you?** → **I'm fine, thank you. And you?**",
+      "**Nice to meet you.** → **Nice to meet you, too.**"
+     ]
+    },
+    {
+     "h": "寫英文句子的規則",
+     "pts": [
+      "句子**第一個字母大寫**；**I**（我）永遠大寫；人名、地名、星期、月份第一個字母大寫。",
+      "句尾要有標點：直述句用句點 **.**、問句用問號 **?**、驚嘆用 **!**。",
+      "單字之間要空格，逗號後也空一格。"
+     ]
+    }
+   ],
+   "table": [],
+   "qs": [
+    {
+     "q": "早上見到老師要說？",
+     "opts": [
+      "Good morning.",
+      "Good night.",
+      "Goodbye.",
+      "Good evening."
+     ],
+     "exp": "早上見面說 Good morning。"
+    },
+    {
+     "q": "睡覺前跟家人說？",
+     "opts": [
+      "Good night.",
+      "Good morning.",
+      "Good afternoon.",
+      "Nice to meet you."
+     ],
+     "exp": "睡前說 Good night。"
+    },
+    {
+     "q": "A: What's your name? B: ___",
+     "opts": [
+      "My name is Lily.",
+      "I'm fine.",
+      "I'm twelve.",
+      "Nice to meet you."
+     ],
+     "exp": "問名字回答名字。"
+    },
+    {
+     "q": "A: How are you? B: ___",
+     "opts": [
+      "I'm fine, thank you.",
+      "I'm Tom.",
+      "I'm twelve.",
+      "I'm a student."
+     ],
+     "exp": "How are you? 問近況。"
+    },
+    {
+     "q": "A: Nice to meet you. B: ___",
+     "opts": [
+      "Nice to meet you, too.",
+      "Yes, I am.",
+      "Thank you. Bye.",
+      "I'm fine."
+     ],
+     "exp": "初次見面：Nice to meet you, too."
+    },
+    {
+     "q": "哪一句寫法完全正確？",
+     "opts": [
+      "My name is Kevin.",
+      "my name is kevin.",
+      "My name is kevin",
+      "my name is Kevin."
+     ],
+     "exp": "句首大寫、人名大寫、句尾句點。"
+    },
+    {
+     "q": "哪一句寫法完全正確？",
+     "opts": [
+      "Are you a student?",
+      "are you a student?",
+      "Are you a student.",
+      "Are you a Student?"
+     ],
+     "exp": "問句用問號；student 不用大寫。"
+    },
+    {
+     "q": "哪一個字一定要大寫？",
+     "opts": [
+      "Monday",
+      "apple",
+      "school",
+      "teacher"
+     ],
+     "exp": "星期的第一個字母一定大寫。"
+    },
+    {
+     "q": "「I」在句子中間要寫成？",
+     "opts": [
+      "I（永遠大寫）",
+      "i",
+      "看情況",
+      "me"
+     ],
+     "exp": "代名詞 I 不論在哪裡都大寫。"
+    },
+    {
+     "q": "字母 B 的小寫是？",
+     "opts": [
+      "b",
+      "d",
+      "p",
+      "q"
+     ],
+     "exp": "B 的小寫 b，常和 d 搞混。"
+    },
+    {
+     "q": "「What's」是哪兩個字的縮寫？",
+     "opts": [
+      "What is",
+      "What are",
+      "What has to",
+      "What was"
+     ],
+     "exp": "What's = What is。"
+    },
+    {
+     "q": "「I'm」是哪兩個字的縮寫？",
+     "opts": [
+      "I am",
+      "I is",
+      "I are",
+      "I have"
+     ],
+     "exp": "I'm = I am。"
+    },
+    {
+     "q": "You ___ my good friend.",
+     "opts": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "exp": "you 配 are。"
+    },
+    {
+     "q": "He ___ my classmate.",
+     "opts": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "exp": "he 配 is。"
+    },
+    {
+     "q": "和朋友道別時說？",
+     "opts": [
+      "See you.",
+      "Good morning.",
+      "How are you?",
+      "What's your name?"
+     ],
+     "exp": "道別：See you. / Goodbye."
+    }
+   ],
+   "cards": [
+    {
+     "q": "早安、午安、晚安（見面）、晚安（睡前）？",
+     "a": "Good morning、Good afternoon、Good evening、Good night"
+    },
+    {
+     "q": "問名字和回答？",
+     "a": "What's your name? → My name is … / I'm …"
+    },
+    {
+     "q": "初次見面怎麼說、怎麼回？",
+     "a": "Nice to meet you. → Nice to meet you, too."
+    },
+    {
+     "q": "英文句子哪些地方要大寫？",
+     "a": "句首第一個字母、I、人名、地名、星期、月份。"
+    },
+    {
+     "q": "What's、I'm、It's 是哪兩個字的縮寫？",
+     "a": "What is、I am、It is"
+    }
+   ]
+  }
+ ]
+}

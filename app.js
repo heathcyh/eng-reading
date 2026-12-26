@@ -77,7 +77,7 @@ function validate(c){
   });
   return c;
 }
-let MATH=[], MATHV=0, MIMP=0, SOC={version:0,units:[]}, SCI={version:0,units:[]}, CHI={version:0,tests:[]};
+let MATH=[], MATHV=0, MIMP=0, SOC={version:0,units:[]}, SCI={version:0,units:[]}, ENGR={version:0,units:[]}, CHI={version:0,tests:[]};
 const MIMP_KEY="eng-points-imported-math-v1";
 function applyMath(m){
   let imp=null; try{imp=JSON.parse(localStorage.getItem(MIMP_KEY)||"null")}catch(e){}
@@ -130,6 +130,10 @@ async function loadContent(){
     try{ const r=await fetch(BASE+"chinese.json?t="+Date.now(),{cache:"no-store"}); if(r.ok) ch=await r.json(); }catch(e){}
     if(!ch){ try{ const r=await fetch(BASE+"chinese.json"); if(r.ok) ch=await r.json(); }catch(e){} }
     CHI=ch||{version:0,tests:[]};
+    let er=null;
+    try{ const r=await fetch(BASE+"english_review.json?t="+Date.now(),{cache:"no-store"}); if(r.ok) er=await r.json(); }catch(e){}
+    if(!er){ try{ const r=await fetch(BASE+"english_review.json"); if(r.ok) er=await r.json(); }catch(e){} }
+    ENGR=er||{version:0,units:[]};
   }
   return base;
 }
@@ -143,7 +147,7 @@ try{const raw=localStorage.getItem(KEY); if(raw) S=Object.assign(S,JSON.parse(ra
 if(typeof S.pts!=="number") S.pts=0;
 if(!Array.isArray(S.log)) S.log=[];
 if(!EDN.lv.includes(S.level)) S.level=EDN.def;
-if(ED==="es"&&["drill","soc","sci"].includes(S.subj)) S.subj="en";
+if(ED==="es"&&["drill","soc","sci","eng","chi"].includes(S.subj)) S.subj="en";
 // 第一次開啟新版：從舊的共用資料中，拿出屬於這一版的點數與作答紀錄（舊資料保留不刪）
 function migrateOld(){
   let o=null; try{o=JSON.parse(localStorage.getItem(OLD_KEY)||"null")}catch(e){}
@@ -331,7 +335,7 @@ $("#sSent").onclick=()=>sheetCtx&&sayOnce(sheetCtx.sent,rate);
 $("#sTr").onclick=()=>{$("#str").classList.add("on");$("#sTr").style.display="none";};
 
 // settings
-function cinfo(){$("#cinfo").textContent=`英文 v${CONTENT.version}・${PASSAGES.length} 篇｜數學 v${MATHV}・${MATH.length} 單元`+(ED==="jh"?`｜社會 v${SOC.version}・${SOC.units.length} 單元｜自然 v${SCI.version}・${SCI.units.length} 單元｜國語 v${CHI.version}・${CHI.tests.reduce((n,t)=>n+t.items.length,0)} 題`:"")+((CONTENT.impN||MIMP)?"（含匯入）":"");}
+function cinfo(){$("#cinfo").textContent=`英文 v${CONTENT.version}・${PASSAGES.length} 篇｜數學 v${MATHV}・${MATH.length} 單元`+(ED==="jh"?`｜英文段考 v${ENGR.version}・${ENGR.units.length} 單元｜社會 v${SOC.version}・${SOC.units.length} 單元｜自然 v${SCI.version}・${SCI.units.length} 單元｜國語 v${CHI.version}・${CHI.tests.reduce((n,t)=>n+t.items.length,0)} 題`:"")+((CONTENT.impN||MIMP)?"（含匯入）":"");}
 $("#gear").onclick=()=>{cinfo();$("#mmsg").textContent="";$("#modal").classList.add("on")};
 $("#mUpd").onclick=async()=>{const before=PASSAGES.length,v=CONTENT.version;$("#mmsg").textContent="檢查中…";
   await loadContent(); cinfo();
@@ -394,7 +398,7 @@ function stats(p){
   const words=p.text.replace(/[{}]/g,"").match(/[A-Za-z]+/g).length;
   return {r,qd,qok,cd,cok,words};
 }
-function subjBar(){const s=S.subj||"en";const L=[["en","📖 英文"],["math","🔢 數學"]].concat(ED==="jh"?[["drill","⚡ 特訓"],["chi","📝 國語"],["soc","🌏 社會"],["sci","🔬 自然"]]:[]);
+function subjBar(){const s=S.subj||"en";const L=[["en","📖 英文"],["math","🔢 數學"]].concat(ED==="jh"?[["eng","🔤 英文段考"],["drill","⚡ 特訓"],["chi","📝 國語"],["soc","🌏 社會"],["sci","🔬 自然"]]:[]);
   return `<div class="subj">${L.map(([k,t])=>`<button class="sj ${s===k?"on":""}" data-s="${k}">${t}</button>`).join("")}</div>`}
 function bindSubj(){document.querySelectorAll(".sj").forEach(b=>b.onclick=()=>{S.subj=b.dataset.s;save();home()})}
 function home(){
@@ -403,7 +407,7 @@ function home(){
   if(S.subj==="math") return mathHome();
   if(S.subj==="drill"&&ED==="jh") return drillHome();
   if(S.subj==="chi"&&ED==="jh") return chiHome();
-  if((S.subj==="soc"||S.subj==="sci")&&ED==="jh"){ RK=S.subj; return socHome(); }
+  if((S.subj==="soc"||S.subj==="sci"||S.subj==="eng")&&ED==="jh"){ RK=S.subj; return socHome(); }
   const pool=ePool(S.level), set=eset(S.level), es=estats(S.level), allDone=eAllDone(S.level), rnd=((S.eround||{})[S.level]||0)+1;
   const td=(S.eday||{})[dayKey(Date.now())]||{read:0,qs:0,cl:0}, tdt=td.read+td.qs+td.cl;
   const list=S.eall?pool:set.map(id=>pool.find(p=>p.id===id)).filter(Boolean);
@@ -1383,8 +1387,12 @@ function renderWallet(){
 
 // ───────── 🌏 國中社會：段考特別複習 ─────────
 let scur=null, stab="key", qz=null, sOnlyWeak=false, RK="soc";
-function RD(){return RK==="sci"?SCI:SOC}
-function RNAME(){return RK==="sci"?"自然":"社會"}
+function RD(){return RK==="sci"?SCI:RK==="eng"?ENGR:SOC}
+function RNAME(){return RK==="sci"?"自然":RK==="eng"?"英文":"社會"}
+// 英文段考：把題目／選項裡的英文唸出來（中文、說明拿掉，空格唸 blank）
+function engTxt(t){return String(t).replace(/\*\*/g,"").replace(/_{2,}/g," blank ").replace(/[（(][^）)]*[\u3400-\u9fff][^）)]*[）)]/g," ").replace(/[\u3000-\u303f\u3400-\u9fff\uff00-\uffef]+/g," ").replace(/\s+/g," ").trim();}
+function engSayBtn(t,cls){const e=engTxt(t); return RK==="eng"&&/[A-Za-z]{2,}/.test(e)?`<i class="${cls||"osay"}" data-say1="${esc(e)}">🔊</i>`:"";}
+function bindEngSay(){document.querySelectorAll("[data-say1]").forEach(b=>b.onclick=e=>{e.stopPropagation();e.preventDefault();sayOnce(b.dataset.say1,rate);});}
 const SOPEN=new Set();
 function sst(){S[RK]=S[RK]||{u:{},wrong:{},mock:{}};return S[RK]}
 function srec(id){const s=sst();return s.u[id]||(s.u[id]={a:{},paid:{},c:{}})}
@@ -1408,7 +1416,7 @@ function socHome(){
   const units=RD().units, wk=wrongKeys(), mk=sst().mock||{};
   const grp=[...new Set(units.map(u=>u.sub))];
   $("#app").innerHTML=`${subjBar()}
-  <section class="hero"><h1>${RK==="sci"?"🔬":"🌏"} ${esc(RD().title||RNAME()+"複習")}</h1><p>${esc(RD().desc||"")}</p>
+  <section class="hero"><h1>${RK==="sci"?"🔬":RK==="eng"?"🔤":"🌏"} ${esc(RD().title||RNAME()+"複習")}</h1><p>${esc(RD().desc||"")}</p>
   <div class="rules" style="margin-top:10px">每單元一次一組 ${SSET} 題，做完按 <b>🔄 更新題組</b> 換沒做過的題目｜選擇題每題首次答對 <b>+10</b>｜模擬考每題答對 <b>+5</b>，100 分再 <b>+50</b>｜錯題本答對 <b>+3</b><br>問答卡用來背誦，自己判斷「會了／還不熟」，不計點。</div></section>
   <div class="sacts">
     <button class="sact mock" id="sMock"><b>📝 模擬考</b><small>從選定單元隨機抽 20 題，算分數${mk.best!=null?`・最高 ${mk.best} 分`:""}</small></button>
@@ -1438,7 +1446,7 @@ function renderSoc(){
     <h2 class="ptitle">${esc(u.title)}</h2><p class="psub">${esc(u.sub)}・${esc(u.range||"")}${u.star?"・★ "+esc(RD().starLabel||"重點"):""}</p>
     <div class="tabs"><button class="tab ${stab==="key"?"on":""}" data-s="key">📌 重點</button><button class="tab ${stab==="qs"?"on":""}" data-s="qs">✅ 選擇題 ${s.ok}/${s.n}</button>${cards.length?`<button class="tab ${stab==="card"?"on":""}" data-s="card">🃏 問答卡</button>`:""}</div>`;
   if(stab==="key"){
-    (u.key||[]).forEach(sec=>{ h+=`<div class="keyc"><h3>${sfmt(sec.h)}</h3><ul>${sec.pts.map(p=>`<li>${sfmt(p)}</li>`).join("")}</ul></div>`; });
+    (u.key||[]).forEach(sec=>{ h+=`<div class="keyc"><h3>${sfmt(sec.h)}</h3><ul>${sec.pts.map(p=>`<li>${sfmt(p)}${engSayBtn(p,"qsay")}</li>`).join("")}</ul></div>`; });
     if(u.table) u.table.forEach(t=>{h+=`<div class="keyc stbl"><h3>${sfmt(t.h)}</h3><div class="tw"><table><tr>${t.rows[0].map(c=>`<th>${sfmt(c)}</th>`).join("")}</tr>${t.rows.slice(1).map(rw=>`<tr>${rw.map(c=>`<td>${sfmt(c)}</td>`).join("")}</tr>`).join("")}</table></div></div>`;});
     h+=`<button class="nextb" id="toQs">讀完了，去做選擇題 ▶</button>`;
   }else if(stab==="qs"){
@@ -1446,9 +1454,9 @@ function renderSoc(){
     h+=setBar(s.done,s.n,true,s.fresh?`題庫 ${u.qs.length} 題，還有 ${s.fresh} 題沒出現過`:`題庫 ${u.qs.length} 題都出現過了，更新＝重新洗牌`);
     if(s.done===s.n) h+=`<div class="sum"><div><div class="big">${s.ok} / ${s.n}</div><div class="s">這一組完成${s.ok<s.n?"・答錯的題目在錯題本":""}</div></div><button id="redo">重做這組</button></div>`;
     set.forEach((qi,pos)=>{const q=u.qs[qi], a=r.a[qi], ord=order(q.opts.length,u.id+"s"+qi);
-      h+=`<div class="q" id="sq${qi}"><div class="qh"><span class="n">${pos+1}.</span><span>${sfmt(q.q)}</span></div>`;
+      h+=`<div class="q" id="sq${qi}"><div class="qh"><span class="n">${pos+1}.</span><span>${sfmt(q.q)}</span>${engSayBtn(q.q,"qsay")}</div>`;
       ord.forEach((oi,pos)=>{let c=""; if(a){ if(oi===0) c="ok"; else if(oi===a.pick) c="bad"; }
-        h+=`<button class="opt ${c}" data-q="${qi}" data-o="${oi}" ${a?"disabled":""}><span class="k">${KEYS[pos]}</span><span>${sfmt(q.opts[oi])}</span></button>`;});
+        h+=`<button class="opt ${c}" data-q="${qi}" data-o="${oi}" ${a?"data-done=1":""}><span class="k">${KEYS[pos]}</span><span class="ot">${sfmt(q.opts[oi])}</span>${engSayBtn(q.opts[oi])}</button>`;});
       if(a) h+=`<div class="exp">${a.ok?'<b class="okc">答對了！</b>':'<b class="badc">正確答案是 '+KEYS[ord.indexOf(0)]+'。</b>'} ${sfmt(q.exp||"")}</div>`;
       h+=`</div>`;});
     if(s.done===s.n) h+=`<button class="nextb" id="upd2">🔄 更新題組，換新題目 ▶</button>`;
@@ -1459,13 +1467,14 @@ function renderSoc(){
     if(!list.length) h+=`<p class="hint">全部都會了！🎉 可以關掉「只看還不熟」再複習一次。</p>`;
     list.forEach(ci=>{const c=cards[ci], open=SOPEN.has(ci), st=r.c[ci];
       h+=`<div class="q scard ${st===1?"known":st===0?"weak":""}"><div class="qh"><span class="n">${ci+1}.</span><span>${sfmt(c.q)}</span></div>
-        ${open?`<div class="exp">${sfmt(c.a)}</div><div class="cbtn"><button class="cw ${st===0?"on":""}" data-c="${ci}" data-v="0">還不熟</button><button class="ck ${st===1?"on":""}" data-c="${ci}" data-v="1">✓ 我會了</button></div>`
+        ${open?`<div class="exp">${sfmt(c.a)}${engSayBtn(c.a,"qsay")}</div><div class="cbtn"><button class="cw ${st===0?"on":""}" data-c="${ci}" data-v="0">還不熟</button><button class="ck ${st===1?"on":""}" data-c="${ci}" data-v="1">✓ 我會了</button></div>`
         :`<button class="reveal" data-c="${ci}">👀 看答案</button>`}</div>`;});
   }
   $("#app").innerHTML=h;
   $("#back").onclick=()=>{S.subj=RK;home()};
   document.querySelectorAll(".tab[data-s]").forEach(b=>b.onclick=()=>{stab=b.dataset.s;renderSoc();window.scrollTo(0,0)});
   const tq=$("#toQs"); if(tq) tq.onclick=()=>{stab="qs";renderSoc();window.scrollTo(0,0)};
+  bindEngSay();
   document.querySelectorAll(".opt[data-q]").forEach(b=>b.onclick=()=>{const qi=+b.dataset.q, oi=+b.dataset.o;
     if(r.a[qi]) return; const ok=oi===0; r.a[qi]={pick:oi,ok}; const k=u.id+":"+qi;
     if(ok) delete sst().wrong[k]; else sst().wrong[k]=1;
@@ -1518,9 +1527,9 @@ function renderQz(){
   }else{
     const [id,qi]=z.list[z.i], u=RD().units.find(x=>x.id===id), q=u.qs[qi], a=z.ans;
     const ord=z.ord||(z.ord=order(q.opts.length,String(Math.random())));
-    h+=`<div class="q"><div class="qtag">${esc(u.sub)}｜${esc(u.title)}</div><div class="qh"><span>${sfmt(q.q)}</span></div>`;
+    h+=`<div class="q"><div class="qtag">${esc(u.sub)}｜${esc(u.title)}</div><div class="qh"><span>${sfmt(q.q)}</span>${engSayBtn(q.q,"qsay")}</div>`;
     ord.forEach((oi,pos)=>{let c=""; if(a){ if(oi===0) c="ok"; else if(oi===a.pick) c="bad"; }
-      h+=`<button class="opt ${c}" data-o="${oi}" ${a?"disabled":""}><span class="k">${KEYS[pos]}</span><span>${sfmt(q.opts[oi])}</span></button>`;});
+      h+=`<button class="opt ${c}" data-o="${oi}" ${a?"data-done=1":""}><span class="k">${KEYS[pos]}</span><span class="ot">${sfmt(q.opts[oi])}</span>${engSayBtn(q.opts[oi])}</button>`;});
     if(a) h+=`<div class="exp">${a.ok?`<b class="okc">答對了！${a.pts?`+${a.pts} 點`:""}</b>`:`<b class="badc">正確答案是 ${KEYS[ord.indexOf(0)]}。</b>`} ${sfmt(q.exp||"")}</div>`;
     h+=`</div>`; if(a) h+=`<button class="nextb" id="next">${z.i+1>=n?"看結果":"下一題 ▶"}</button>`;
   }
@@ -1530,6 +1539,7 @@ function renderQz(){
   const nx=$("#next"); if(nx) nx.onclick=()=>{z.i++; z.ans=null; z.ord=null;
     if(z.i>=n){ if(mock){ const sc=Math.round(z.ok/n*100); const m=sst().mock||(sst().mock={}); m.best=Math.max(m.best||0,sc); m.n=(m.n||0)+1; if(z.ok===n&&n>=10){z.earned+=50; addPoints(50,"模擬考滿分！");} save(); } }
     renderQz(); window.scrollTo(0,0);};
+  bindEngSay();
   document.querySelectorAll(".opt[data-o]").forEach(b=>b.onclick=()=>{ if(z.ans) return;
     const oi=+b.dataset.o, ok=oi===0, [id,qi]=z.list[z.i], k=id+":"+qi, res={pick:oi,ok};
     if(ok){ z.ok++; const p=mock?5:3; res.pts=p; z.earned+=p; delete sst().wrong[k]; save(); addPoints(p,mock?"模擬考答對":"錯題訂正"); }
@@ -1938,7 +1948,7 @@ function route(){const id=location.hash.slice(1);
   else if(id&&MATH.some(u=>u.id===id)){ if(!mcur||mcur.id!==id) openUnit(id); }
   else if(id.startsWith("drill-")&&ED==="jh"){ if(!dcur) startDrill(id.slice(6),S.dmode); }
   else if(id==="wallet"){ if(!wv) openWallet(); }
-  else if((id.startsWith("soc-")||id.startsWith("sci-"))&&ED==="jh"){ RK=id.slice(0,3); const u=RD().units.find(x=>RK+"-"+x.id===id); if(u&&(!scur||scur.id!==u.id)) openSoc(u.id); else if(!u&&!qz) home(); }
+  else if((id.startsWith("soc-")||id.startsWith("sci-")||id.startsWith("eng-"))&&ED==="jh"){ RK=id.slice(0,3); const u=RD().units.find(x=>RK+"-"+x.id===id); if(u&&(!scur||scur.id!==u.id)) openSoc(u.id); else if(!u&&!qz) home(); }
   else if(id==="chi"&&ED==="jh"){ if(!cq){S.subj="chi";home();} }
   else if(id==="vocab"){ if(!vv) openVocab(); }
   else if(id==="etime"){ if(!tv) openTimes(); }
@@ -1966,7 +1976,7 @@ loadContent().then(()=>{
   else if(startId==="wallet") openWallet();
   else if(startId==="vocab") openVocab();
   else if(startId==="etime") openTimes();
-  else if((startId.startsWith("soc-")||startId.startsWith("sci-"))&&ED==="jh"&&(RK=startId.slice(0,3),RD().units.some(u=>RK+"-"+u.id===startId))){S.subj=RK;openSoc(startId.slice(4));}
+  else if((startId.startsWith("soc-")||startId.startsWith("sci-")||startId.startsWith("eng-"))&&ED==="jh"&&(RK=startId.slice(0,3),RD().units.some(u=>RK+"-"+u.id===startId))){S.subj=RK;openSoc(startId.slice(4));}
   else home();
 });
 if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(()=>{});
