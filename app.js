@@ -403,7 +403,7 @@ function subjBar(){const s=S.subj||"en";const L=[["en","📖 英文"],["math","�
 function bindSubj(){document.querySelectorAll(".sj").forEach(b=>b.onclick=()=>{S.subj=b.dataset.s;save();home()})}
 function home(){
   stopReading(); closeSheet(); kpClose(); tmStop(); cur=null; mcur=null; location.hash="";
-  dcur=null; scur=null; qz=null; wv=null; cq=null; vv=null; tv=null;
+  dcur=null; scur=null; qz=null; wv=null; cq=null; vv=null; tv=null; vp=null;
   if(S.subj==="math") return mathHome();
   if(S.subj==="drill"&&ED==="jh") return drillHome();
   if(S.subj==="chi"&&ED==="jh") return chiHome();
@@ -1422,6 +1422,7 @@ function socHome(){
     <button class="sact mock" id="sMock"><b>📝 模擬考</b><small>從選定單元隨機抽 20 題，算分數${mk.best!=null?`・最高 ${mk.best} 分`:""}</small></button>
     <button class="sact wrong" id="sWrong" ${wk.length?"":"disabled"}><b>❌ 錯題本</b><small>${wk.length?`還有 ${wk.length} 題要訂正`:"目前沒有錯題 👍"}</small></button>
   </div>
+  ${RK==="eng"?`<button class="sact vocabb" id="sVocab"><b>🔠 單字練習</b><small>看中文選英文・看英文選中文・聽發音・拼字｜${vunits().reduce((n,u)=>n+u.vocab.length,0)} 個單字${vWrongList().length?`・錯字 ${vWrongList().length} 個`:""}</small></button>`:""}
   ${RD().exam2?`<div class="exam2">📌 <b>${esc(RD().starLabel||"重點")}</b>：${esc(RD().exam2)}</div>`:""}
   ${grp.map(g=>`<h3 class="sgrp">${({"地理":"🗺️","歷史":"📜","公民":"⚖️","生物":"🧬","理化":"⚗️","考卷訂正":"📝","二段實驗總整理":"🧪"})[g]||"📘"} ${esc(g)}${RD().exam2&&units.filter(u=>u.sub===g).every(u=>u.star)?`<span class="star s2">★ ${esc(RD().starLabel)}</span>`:""}</h3><div class="plist">${units.filter(u=>u.sub===g).map(u=>{const s=socStats(u);return `
     <button class="pcard" data-id="${u.id}">
@@ -1432,7 +1433,7 @@ function socHome(){
   ${RD().note?`<p class="hint">${esc(RD().note)}</p>`:""}`;
   document.querySelectorAll(".pcard").forEach(b=>b.onclick=()=>{stab="key";openSoc(b.dataset.id)});
   document.querySelectorAll(".updb").forEach(b=>b.onclick=()=>{const u=RD().units.find(x=>x.id===b.dataset.u); if(u&&socUpdate(u)) keepY(socHome);});
-  $("#sMock").onclick=mockPick; const sw=$("#sWrong"); if(sw) sw.onclick=startWrong;
+  $("#sMock").onclick=mockPick; const sw=$("#sWrong"); if(sw) sw.onclick=startWrong; const sv=$("#sVocab"); if(sv) sv.onclick=vpHome;
   bindSubj(); window.scrollTo(0,0);
 }
 function openSoc(id){
@@ -1485,6 +1486,104 @@ function renderSoc(){
   document.querySelectorAll(".reveal").forEach(b=>b.onclick=()=>{SOPEN.add(+b.dataset.c);keepY(renderSoc)});
   document.querySelectorAll(".cbtn button").forEach(b=>b.onclick=()=>{r.c[+b.dataset.c]=+b.dataset.v;save();keepY(renderSoc)});
 }
+// ═════════ 英文段考：專門單字練習 ═════════
+let vp=null;
+const VMODES=[["z2e","🀄→🔤","看中文選英文"],["e2z","🔤→🀄","看英文選中文"],["ear","👂","聽發音選中文"],["spell","✍️","看中文拼單字"]];
+function vst(){const s=sst(); s.v=s.v||{paid:{},wr:{},sp:{}}; return s.v;}
+function vunits(){return RD().units.filter(u=>(u.vocab||[]).length);}
+function vkey(uid,i){const u=RD().units.find(x=>x.id===uid); return uid+":"+(u&&u.vocab[i]?u.vocab[i].w:i);}
+function vWrongList(){const w=vst().wr, out=[]; vunits().forEach(u=>u.vocab.forEach((x,i)=>{if(w[u.id+":"+x.w]) out.push([u.id,i]);})); return out;}
+function vpHome(){
+  RK="eng"; stopReading(); closeSheet(); scur=null; qz=null; vp={mode:"home"}; location.hash="eng-vocab";
+  const st=vst(), us=vunits(), sel=st.sel||us.filter(u=>u.star).map(u=>u.id), md=st.mode||"z2e", nn=st.n||20, wl=vWrongList();
+  const m=(u)=>u.vocab.filter(x=>st.sp[u.id+":"+x.w]).length;
+  $("#app").innerHTML=`<button class="back" id="back">‹ 英文段考</button>
+  <section class="hero"><h1>🔠 單字練習</h1><p>翰林七上每課單字。選單元和練習方式就能開始；拼字答對的字算「熟練」。</p>
+  <div class="rules" style="margin-top:10px">每個字在每種練習第一次答對：選擇 <b>+2</b>、拼字 <b>+3</b>｜單字錯題訂正答對 <b>+1</b></div></section>
+  <h3 class="sech">① 選單元</h3>
+  <div class="spick">${us.map(u=>`<label class="sch"><input type="checkbox" value="${u.id}" ${sel.includes(u.id)?"checked":""}><span>${esc(u.no)}｜${esc(u.title)}${u.star?" ★":""}<small>${u.vocab.length} 字・拼字熟練 ${m(u)}/${u.vocab.length}</small></span></label>`).join("")}</div>
+  <h3 class="sech" style="margin-top:14px">② 練習方式</h3>
+  <div class="vmodes">${VMODES.map(([k,ic,t])=>`<button class="vmode ${md===k?"on":""}" data-m="${k}"><b>${ic}</b><span>${t}</span></button>`).join("")}</div>
+  <div class="wf" style="margin-top:12px"><span style="align-self:center;color:var(--muted);font-weight:700;font-size:14px">題數</span>${[10,20,0].map(n=>`<button class="${nn===n?"on":""}" data-n="${n}">${n?n+" 題":"全部"}</button>`).join("")}</div>
+  <p class="nmsg" id="vpmsg"></p>
+  <button class="nextb" id="vpGo">開始練習 ▶</button>
+  <button class="nextb" id="vpWr" style="background:#FDECEC;color:var(--bad)" ${wl.length?"":"disabled"}>❌ 單字錯題 ${wl.length?wl.length+" 個（用拼字訂正）":"：目前沒有 👍"}</button>
+  <h3 class="sech" style="margin-top:18px">📒 單字表</h3>
+  ${us.map(u=>`<details class="vtab" ${sel.length===1&&sel[0]===u.id?"open":""}><summary>${esc(u.no)}｜${esc(u.title)}<small>${u.vocab.length} 字</small></summary>
+    <div class="vlist">${u.vocab.map((x,i)=>`<div class="vrow ${st.sp[u.id+":"+x.w]?"ok":""}"><button class="vsay" data-w="${esc(x.w)}">🔊</button><div class="vbody"><b>${esc(x.w)}</b><span>${esc(x.z)}</span></div>${st.sp[u.id+":"+x.w]?`<span class="vtag">✅ 熟練</span>`:""}<button class="vok vstar" data-w="${esc(x.w)}" data-z="${esc(x.z)}">${vHas(x.w)?"⭐":"☆"}</button></div>`).join("")}</div></details>`).join("")}`;
+  $("#back").onclick=()=>{S.subj="eng";home()};
+  document.querySelectorAll(".vmode").forEach(b=>b.onclick=()=>{st.mode=b.dataset.m;save();document.querySelectorAll(".vmode").forEach(x=>x.classList.toggle("on",x===b))});
+  document.querySelectorAll(".wf button").forEach(b=>b.onclick=()=>{st.n=+b.dataset.n;save();document.querySelectorAll(".wf button").forEach(x=>x.classList.toggle("on",x===b))});
+  document.querySelectorAll(".vsay").forEach(b=>b.onclick=()=>sayOnce(b.dataset.w,0.8));
+  document.querySelectorAll(".vstar").forEach(b=>b.onclick=()=>{const w=b.dataset.w; if(vHas(w)) vDel(w); else vAdd(w,b.dataset.z,""); b.textContent=vHas(w)?"⭐":"☆"; toast(vHas(w)?"⭐ 已加入我的單字表":"已從我的單字表移除",1200);});
+  $("#vpGo").onclick=()=>{const ids=[...document.querySelectorAll(".spick input:checked")].map(x=>x.value);
+    if(!ids.length){$("#vpmsg").textContent="請至少勾選一個單元";return;}
+    st.sel=ids; save(); const pool=[]; us.filter(u=>ids.includes(u.id)).forEach(u=>u.vocab.forEach((x,i)=>pool.push([u.id,i])));
+    const n=st.n?Math.min(st.n,pool.length):pool.length; vpStart(st.mode||"z2e",shuffle(pool).slice(0,n),false);};
+  const wb=$("#vpWr"); if(wb) wb.onclick=()=>vpStart("spell",shuffle(vWrongList()),true);
+  window.scrollTo(0,0);
+}
+function vpStart(mode,list,wrong){ if(!list.length) return; vp={mode,list,wrong,i:0,ok:0,earned:0,ans:null,hint:1,miss:[]}; location.hash="eng-vocab"; vpRender(); window.scrollTo(0,0); }
+function vword(it){const u=RD().units.find(x=>x.id===it[0]); return u.vocab[it[1]];}
+function vOpts(it,field){ // 4 個選項：正解＋同單元優先的干擾選項
+  if(vp.opts) return vp.opts; const right=vword(it), seen=new Set([right[field]]), pick=[right];
+  const same=shuffle(RD().units.find(x=>x.id===it[0]).vocab.slice()), other=shuffle([].concat(...vunits().map(u=>u.vocab)));
+  for(const x of same.concat(other)){ if(pick.length>=4) break; if(!seen.has(x[field])){seen.add(x[field]); pick.push(x);} }
+  return vp.opts=shuffle(pick); }
+function vpRender(){
+  const z=vp, n=z.list.length, done=z.i>=n, MN=Object.fromEntries(VMODES.map(m=>[m[0],m[2]]));
+  let h=`<button class="back" id="back">‹ 單字練習</button><h2 class="ptitle">${z.wrong?"❌ 單字錯題訂正":"🔠 "+MN[z.mode]}</h2>
+    <p class="psub">答對 ${z.ok}・已得 ${z.earned} 點</p>
+    <div class="dbar"><div class="dprog"><i style="width:${Math.min(z.i,n)/n*100}%"></i></div><span class="mult">${Math.min(z.i+1,n)} / ${n}</span></div>`;
+  if(done){
+    h+=`<div class="sum"><div><div class="big">${z.ok} / ${n}</div><div class="s">本回得 ${z.earned} 點</div></div></div>`;
+    if(z.miss.length) h+=`<div class="keyc"><h3>❌ 這回答錯的字（已放進單字錯題）</h3><div class="vlist">${z.miss.map(it=>{const x=vword(it);return `<div class="vrow"><button class="vsay" data-w="${esc(x.w)}">🔊</button><div class="vbody"><b>${esc(x.w)}</b><span>${esc(x.z)}</span></div></div>`}).join("")}</div></div>`;
+    h+=`<button class="nextb" id="vpAgain">再練一回 ▶</button><button class="nextb" id="vpBack2" style="background:#F3F0E8;color:var(--ink)">回單字練習</button>`;
+  }else{
+    const it=z.list[z.i], x=vword(it), a=z.ans;
+    if(z.mode==="spell"){
+      const hint=x.w.split("").map((c,i)=>/[a-z]/i.test(c)?(i<z.hint?c:"_"):c==" "?"　":c).join(" ");
+      h+=`<div class="q vq"><div class="vprompt">${esc(x.z)}</div><div class="vhint">${esc(hint)}</div>
+        <input id="vin" class="vin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="輸入英文單字" ${a?"disabled":""} value="${a?esc(a.v):""}">
+        ${a?"":`<div class="vcbtns"><button id="vHint">💡 多一個字母</button><button id="vSay">🔊 聽發音</button><button id="vSub" class="yes">送出</button></div>`}</div>`;
+    }else{
+      const field=z.mode==="z2e"?"w":"z", opts=vOpts(it,field);
+      const prompt=z.mode==="z2e"?`<div class="vprompt">${esc(x.z)}</div>`:z.mode==="e2z"?`<div class="vprompt en">${esc(x.w)} <i class="qsay" data-say1="${esc(x.w)}">🔊</i></div>`:`<div class="vprompt"><button class="vbig" data-say1="${esc(x.w)}">🔊 再聽一次</button></div>`;
+      h+=`<div class="q vq">${prompt}`;
+      opts.forEach((o,pos)=>{let c=""; if(a){ if(o===x) c="ok"; else if(o===a.pick) c="bad"; }
+        h+=`<button class="opt ${c}" data-p="${pos}" ${a?"data-done=1":""}><span class="k">${KEYS[pos]}</span><span class="ot">${esc(o[field])}</span></button>`;});
+      h+=`</div>`;
+    }
+    if(a) h+=`<div class="exp">${a.ok?`<b class="okc">答對了！${a.pts?`+${a.pts} 點`:""}</b>`:`<b class="badc">正確答案：</b>`} <b>${esc(x.w)}</b> ${esc(x.z)} <i class="qsay" data-say1="${esc(x.w)}">🔊</i>${a.ok&&a.v&&/^[A-Z]/.test(x.w)&&/^[a-z]/.test(a.v)?`<br><small>✏️ 提醒：${esc(x.w)} 的第一個字母要大寫（月份、星期、地名都要大寫）</small>`:""}
+      <button class="vok vstar" id="vStar">${vHas(x.w)?"⭐ 已在我的單字表":"☆ 加入我的單字表"}</button></div><button class="nextb" id="vNext">${z.i+1>=n?"看結果":"下一題 ▶"}</button>`;
+  }
+  $("#app").innerHTML=h;
+  $("#back").onclick=vpHome; bindEngSay();
+  document.querySelectorAll(".vsay").forEach(b=>b.onclick=()=>sayOnce(b.dataset.w,0.8));
+  if(done){ $("#vpAgain").onclick=()=>{ if(z.wrong){const l=vWrongList(); if(l.length) vpStart("spell",shuffle(l),true); else vpHome();} else vpStart(z.mode,shuffle(z.list.slice()),false); }; $("#vpBack2").onclick=vpHome; return; }
+  const it=z.list[z.i], x=vword(it), key=it[0]+":"+x.w, st=vst();
+  const finish=(ok,extra)=>{ const r=Object.assign({ok},extra||{}); const pk=z.mode+"|"+key;
+    if(ok){ z.ok++; let p=0; if(z.wrong){p=1; delete st.wr[key];} else if(!st.paid[pk]){p=z.mode==="spell"?3:2; st.paid[pk]=1;}
+      if(z.mode==="spell") st.sp[key]=1; if(p){r.pts=p; z.earned+=p; addPoints(p,"單字答對");} }
+    else { st.wr[key]=1; z.miss.push(it); }
+    save(); z.ans=r; vpRender(); };
+  if(z.mode==="ear"&&!z.ans) sayOnce(x.w,0.8);
+  if(z.ans){ $("#vNext").onclick=()=>{z.i++; z.ans=null; z.opts=null; z.hint=1; vpRender(); window.scrollTo(0,0);};
+    $("#vStar").onclick=()=>{ if(vHas(x.w)) vDel(x.w); else vAdd(x.w,x.z,""); $("#vStar").textContent=vHas(x.w)?"⭐ 已在我的單字表":"☆ 加入我的單字表"; };
+    if(z.ans.ok) sayOnce(x.w,0.8); return; }
+  if(z.mode==="spell"){
+    const inp=$("#vin"); inp.focus();
+    const sub=()=>{const v=inp.value.trim().replace(/\s+/g," "); if(!v){toast("請先輸入單字",1200);return;}
+      finish(v.toLowerCase()===x.w.toLowerCase(),{v});};
+    $("#vSub").onclick=sub; inp.onkeydown=e=>{if(e.key==="Enter") sub();};
+    $("#vHint").onclick=()=>{z.hint=Math.min(z.hint+1,x.w.length); const v=inp.value; vpRender(); const i2=$("#vin"); i2.value=v; i2.focus();};
+    $("#vSay").onclick=()=>sayOnce(x.w,0.8);
+  }else{
+    const field=z.mode==="z2e"?"w":"z", opts=vOpts(it,field);
+    document.querySelectorAll(".opt[data-p]").forEach(b=>b.onclick=()=>{ if(z.ans) return; const o=opts[+b.dataset.p]; finish(o===x,{pick:o}); });
+  }
+}
+
 // 模擬考／錯題本（一次一題）
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function mockPick(){
@@ -1948,6 +2047,7 @@ function route(){const id=location.hash.slice(1);
   else if(id&&MATH.some(u=>u.id===id)){ if(!mcur||mcur.id!==id) openUnit(id); }
   else if(id.startsWith("drill-")&&ED==="jh"){ if(!dcur) startDrill(id.slice(6),S.dmode); }
   else if(id==="wallet"){ if(!wv) openWallet(); }
+  else if(id==="eng-vocab"&&ED==="jh"){ if(!vp){S.subj="eng";vpHome();} }
   else if((id.startsWith("soc-")||id.startsWith("sci-")||id.startsWith("eng-"))&&ED==="jh"){ RK=id.slice(0,3); const u=RD().units.find(x=>RK+"-"+x.id===id); if(u&&(!scur||scur.id!==u.id)) openSoc(u.id); else if(!u&&!qz) home(); }
   else if(id==="chi"&&ED==="jh"){ if(!cq){S.subj="chi";home();} }
   else if(id==="vocab"){ if(!vv) openVocab(); }
@@ -1976,6 +2076,7 @@ loadContent().then(()=>{
   else if(startId==="wallet") openWallet();
   else if(startId==="vocab") openVocab();
   else if(startId==="etime") openTimes();
+  else if(startId==="eng-vocab"&&ED==="jh"){S.subj="eng";vpHome();}
   else if((startId.startsWith("soc-")||startId.startsWith("sci-")||startId.startsWith("eng-"))&&ED==="jh"&&(RK=startId.slice(0,3),RD().units.some(u=>RK+"-"+u.id===startId))){S.subj=RK;openSoc(startId.slice(4));}
   else home();
 });

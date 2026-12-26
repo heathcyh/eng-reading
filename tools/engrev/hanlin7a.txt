@@ -85,6 +85,46 @@ C -ful 形容詞：美麗的、有用的、小心的、樂於助人的？ ‖ be
 C 感恩節在什麼時候？ ‖ 十一月的第四個星期四（the fourth Thursday in November）
 C 「平安夜」和「聖誕節」的英文？ ‖ Christmas Eve（12/24）、Christmas（12/25）
 
+V January | n. 一月
+V February | n. 二月
+V March | n. 三月
+V April | n. 四月
+V May | n. 五月
+V June | n. 六月
+V July | n. 七月
+V August | n. 八月
+V September | n. 九月
+V October | n. 十月
+V November | n. 十一月
+V December | n. 十二月
+V date | n. 日期
+V month | n. 月份
+V year | n. 年
+V holiday | n. 節日；假日
+V birthday | n. 生日
+V Thanksgiving | n. 感恩節
+V Christmas | n. 聖誕節
+V Halloween | n. 萬聖節
+V festival | n. 節日
+V turkey | n. 火雞
+V gift | n. 禮物
+V party | n. 派對
+V first | adj. 第一的
+V second | adj. 第二的
+V third | adj. 第三的
+V fifth | adj. 第五的
+V eighth | adj. 第八的
+V ninth | adj. 第九的
+V twelfth | adj. 第十二的
+V twentieth | adj. 第二十的
+V wonderful | adj. 很棒的
+V colorful | adj. 色彩繽紛的
+V beautiful | adj. 美麗的
+V useful | adj. 有用的
+V helpful | adj. 有幫助的
+V careful | adj. 小心的
+V thankful | adj. 感激的
+V celebrate | v. 慶祝
 @ u6 | 第三次段考（U5–U6） | U6 | Unit 6 There Are Some Elephants Over There | 非洲動物・There is/are・Are there any…?・How many…?・位置介系詞 | *
 # There is / There are（某處有…）
 - **There is** + 單數名詞 / 不可數名詞：There is **a lion** in the zoo. There is **some water** in the pool.
@@ -161,6 +201,42 @@ C 獅子、老虎、猴子、鱷魚的英文？ ‖ lion、tiger、monkey、croc
 C 在…前面、在…後面、在…旁邊、在…之間？ ‖ in front of、behind、next to、between…and…
 C 「在那裡」英文？ ‖ over there
 
+V elephant | n. 大象
+V giraffe | n. 長頸鹿
+V zebra | n. 斑馬
+V lion | n. 獅子
+V tiger | n. 老虎
+V hippo | n. 河馬
+V rhino | n. 犀牛
+V monkey | n. 猴子
+V crocodile | n. 鱷魚
+V bird | n. 鳥
+V animal | n. 動物
+V Africa | n. 非洲
+V river | n. 河流
+V lake | n. 湖
+V grass | n. 草
+V tree | n. 樹
+V water | n. 水
+V picture | n. 圖片；照片
+V zoo | n. 動物園
+V neck | n. 脖子
+V nose | n. 鼻子
+V tail | n. 尾巴
+V leg | n. 腿
+V big | adj. 大的
+V long | adj. 長的
+V wild | adj. 野生的
+V near | prep. 在…附近
+V behind | prep. 在…後面
+V between | prep. 在…之間
+V under | prep. 在…下面
+V next to | prep. 在…旁邊
+V in front of | prep. 在…前面
+V over there | adv. 在那裡
+V together | adv. 一起
+V live | v. 生活；居住
+V protect | v. 保護
 @ u1 | 一、二段範圍複習（Starter–U4） | U1 | Unit 1 Who's That Handsome Boy? | 自我介紹・家人・職業・年紀・Who…?・be 動詞・-er 職業名詞
 # be 動詞（am / is / are）
 - **I am**（I'm）、**you are**（you're）、**he / she / it is**（he's / she's / it's）、**we / you / they are**。
@@ -216,6 +292,40 @@ C 叔叔、阿姨、表（堂）兄弟姊妹？ ‖ uncle、aunt、cousin
 C 祖父母、父母？ ‖ grandparents、parents
 C 記者、警察、廚師、護理師？ ‖ reporter、police officer、cook、nurse
 
+V handsome | adj. 英俊的
+V pretty | adj. 漂亮的
+V cute | adj. 可愛的
+V tall | adj. 高的
+V short | adj. 矮的；短的
+V young | adj. 年輕的
+V old | adj. 老的；…歲的
+V smart | adj. 聰明的
+V friendly | adj. 友善的
+V family | n. 家庭；家人
+V father | n. 父親
+V mother | n. 母親
+V parents | n. 父母
+V grandparents | n. 祖父母
+V brother | n. 兄弟
+V sister | n. 姊妹
+V uncle | n. 叔伯舅
+V aunt | n. 姑姨嬸
+V cousin | n. 堂表兄弟姊妹
+V friend | n. 朋友
+V teacher | n. 老師
+V student | n. 學生
+V doctor | n. 醫生
+V nurse | n. 護理師
+V cook | n. 廚師
+V farmer | n. 農夫
+V singer | n. 歌手
+V driver | n. 司機
+V writer | n. 作家
+V reporter | n. 記者
+V police officer | n. 警察
+V player | n. 球員；選手
+V who | pron. 誰
+V name | n. 名字
 @ u2 | 一、二段範圍複習（Starter–U4） | U2 | Unit 2 Where Are My Pencils? | 房間家具・文具・this/that/these/those・Where…?・名詞複數・介系詞
 # this / that / these / those
 - 近的單數 **this**、遠的單數 **that**；近的複數 **these**、遠的複數 **those**。
@@ -272,6 +382,41 @@ C child、man、foot、tooth、mouse 的複數？ ‖ children、men、feet、te
 C 永遠用複數的東西？ ‖ scissors、glasses、pants、shoes（a pair of …）
 C 臥室、廚房、客廳、浴室？ ‖ bedroom、kitchen、living room、bathroom
 
+V pencil | n. 鉛筆
+V pen | n. 原子筆
+V eraser | n. 橡皮擦
+V ruler | n. 尺
+V notebook | n. 筆記本
+V scissors | n. 剪刀
+V pencil case | n. 鉛筆盒
+V bag | n. 袋子；書包
+V book | n. 書
+V glasses | n. 眼鏡
+V box | n. 盒子
+V watch | n. 手錶
+V knife | n. 刀子
+V house | n. 房子
+V room | n. 房間
+V bedroom | n. 臥室
+V kitchen | n. 廚房
+V living room | n. 客廳
+V bathroom | n. 浴室
+V bed | n. 床
+V desk | n. 書桌
+V chair | n. 椅子
+V table | n. 桌子
+V sofa | n. 沙發
+V lamp | n. 檯燈
+V bookshelf | n. 書架
+V closet | n. 衣櫥
+V window | n. 窗戶
+V door | n. 門
+V floor | n. 地板
+V wall | n. 牆
+V where | adv. 在哪裡
+V this | pron. 這個
+V these | pron. 這些
+V those | pron. 那些
 @ u3 | 一、二段範圍複習（Starter–U4） | U3 | Unit 3 Open the Magic Door | 標誌與規則・實驗室安全・祈使句・Let's・Can…?・受格代名詞
 # 祈使句（命令、請求）
 - 用**原形動詞**開頭：**Open** the door. / **Be** quiet.
@@ -331,6 +476,39 @@ C 借東西時「當然，給你」怎麼說？ ‖ Sure. Here you are.
 C I、he、she、we、they 的受格？ ‖ me、him、her、us、them
 C 「禁止吸菸」「禁止停車」的標誌？ ‖ No smoking. / No parking.
 
+V open | v. 打開
+V close | v. 關上
+V door | n. 門
+V magic | adj. 魔法的
+V sign | n. 標誌
+V rule | n. 規則
+V quiet | adj. 安靜的
+V run | v. 跑
+V walk | v. 走路
+V touch | v. 摸；碰
+V help | v. 幫忙
+V wash | v. 洗
+V hand | n. 手
+V listen | v. 聽
+V look | v. 看
+V smoke | v. 吸菸
+V park | v. 停車
+V lab | n. 實驗室
+V safe | adj. 安全的
+V careful | adj. 小心的
+V late | adj. 遲到的
+V sit | v. 坐
+V stand | v. 站
+V turn on | v. 打開（電器）
+V turn off | v. 關掉（電器）
+V swim | v. 游泳
+V ride | v. 騎
+V sing | v. 唱歌
+V dance | v. 跳舞
+V draw | v. 畫畫
+V can | aux. 能夠；可以
+V please | adv. 請
+V idea | n. 主意
 @ u4 | 一、二段範圍複習（Starter–U4） | U4 | Unit 4 What Time Is the Concert? | 音樂與偶像・時間・星期・現在進行式・複合名詞
 # 問時間
 - **What time is it?** → **It's seven (o'clock).** / **It's seven thirty.**（7:30）/ **It's ten fifteen.**（10:15）
@@ -390,6 +568,40 @@ C 「你正在做什麼？」？ ‖ What are you doing?
 C 星期一到星期日？ ‖ Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday
 C 教室、籃球、生日、作業、書店的複合名詞？ ‖ classroom、basketball、birthday、homework、bookstore
 
+V concert | n. 演唱會
+V music | n. 音樂
+V song | n. 歌曲
+V idol | n. 偶像
+V band | n. 樂團
+V ticket | n. 票
+V time | n. 時間
+V o'clock | adv. …點鐘
+V half | n. 一半
+V quarter | n. 十五分鐘；四分之一
+V morning | n. 早上
+V afternoon | n. 下午
+V evening | n. 傍晚；晚上
+V night | n. 夜晚
+V Monday | n. 星期一
+V Tuesday | n. 星期二
+V Wednesday | n. 星期三
+V Thursday | n. 星期四
+V Friday | n. 星期五
+V Saturday | n. 星期六
+V Sunday | n. 星期日
+V week | n. 星期；週
+V weekend | n. 週末
+V today | n. 今天
+V now | adv. 現在
+V classroom | n. 教室
+V basketball | n. 籃球
+V homework | n. 作業
+V bookstore | n. 書店
+V read | v. 閱讀
+V watch TV | v. 看電視
+V cook | v. 煮飯
+V sleep | v. 睡覺
+V start | v. 開始
 @ st | 一、二段範圍複習（Starter–U4） | ST | Starter Unit 複習國小 | 字母・打招呼・自我介紹・be 動詞・寫句子的規則
 # 打招呼與自我介紹
 - Good morning.（早安）/ Good afternoon.（午安）/ Good evening.（晚安，見面時）/ Good night.（晚安，睡前或道別）
@@ -420,3 +632,34 @@ C 問名字和回答？ ‖ What's your name? → My name is … / I'm …
 C 初次見面怎麼說、怎麼回？ ‖ Nice to meet you. → Nice to meet you, too.
 C 英文句子哪些地方要大寫？ ‖ 句首第一個字母、I、人名、地名、星期、月份。
 C What's、I'm、It's 是哪兩個字的縮寫？ ‖ What is、I am、It is
+
+V morning | n. 早上
+V night | n. 夜晚
+V name | n. 名字
+V fine | adj. 很好的
+V meet | v. 遇見；認識
+V nice | adj. 好的
+V class | n. 班級；課
+V school | n. 學校
+V classmate | n. 同學
+V English | n. 英文
+V book | n. 書
+V apple | n. 蘋果
+V dog | n. 狗
+V cat | n. 貓
+V red | adj. 紅色的
+V blue | adj. 藍色的
+V green | adj. 綠色的
+V yellow | adj. 黃色的
+V black | adj. 黑色的
+V white | adj. 白色的
+V one | n. 一
+V two | n. 二
+V three | n. 三
+V ten | n. 十
+V twelve | n. 十二
+V twenty | n. 二十
+V thank | v. 感謝
+V sorry | adj. 抱歉的
+V yes | adv. 是
+V no | adv. 不

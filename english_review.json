@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-26",
  "title": "英文段考複習（翰林版）",
  "desc": "依翰林版國中英語第一冊（七上）進度：每課有文法重點、單字表、選擇題和問答卡。",
@@ -573,6 +573,168 @@
      "q": "「平安夜」和「聖誕節」的英文？",
      "a": "Christmas Eve（12/24）、Christmas（12/25）"
     }
+   ],
+   "vocab": [
+    {
+     "w": "January",
+     "z": "n. 一月"
+    },
+    {
+     "w": "February",
+     "z": "n. 二月"
+    },
+    {
+     "w": "March",
+     "z": "n. 三月"
+    },
+    {
+     "w": "April",
+     "z": "n. 四月"
+    },
+    {
+     "w": "May",
+     "z": "n. 五月"
+    },
+    {
+     "w": "June",
+     "z": "n. 六月"
+    },
+    {
+     "w": "July",
+     "z": "n. 七月"
+    },
+    {
+     "w": "August",
+     "z": "n. 八月"
+    },
+    {
+     "w": "September",
+     "z": "n. 九月"
+    },
+    {
+     "w": "October",
+     "z": "n. 十月"
+    },
+    {
+     "w": "November",
+     "z": "n. 十一月"
+    },
+    {
+     "w": "December",
+     "z": "n. 十二月"
+    },
+    {
+     "w": "date",
+     "z": "n. 日期"
+    },
+    {
+     "w": "month",
+     "z": "n. 月份"
+    },
+    {
+     "w": "year",
+     "z": "n. 年"
+    },
+    {
+     "w": "holiday",
+     "z": "n. 節日；假日"
+    },
+    {
+     "w": "birthday",
+     "z": "n. 生日"
+    },
+    {
+     "w": "Thanksgiving",
+     "z": "n. 感恩節"
+    },
+    {
+     "w": "Christmas",
+     "z": "n. 聖誕節"
+    },
+    {
+     "w": "Halloween",
+     "z": "n. 萬聖節"
+    },
+    {
+     "w": "festival",
+     "z": "n. 節日"
+    },
+    {
+     "w": "turkey",
+     "z": "n. 火雞"
+    },
+    {
+     "w": "gift",
+     "z": "n. 禮物"
+    },
+    {
+     "w": "party",
+     "z": "n. 派對"
+    },
+    {
+     "w": "first",
+     "z": "adj. 第一的"
+    },
+    {
+     "w": "second",
+     "z": "adj. 第二的"
+    },
+    {
+     "w": "third",
+     "z": "adj. 第三的"
+    },
+    {
+     "w": "fifth",
+     "z": "adj. 第五的"
+    },
+    {
+     "w": "eighth",
+     "z": "adj. 第八的"
+    },
+    {
+     "w": "ninth",
+     "z": "adj. 第九的"
+    },
+    {
+     "w": "twelfth",
+     "z": "adj. 第十二的"
+    },
+    {
+     "w": "twentieth",
+     "z": "adj. 第二十的"
+    },
+    {
+     "w": "wonderful",
+     "z": "adj. 很棒的"
+    },
+    {
+     "w": "colorful",
+     "z": "adj. 色彩繽紛的"
+    },
+    {
+     "w": "beautiful",
+     "z": "adj. 美麗的"
+    },
+    {
+     "w": "useful",
+     "z": "adj. 有用的"
+    },
+    {
+     "w": "helpful",
+     "z": "adj. 有幫助的"
+    },
+    {
+     "w": "careful",
+     "z": "adj. 小心的"
+    },
+    {
+     "w": "thankful",
+     "z": "adj. 感激的"
+    },
+    {
+     "w": "celebrate",
+     "z": "v. 慶祝"
+    }
    ]
   },
   {
@@ -1105,6 +1267,152 @@
      "q": "「在那裡」英文？",
      "a": "over there"
     }
+   ],
+   "vocab": [
+    {
+     "w": "elephant",
+     "z": "n. 大象"
+    },
+    {
+     "w": "giraffe",
+     "z": "n. 長頸鹿"
+    },
+    {
+     "w": "zebra",
+     "z": "n. 斑馬"
+    },
+    {
+     "w": "lion",
+     "z": "n. 獅子"
+    },
+    {
+     "w": "tiger",
+     "z": "n. 老虎"
+    },
+    {
+     "w": "hippo",
+     "z": "n. 河馬"
+    },
+    {
+     "w": "rhino",
+     "z": "n. 犀牛"
+    },
+    {
+     "w": "monkey",
+     "z": "n. 猴子"
+    },
+    {
+     "w": "crocodile",
+     "z": "n. 鱷魚"
+    },
+    {
+     "w": "bird",
+     "z": "n. 鳥"
+    },
+    {
+     "w": "animal",
+     "z": "n. 動物"
+    },
+    {
+     "w": "Africa",
+     "z": "n. 非洲"
+    },
+    {
+     "w": "river",
+     "z": "n. 河流"
+    },
+    {
+     "w": "lake",
+     "z": "n. 湖"
+    },
+    {
+     "w": "grass",
+     "z": "n. 草"
+    },
+    {
+     "w": "tree",
+     "z": "n. 樹"
+    },
+    {
+     "w": "water",
+     "z": "n. 水"
+    },
+    {
+     "w": "picture",
+     "z": "n. 圖片；照片"
+    },
+    {
+     "w": "zoo",
+     "z": "n. 動物園"
+    },
+    {
+     "w": "neck",
+     "z": "n. 脖子"
+    },
+    {
+     "w": "nose",
+     "z": "n. 鼻子"
+    },
+    {
+     "w": "tail",
+     "z": "n. 尾巴"
+    },
+    {
+     "w": "leg",
+     "z": "n. 腿"
+    },
+    {
+     "w": "big",
+     "z": "adj. 大的"
+    },
+    {
+     "w": "long",
+     "z": "adj. 長的"
+    },
+    {
+     "w": "wild",
+     "z": "adj. 野生的"
+    },
+    {
+     "w": "near",
+     "z": "prep. 在…附近"
+    },
+    {
+     "w": "behind",
+     "z": "prep. 在…後面"
+    },
+    {
+     "w": "between",
+     "z": "prep. 在…之間"
+    },
+    {
+     "w": "under",
+     "z": "prep. 在…下面"
+    },
+    {
+     "w": "next to",
+     "z": "prep. 在…旁邊"
+    },
+    {
+     "w": "in front of",
+     "z": "prep. 在…前面"
+    },
+    {
+     "w": "over there",
+     "z": "adv. 在那裡"
+    },
+    {
+     "w": "together",
+     "z": "adv. 一起"
+    },
+    {
+     "w": "live",
+     "z": "v. 生活；居住"
+    },
+    {
+     "w": "protect",
+     "z": "v. 保護"
+    }
    ]
   },
   {
@@ -1461,6 +1769,144 @@
      "q": "記者、警察、廚師、護理師？",
      "a": "reporter、police officer、cook、nurse"
     }
+   ],
+   "vocab": [
+    {
+     "w": "handsome",
+     "z": "adj. 英俊的"
+    },
+    {
+     "w": "pretty",
+     "z": "adj. 漂亮的"
+    },
+    {
+     "w": "cute",
+     "z": "adj. 可愛的"
+    },
+    {
+     "w": "tall",
+     "z": "adj. 高的"
+    },
+    {
+     "w": "short",
+     "z": "adj. 矮的；短的"
+    },
+    {
+     "w": "young",
+     "z": "adj. 年輕的"
+    },
+    {
+     "w": "old",
+     "z": "adj. 老的；…歲的"
+    },
+    {
+     "w": "smart",
+     "z": "adj. 聰明的"
+    },
+    {
+     "w": "friendly",
+     "z": "adj. 友善的"
+    },
+    {
+     "w": "family",
+     "z": "n. 家庭；家人"
+    },
+    {
+     "w": "father",
+     "z": "n. 父親"
+    },
+    {
+     "w": "mother",
+     "z": "n. 母親"
+    },
+    {
+     "w": "parents",
+     "z": "n. 父母"
+    },
+    {
+     "w": "grandparents",
+     "z": "n. 祖父母"
+    },
+    {
+     "w": "brother",
+     "z": "n. 兄弟"
+    },
+    {
+     "w": "sister",
+     "z": "n. 姊妹"
+    },
+    {
+     "w": "uncle",
+     "z": "n. 叔伯舅"
+    },
+    {
+     "w": "aunt",
+     "z": "n. 姑姨嬸"
+    },
+    {
+     "w": "cousin",
+     "z": "n. 堂表兄弟姊妹"
+    },
+    {
+     "w": "friend",
+     "z": "n. 朋友"
+    },
+    {
+     "w": "teacher",
+     "z": "n. 老師"
+    },
+    {
+     "w": "student",
+     "z": "n. 學生"
+    },
+    {
+     "w": "doctor",
+     "z": "n. 醫生"
+    },
+    {
+     "w": "nurse",
+     "z": "n. 護理師"
+    },
+    {
+     "w": "cook",
+     "z": "n. 廚師"
+    },
+    {
+     "w": "farmer",
+     "z": "n. 農夫"
+    },
+    {
+     "w": "singer",
+     "z": "n. 歌手"
+    },
+    {
+     "w": "driver",
+     "z": "n. 司機"
+    },
+    {
+     "w": "writer",
+     "z": "n. 作家"
+    },
+    {
+     "w": "reporter",
+     "z": "n. 記者"
+    },
+    {
+     "w": "police officer",
+     "z": "n. 警察"
+    },
+    {
+     "w": "player",
+     "z": "n. 球員；選手"
+    },
+    {
+     "w": "who",
+     "z": "pron. 誰"
+    },
+    {
+     "w": "name",
+     "z": "n. 名字"
+    }
    ]
   },
   {
@@ -1813,6 +2259,148 @@
     {
      "q": "臥室、廚房、客廳、浴室？",
      "a": "bedroom、kitchen、living room、bathroom"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "pencil",
+     "z": "n. 鉛筆"
+    },
+    {
+     "w": "pen",
+     "z": "n. 原子筆"
+    },
+    {
+     "w": "eraser",
+     "z": "n. 橡皮擦"
+    },
+    {
+     "w": "ruler",
+     "z": "n. 尺"
+    },
+    {
+     "w": "notebook",
+     "z": "n. 筆記本"
+    },
+    {
+     "w": "scissors",
+     "z": "n. 剪刀"
+    },
+    {
+     "w": "pencil case",
+     "z": "n. 鉛筆盒"
+    },
+    {
+     "w": "bag",
+     "z": "n. 袋子；書包"
+    },
+    {
+     "w": "book",
+     "z": "n. 書"
+    },
+    {
+     "w": "glasses",
+     "z": "n. 眼鏡"
+    },
+    {
+     "w": "box",
+     "z": "n. 盒子"
+    },
+    {
+     "w": "watch",
+     "z": "n. 手錶"
+    },
+    {
+     "w": "knife",
+     "z": "n. 刀子"
+    },
+    {
+     "w": "house",
+     "z": "n. 房子"
+    },
+    {
+     "w": "room",
+     "z": "n. 房間"
+    },
+    {
+     "w": "bedroom",
+     "z": "n. 臥室"
+    },
+    {
+     "w": "kitchen",
+     "z": "n. 廚房"
+    },
+    {
+     "w": "living room",
+     "z": "n. 客廳"
+    },
+    {
+     "w": "bathroom",
+     "z": "n. 浴室"
+    },
+    {
+     "w": "bed",
+     "z": "n. 床"
+    },
+    {
+     "w": "desk",
+     "z": "n. 書桌"
+    },
+    {
+     "w": "chair",
+     "z": "n. 椅子"
+    },
+    {
+     "w": "table",
+     "z": "n. 桌子"
+    },
+    {
+     "w": "sofa",
+     "z": "n. 沙發"
+    },
+    {
+     "w": "lamp",
+     "z": "n. 檯燈"
+    },
+    {
+     "w": "bookshelf",
+     "z": "n. 書架"
+    },
+    {
+     "w": "closet",
+     "z": "n. 衣櫥"
+    },
+    {
+     "w": "window",
+     "z": "n. 窗戶"
+    },
+    {
+     "w": "door",
+     "z": "n. 門"
+    },
+    {
+     "w": "floor",
+     "z": "n. 地板"
+    },
+    {
+     "w": "wall",
+     "z": "n. 牆"
+    },
+    {
+     "w": "where",
+     "z": "adv. 在哪裡"
+    },
+    {
+     "w": "this",
+     "z": "pron. 這個"
+    },
+    {
+     "w": "these",
+     "z": "pron. 這些"
+    },
+    {
+     "w": "those",
+     "z": "pron. 那些"
     }
    ]
   },
@@ -2184,6 +2772,140 @@
     {
      "q": "「禁止吸菸」「禁止停車」的標誌？",
      "a": "No smoking. / No parking."
+    }
+   ],
+   "vocab": [
+    {
+     "w": "open",
+     "z": "v. 打開"
+    },
+    {
+     "w": "close",
+     "z": "v. 關上"
+    },
+    {
+     "w": "door",
+     "z": "n. 門"
+    },
+    {
+     "w": "magic",
+     "z": "adj. 魔法的"
+    },
+    {
+     "w": "sign",
+     "z": "n. 標誌"
+    },
+    {
+     "w": "rule",
+     "z": "n. 規則"
+    },
+    {
+     "w": "quiet",
+     "z": "adj. 安靜的"
+    },
+    {
+     "w": "run",
+     "z": "v. 跑"
+    },
+    {
+     "w": "walk",
+     "z": "v. 走路"
+    },
+    {
+     "w": "touch",
+     "z": "v. 摸；碰"
+    },
+    {
+     "w": "help",
+     "z": "v. 幫忙"
+    },
+    {
+     "w": "wash",
+     "z": "v. 洗"
+    },
+    {
+     "w": "hand",
+     "z": "n. 手"
+    },
+    {
+     "w": "listen",
+     "z": "v. 聽"
+    },
+    {
+     "w": "look",
+     "z": "v. 看"
+    },
+    {
+     "w": "smoke",
+     "z": "v. 吸菸"
+    },
+    {
+     "w": "park",
+     "z": "v. 停車"
+    },
+    {
+     "w": "lab",
+     "z": "n. 實驗室"
+    },
+    {
+     "w": "safe",
+     "z": "adj. 安全的"
+    },
+    {
+     "w": "careful",
+     "z": "adj. 小心的"
+    },
+    {
+     "w": "late",
+     "z": "adj. 遲到的"
+    },
+    {
+     "w": "sit",
+     "z": "v. 坐"
+    },
+    {
+     "w": "stand",
+     "z": "v. 站"
+    },
+    {
+     "w": "turn on",
+     "z": "v. 打開（電器）"
+    },
+    {
+     "w": "turn off",
+     "z": "v. 關掉（電器）"
+    },
+    {
+     "w": "swim",
+     "z": "v. 游泳"
+    },
+    {
+     "w": "ride",
+     "z": "v. 騎"
+    },
+    {
+     "w": "sing",
+     "z": "v. 唱歌"
+    },
+    {
+     "w": "dance",
+     "z": "v. 跳舞"
+    },
+    {
+     "w": "draw",
+     "z": "v. 畫畫"
+    },
+    {
+     "w": "can",
+     "z": "aux. 能夠；可以"
+    },
+    {
+     "w": "please",
+     "z": "adv. 請"
+    },
+    {
+     "w": "idea",
+     "z": "n. 主意"
     }
    ]
   },
@@ -2559,6 +3281,144 @@
      "q": "教室、籃球、生日、作業、書店的複合名詞？",
      "a": "classroom、basketball、birthday、homework、bookstore"
     }
+   ],
+   "vocab": [
+    {
+     "w": "concert",
+     "z": "n. 演唱會"
+    },
+    {
+     "w": "music",
+     "z": "n. 音樂"
+    },
+    {
+     "w": "song",
+     "z": "n. 歌曲"
+    },
+    {
+     "w": "idol",
+     "z": "n. 偶像"
+    },
+    {
+     "w": "band",
+     "z": "n. 樂團"
+    },
+    {
+     "w": "ticket",
+     "z": "n. 票"
+    },
+    {
+     "w": "time",
+     "z": "n. 時間"
+    },
+    {
+     "w": "o'clock",
+     "z": "adv. …點鐘"
+    },
+    {
+     "w": "half",
+     "z": "n. 一半"
+    },
+    {
+     "w": "quarter",
+     "z": "n. 十五分鐘；四分之一"
+    },
+    {
+     "w": "morning",
+     "z": "n. 早上"
+    },
+    {
+     "w": "afternoon",
+     "z": "n. 下午"
+    },
+    {
+     "w": "evening",
+     "z": "n. 傍晚；晚上"
+    },
+    {
+     "w": "night",
+     "z": "n. 夜晚"
+    },
+    {
+     "w": "Monday",
+     "z": "n. 星期一"
+    },
+    {
+     "w": "Tuesday",
+     "z": "n. 星期二"
+    },
+    {
+     "w": "Wednesday",
+     "z": "n. 星期三"
+    },
+    {
+     "w": "Thursday",
+     "z": "n. 星期四"
+    },
+    {
+     "w": "Friday",
+     "z": "n. 星期五"
+    },
+    {
+     "w": "Saturday",
+     "z": "n. 星期六"
+    },
+    {
+     "w": "Sunday",
+     "z": "n. 星期日"
+    },
+    {
+     "w": "week",
+     "z": "n. 星期；週"
+    },
+    {
+     "w": "weekend",
+     "z": "n. 週末"
+    },
+    {
+     "w": "today",
+     "z": "n. 今天"
+    },
+    {
+     "w": "now",
+     "z": "adv. 現在"
+    },
+    {
+     "w": "classroom",
+     "z": "n. 教室"
+    },
+    {
+     "w": "basketball",
+     "z": "n. 籃球"
+    },
+    {
+     "w": "homework",
+     "z": "n. 作業"
+    },
+    {
+     "w": "bookstore",
+     "z": "n. 書店"
+    },
+    {
+     "w": "read",
+     "z": "v. 閱讀"
+    },
+    {
+     "w": "watch TV",
+     "z": "v. 看電視"
+    },
+    {
+     "w": "cook",
+     "z": "v. 煮飯"
+    },
+    {
+     "w": "sleep",
+     "z": "v. 睡覺"
+    },
+    {
+     "w": "start",
+     "z": "v. 開始"
+    }
    ]
   },
   {
@@ -2760,6 +3620,128 @@
     {
      "q": "What's、I'm、It's 是哪兩個字的縮寫？",
      "a": "What is、I am、It is"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "morning",
+     "z": "n. 早上"
+    },
+    {
+     "w": "night",
+     "z": "n. 夜晚"
+    },
+    {
+     "w": "name",
+     "z": "n. 名字"
+    },
+    {
+     "w": "fine",
+     "z": "adj. 很好的"
+    },
+    {
+     "w": "meet",
+     "z": "v. 遇見；認識"
+    },
+    {
+     "w": "nice",
+     "z": "adj. 好的"
+    },
+    {
+     "w": "class",
+     "z": "n. 班級；課"
+    },
+    {
+     "w": "school",
+     "z": "n. 學校"
+    },
+    {
+     "w": "classmate",
+     "z": "n. 同學"
+    },
+    {
+     "w": "English",
+     "z": "n. 英文"
+    },
+    {
+     "w": "book",
+     "z": "n. 書"
+    },
+    {
+     "w": "apple",
+     "z": "n. 蘋果"
+    },
+    {
+     "w": "dog",
+     "z": "n. 狗"
+    },
+    {
+     "w": "cat",
+     "z": "n. 貓"
+    },
+    {
+     "w": "red",
+     "z": "adj. 紅色的"
+    },
+    {
+     "w": "blue",
+     "z": "adj. 藍色的"
+    },
+    {
+     "w": "green",
+     "z": "adj. 綠色的"
+    },
+    {
+     "w": "yellow",
+     "z": "adj. 黃色的"
+    },
+    {
+     "w": "black",
+     "z": "adj. 黑色的"
+    },
+    {
+     "w": "white",
+     "z": "adj. 白色的"
+    },
+    {
+     "w": "one",
+     "z": "n. 一"
+    },
+    {
+     "w": "two",
+     "z": "n. 二"
+    },
+    {
+     "w": "three",
+     "z": "n. 三"
+    },
+    {
+     "w": "ten",
+     "z": "n. 十"
+    },
+    {
+     "w": "twelve",
+     "z": "n. 十二"
+    },
+    {
+     "w": "twenty",
+     "z": "n. 二十"
+    },
+    {
+     "w": "thank",
+     "z": "v. 感謝"
+    },
+    {
+     "w": "sorry",
+     "z": "adj. 抱歉的"
+    },
+    {
+     "w": "yes",
+     "z": "adv. 是"
+    },
+    {
+     "w": "no",
+     "z": "adv. 不"
     }
    ]
   }
